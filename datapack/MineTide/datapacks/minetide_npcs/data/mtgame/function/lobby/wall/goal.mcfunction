@@ -1,0 +1,2 @@
+$data modify entity 3c6d0683-a8f9-5492-92de-b4f4aa3ffda7 text set value "[\"\",{\"translate\":\"minetide.text.6050dbbff266\",\"fallback\":\"绿宝石目标\",\"bold\":true,\"color\":\"gold\"},\"\\n\",{\"text\":\"$(value) \",\"color\":\"white\"},{\"translate\":\"minetide.text.d71705bfe205\",\"fallback\":\"颗\",\"color\":\"white\"},{\"text\":\"\\n5 – 100\",\"color\":\"gray\"}]"
+scoreboard players operation #shown_goal mtg.match = #goal mtg.match

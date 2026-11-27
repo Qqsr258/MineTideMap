@@ -1,0 +1,11 @@
+execute if block 55 79 69 minecraft:waxed_copper_grate run setblock 55 79 69 minecraft:air
+execute if block 56 79 70 minecraft:waxed_copper_grate run setblock 56 79 70 minecraft:air
+execute if block 57 79 71 minecraft:waxed_copper_grate run setblock 57 79 71 minecraft:air
+execute if block 58 79 72 minecraft:waxed_copper_grate run setblock 58 79 72 minecraft:air
+execute if block 59 79 73 minecraft:waxed_copper_grate run setblock 59 79 73 minecraft:air
+execute if block 54 79 69 minecraft:waxed_copper_grate run setblock 54 79 69 minecraft:air
+execute if block 55 79 70 minecraft:waxed_copper_grate run setblock 55 79 70 minecraft:air
+execute if block 56 79 71 minecraft:waxed_copper_grate run setblock 56 79 71 minecraft:air
+execute if block 57 79 72 minecraft:waxed_copper_grate run setblock 57 79 72 minecraft:air
+execute if block 58 79 73 minecraft:waxed_copper_grate run setblock 58 79 73 minecraft:air
+execute if block 59 79 74 minecraft:waxed_copper_grate run setblock 59 79 74 minecraft:air

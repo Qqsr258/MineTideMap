@@ -1,0 +1,1 @@
+execute if items entity @s weapon.offhand minecraft:diamond_boots[!minecraft:enchantments~[{enchantments:"minecraft:feather_falling",levels:{min:2}}]] run item modify entity @s weapon.offhand mtgame:innate_diamond_boots

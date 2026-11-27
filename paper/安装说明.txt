@@ -1,0 +1,25 @@
+怪潮矿井 MineTide | Paper 1.21.4 移植说明
+
+安装位置
+本包按服务器根目录排列。把它用于独立的小游戏实例，MineTide 需要作为主世界运行。游戏会分队、传送玩家，并使用服务器的记分板。若要与生存服共用入口，可把此实例接在现有代理后面。
+
+1. 停止目标 Paper 服务器，备份原世界、plugins 和 server.properties。使用 Java 21、Paper 1.21.4，验证用的构建号为 232。
+2. 将包内的 MineTide 整个文件夹复制到服务器根目录。完成后应能看到 MineTide/level.dat 和 MineTide/datapacks。使用干净的目标目录；若已有 MineTide、MineTide_nether、MineTide_the_end，请先移到备份位置。存档内含 DIM-1 和 DIM1；Paper 首次启动时会将它们迁移到自己的维度目录。若要保留两个维度，请启用 allow-nether 和 bukkit.yml 的 settings.allow-end。
+3. 将 plugins 里的 MineTideShop.jar、MineTideSpeedStick-1.0.2.jar 和 MineTideShop 文件夹复制到服务器的 plugins 中。替换这两个插件的旧版本，同一插件只放一个 JAR。
+4. 编辑服务器自己的 server.properties，将以下项目设为：
+   level-name=MineTide
+   gamemode=adventure
+   difficulty=normal
+   pvp=true
+   spawn-protection=0
+   function-permission-level=2
+   端口、正版验证、白名单、管理员和其他服务器设置沿用自己的配置。用原来的启动方式开服。
+
+中英文资源包
+plugins/MineTideShop/resources.zip 是给玩家分发的中英文资源包。默认由商店插件提供下载，使用游戏端口加一的 TCP 端口。例如游戏端口为 25565 时，请让玩家能访问同一域名的 25566。也可以把该 ZIP 放在自己的静态文件服务器，在 plugins/MineTideShop/config.yml 的 language-pack.public-url 中填写可直接下载的 HTTP(S) 地址，重启后生效。
+若 server.properties 已配置 resource-pack，商店插件会让该配置接管分发。要同时保留服务器原有资源，请把两者合并后更新下载地址和 SHA-1。玩家进服接受资源包后，界面会跟随客户端语言。
+
+首次验收
+• 控制台运行 plugins，确认 MineTideShop 和 MineTideSpeedStick 已启用。运行 minecraft:datapack list enabled，确认有 file/minetide_arrival、file/minetide_switchyard、file/minetide_npcs。
+• 新玩家进服应到达大厅，能看到规则书、选队地砖和设置墙。单人验收时先选队，再从大厅开启「单人测试」；输入 /trigger mt.exit 可退出并还原矿井。正式局需要两翼各有至少一人。
+• 在己方基地右键商人，应打开六行「商店」，有售价 4 钻石的队伍背包升级。铁匠、闸门、矿点与怪潮由地图内置数据包运行。

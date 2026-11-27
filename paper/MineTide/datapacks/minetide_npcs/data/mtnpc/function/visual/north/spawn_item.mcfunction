@@ -1,0 +1,2 @@
+summon minecraft:item_display 36.50 79.075 21.50 {UUID:[I;2032675000,74798553,-2114938144,-1710965285],Tags:["mtn.visual.north","mtn.visual.north.item"],NoGravity:1b,Invulnerable:1b,shadow_radius:0f,item_display:"fixed",transformation:{translation:[0.00000f,0.00000f,0.00000f],scale:[0.64000f,0.64000f,0.64000f],left_rotation:[0.00000f,0.00000f,0.00000f,1.00000f],right_rotation:[0.70711f,0.00000f,0.00000f,0.70711f]}}
+scoreboard players reset 792828b8-0475-55d9-81f0-9ae09a04bddb mtn.sys

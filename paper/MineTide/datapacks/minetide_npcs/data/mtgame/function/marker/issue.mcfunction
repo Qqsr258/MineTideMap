@@ -1,0 +1,2 @@
+execute if entity @s[team=mt_north] run item replace entity @s hotbar.8 with minecraft:cyan_dye[minecraft:custom_data={PublicBukkitValues:{"minetideshop:team_marker":1b}},minecraft:max_stack_size=1] 1
+execute if entity @s[team=mt_east] run item replace entity @s hotbar.8 with minecraft:orange_dye[minecraft:custom_data={PublicBukkitValues:{"minetideshop:team_marker":1b}},minecraft:max_stack_size=1] 1

@@ -1,0 +1,4 @@
+execute if items entity @s armor.head minecraft:diamond_boots[!minecraft:enchantments~[{enchantments:"minecraft:feather_falling",levels:{min:2}}]] run item modify entity @s armor.head mtgame:innate_diamond_boots
+execute if items entity @s armor.chest minecraft:diamond_boots[!minecraft:enchantments~[{enchantments:"minecraft:feather_falling",levels:{min:2}}]] run item modify entity @s armor.chest mtgame:innate_diamond_boots
+execute if items entity @s armor.legs minecraft:diamond_boots[!minecraft:enchantments~[{enchantments:"minecraft:feather_falling",levels:{min:2}}]] run item modify entity @s armor.legs mtgame:innate_diamond_boots
+execute if items entity @s armor.feet minecraft:diamond_boots[!minecraft:enchantments~[{enchantments:"minecraft:feather_falling",levels:{min:2}}]] run item modify entity @s armor.feet mtgame:innate_diamond_boots

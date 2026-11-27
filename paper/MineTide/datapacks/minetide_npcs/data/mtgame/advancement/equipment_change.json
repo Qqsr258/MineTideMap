@@ -1,0 +1,1 @@
+{"criteria": {"changed": {"trigger": "minecraft:inventory_changed"}}, "rewards": {"function": "mtgame:kit/changed"}}

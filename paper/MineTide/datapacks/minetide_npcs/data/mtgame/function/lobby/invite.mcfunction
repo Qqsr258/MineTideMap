@@ -1,0 +1,1 @@
+tellraw @s ["",{"translate":"minetide.text.c674768e0a3e","fallback":"怪潮矿井  ","color":"gold"},{"translate":"minetide.text.2bd836f2bb41","fallback":"[进入对局大厅] ","color":"aqua","clickEvent":{"action":"run_command","value":"/trigger mt.menu set 2"}},{"translate":"minetide.text.be39106dbde7","fallback":"可随时用 /trigger mt.menu 打开。","color":"gray"}]

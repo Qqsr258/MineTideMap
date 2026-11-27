@@ -1,0 +1,1 @@
+{"criteria":{"touch":{"trigger":"minecraft:player_interacted_with_entity","conditions":{"entity":{"type":"minecraft:interaction","nbt":"{Tags:[\"mtgate.panel.nb_0\"]}"}}}},"rewards":{"function":"mtgate:panel/nb_0"}}

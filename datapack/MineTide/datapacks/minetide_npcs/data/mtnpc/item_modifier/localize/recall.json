@@ -1,0 +1,1 @@
+{"function":"minecraft:set_lore","mode":"replace_all","lore":[{"translate":"minetide.text.432d07d16ffd","fallback":"右键后原地停留 8 秒返回己方基地。期间发光，无法拉闸。","italic":false,"color":"gray"}]}

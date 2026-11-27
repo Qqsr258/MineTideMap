@@ -1,0 +1,1 @@
+execute if items entity @s weapon.offhand *[!minecraft:unbreakable,minecraft:max_damage|minecraft:custom_data~{mtgate:"switchyard_pull"}|minecraft:custom_data~{PublicBukkitValues:{"minetidespeedstick:speed_stick":1b}}] run item modify entity @s weapon.offhand mtgame:unbreakable

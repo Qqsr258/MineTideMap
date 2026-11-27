@@ -1,0 +1,2 @@
+$data modify entity 75f5bee6-0adb-5c7f-a1d2-1dd2aa0c2647 text set value "[\"\",{\"translate\":\"minetide.text.e22bb3506832\",\"fallback\":\"怪潮成长\",\"bold\":true,\"color\":\"gold\"},\"\\n\",{\"text\":\"$(value) \",\"color\":\"white\"},{\"translate\":\"minetide.text.28bf227b9bf7\",\"fallback\":\"分钟\",\"color\":\"white\"},{\"text\":\"\\n1 – 10\",\"color\":\"gray\"}]"
+scoreboard players operation #shown_growth mtg.match = #growth mtg.match

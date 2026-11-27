@@ -1,0 +1,8 @@
+execute unless score #goal mtg.match = #shown_goal mtg.match if entity 3c6d0683-a8f9-5492-92de-b4f4aa3ffda7 store result storage mtgame:lobby wall.goal.value int 1 run scoreboard players get #goal mtg.match
+execute unless score #goal mtg.match = #shown_goal mtg.match if entity 3c6d0683-a8f9-5492-92de-b4f4aa3ffda7 run function mtgame:lobby/wall/goal with storage mtgame:lobby wall.goal
+execute unless score #limit mtg.match = #shown_limit mtg.match if entity 1b248aee-98ae-5d43-a8a2-c9e05b734661 store result storage mtgame:lobby wall.limit.value int 1 run scoreboard players get #limit mtg.match
+execute unless score #limit mtg.match = #shown_limit mtg.match if entity 1b248aee-98ae-5d43-a8a2-c9e05b734661 run function mtgame:lobby/wall/limit with storage mtgame:lobby wall.limit
+execute unless score #growth mtg.match = #shown_growth mtg.match if entity 75f5bee6-0adb-5c7f-a1d2-1dd2aa0c2647 store result storage mtgame:lobby wall.growth.value int 1 run scoreboard players get #growth mtg.match
+execute unless score #growth mtg.match = #shown_growth mtg.match if entity 75f5bee6-0adb-5c7f-a1d2-1dd2aa0c2647 run function mtgame:lobby/wall/growth with storage mtgame:lobby wall.growth
+execute unless score #wavegap mtg.match = #shown_wavegap mtg.match if entity c246a267-ae84-54f0-8e3e-3dbb78d882b3 store result storage mtgame:lobby wall.wavegap.value int 1 run scoreboard players get #wavegap mtg.match
+execute unless score #wavegap mtg.match = #shown_wavegap mtg.match if entity c246a267-ae84-54f0-8e3e-3dbb78d882b3 run function mtgame:lobby/wall/wavegap with storage mtgame:lobby wall.wavegap

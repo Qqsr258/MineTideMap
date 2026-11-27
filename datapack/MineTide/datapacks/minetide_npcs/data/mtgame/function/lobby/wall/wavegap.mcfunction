@@ -1,0 +1,2 @@
+$data modify entity c246a267-ae84-54f0-8e3e-3dbb78d882b3 text set value "[\"\",{\"translate\":\"minetide.text.f269977baefd\",\"fallback\":\"怪潮间隔\",\"bold\":true,\"color\":\"gold\"},\"\\n\",{\"text\":\"$(value) \",\"color\":\"white\"},{\"translate\":\"minetide.text.eb6aaba1a1ca\",\"fallback\":\"秒\",\"color\":\"white\"},{\"text\":\"\\n1 – 300\",\"color\":\"gray\"}]"
+scoreboard players operation #shown_wavegap mtg.match = #wavegap mtg.match

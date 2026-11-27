@@ -1,0 +1,1 @@
+$data modify entity 0096c4ae-0907-5a60-8c47-eafced139fb5 text set value "{\"text\":\"\",\"font\":\"minecraft:uniform\",\"extra\":[{\"translate\":\"minetide.text.1eb65903bcb6\",\"fallback\":\"距下波怪潮\\n\",\"color\":\"#c3d4de\",\"bold\":false},{\"translate\":\"minetide.text.e4bdf6bbde8f\",\"fallback\":\"%s 秒\",\"with\":[{\"text\":\"$(wait)\"}],\"color\":\"#ffdc8d\",\"bold\":false}]}"

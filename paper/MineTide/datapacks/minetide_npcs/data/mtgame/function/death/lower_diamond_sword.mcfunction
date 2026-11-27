@@ -1,0 +1,4 @@
+execute if data storage mtgame:gear_risk item.components."minecraft:enchantments".levels{"minecraft:sweeping_edge":2} if data storage mtgame:gear_risk item.components."minecraft:custom_data"{mtg_sweep_before:0} run data remove storage mtgame:gear_risk item.components."minecraft:enchantments".levels."minecraft:sweeping_edge"
+execute if data storage mtgame:gear_risk item.components."minecraft:enchantments".levels{"minecraft:sweeping_edge":2} if data storage mtgame:gear_risk item.components."minecraft:custom_data"{mtg_sweep_before:1} run data modify storage mtgame:gear_risk item.components."minecraft:enchantments".levels."minecraft:sweeping_edge" set value 1
+data remove storage mtgame:gear_risk item.components."minecraft:custom_data".mtg_sweep_before
+return run data modify storage mtgame:gear_risk item.id set value "minecraft:iron_sword"

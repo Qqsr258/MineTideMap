@@ -1,0 +1,5 @@
+execute if block 55 82 69 minecraft:waxed_copper_bulb run setblock 55 82 69 minecraft:waxed_copper_bulb[lit=true,powered=false]
+execute if block 56 82 70 minecraft:waxed_copper_bulb run setblock 56 82 70 minecraft:waxed_copper_bulb[lit=true,powered=false]
+execute if block 57 82 71 minecraft:waxed_copper_bulb run setblock 57 82 71 minecraft:waxed_copper_bulb[lit=true,powered=false]
+execute if block 58 82 72 minecraft:waxed_copper_bulb run setblock 58 82 72 minecraft:waxed_copper_bulb[lit=true,powered=false]
+execute if block 59 82 73 minecraft:waxed_copper_bulb run setblock 59 82 73 minecraft:waxed_copper_bulb[lit=true,powered=false]

@@ -1,0 +1,22 @@
+execute unless block 54 78 68 minecraft:spruce_log[axis=y] run return 0
+execute unless block 54 79 68 minecraft:spruce_log[axis=y] run return 0
+execute unless block 54 80 68 minecraft:spruce_log[axis=y] run return 0
+execute unless block 54 81 68 minecraft:spruce_log[axis=y] run return 0
+execute unless block 60 78 74 minecraft:spruce_log[axis=y] run return 0
+execute unless block 60 79 74 minecraft:spruce_log[axis=y] run return 0
+execute unless block 60 80 74 minecraft:spruce_log[axis=y] run return 0
+execute unless block 60 81 74 minecraft:spruce_log[axis=y] run return 0
+execute unless block 54 77 68 minecraft:smooth_stone run return 0
+execute unless block 60 77 74 minecraft:smooth_stone run return 0
+execute unless block 55 77 69 minecraft:smooth_stone run return 0
+execute unless block 56 77 70 minecraft:smooth_stone run return 0
+execute unless block 57 77 71 minecraft:smooth_stone run return 0
+execute unless block 58 77 72 minecraft:smooth_stone run return 0
+execute unless block 59 77 73 minecraft:smooth_stone run return 0
+execute unless block 54 77 69 minecraft:smooth_stone run return 0
+execute unless block 55 77 70 minecraft:smooth_stone run return 0
+execute unless block 56 77 71 minecraft:smooth_stone run return 0
+execute unless block 57 77 72 minecraft:smooth_stone run return 0
+execute unless block 58 77 73 minecraft:smooth_stone run return 0
+execute unless block 59 77 74 minecraft:smooth_stone run return 0
+return 1

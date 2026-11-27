@@ -1,0 +1,9 @@
+scoreboard objectives add mtn.radarX dummy
+scoreboard objectives add mtn.radarZ dummy
+scoreboard players set #cell_pitch mtn.sys 400
+scoreboard players set #width mtn.sys 27
+scoreboard players set #pair_pitch mtn.sys 800
+scoreboard players set #negative mtn.sys -1
+data modify storage mtnpc:radar grid set value {"north": [38.5025, 38.56, 38.6175, 38.675, 38.7325, 38.79, 38.8475, 38.905, 38.9625, 39.02, 39.0775, 39.135, 39.1925, 39.25, 39.3075, 39.365, 39.4225, 39.48, 39.5375, 39.595, 39.6525, 39.71, 39.7675, 39.825, 39.8825, 39.94, 39.9975], "east": [86.5025, 86.56, 86.6175, 86.675, 86.7325, 86.79, 86.8475, 86.905, 86.9625, 87.02, 87.0775, 87.135, 87.1925, 87.25, 87.3075, 87.365, 87.4225, 87.48, 87.5375, 87.595, 87.6525, 87.71, 87.7675, 87.825, 87.8825, 87.94, 87.9975], "y": [81.41763, 81.36012, 81.30262, 81.24513, 81.18762, 81.13012, 81.07263, 81.01512, 80.95762, 80.90013, 80.84262, 80.78512, 80.72763, 80.67012, 80.61262, 80.55513, 80.49762, 80.44012, 80.38263, 80.32512, 80.26762, 80.21013, 80.15263, 80.09512, 80.03763, 79.98013]}
+data modify storage mtnpc:radar icons set value ["{\"text\": \"↑\", \"font\": \"minecraft:uniform\", \"color\": \"#ffdc51\"}", "{\"text\": \"↗\", \"font\": \"minecraft:uniform\", \"color\": \"#ffdc51\"}", "{\"text\": \"→\", \"font\": \"minecraft:uniform\", \"color\": \"#ffdc51\"}", "{\"text\": \"↘\", \"font\": \"minecraft:uniform\", \"color\": \"#ffdc51\"}", "{\"text\": \"↓\", \"font\": \"minecraft:uniform\", \"color\": \"#ffdc51\"}", "{\"text\": \"↙\", \"font\": \"minecraft:uniform\", \"color\": \"#ffdc51\"}", "{\"text\": \"←\", \"font\": \"minecraft:uniform\", \"color\": \"#ffdc51\"}", "{\"text\": \"↖\", \"font\": \"minecraft:uniform\", \"color\": \"#ffdc51\"}", "{\"text\": \"●\", \"font\": \"minecraft:uniform\", \"color\": \"#ffdc51\"}"]
+schedule function mtnpc:screen/radar/refresh 1t replace

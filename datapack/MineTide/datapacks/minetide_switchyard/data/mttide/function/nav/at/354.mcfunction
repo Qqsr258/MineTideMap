@@ -1,0 +1,4 @@
+execute if score @s mt.from matches 1 if score #nb mt.gate matches 1 run return run function mttide:nav/to/355
+execute if score @s mt.from matches 1 run return run function mttide:nav/to/353
+execute if score #eb mt.gate matches 1 run return run function mttide:nav/to/355
+return run function mttide:nav/to/353

@@ -1,0 +1,2 @@
+advancement revoke @s only mttide:loot/kill_3
+execute at @s run function mttide:loot/roll_3

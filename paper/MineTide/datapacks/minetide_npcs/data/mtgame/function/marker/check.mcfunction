@@ -1,0 +1,2 @@
+execute if entity @s[team=mt_north] unless items entity @s hotbar.8 minecraft:cyan_dye[minecraft:custom_data={PublicBukkitValues:{"minetideshop:team_marker":1b}},minecraft:max_stack_size=1,count=1] run function mtgame:marker/repair
+execute if entity @s[team=mt_east] unless items entity @s hotbar.8 minecraft:orange_dye[minecraft:custom_data={PublicBukkitValues:{"minetideshop:team_marker":1b}},minecraft:max_stack_size=1,count=1] run function mtgame:marker/repair

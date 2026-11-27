@@ -1,0 +1,20 @@
+execute if score #countdown mtg.match matches 1.. run return 0
+execute if entity @a[tag=mtg.preparing,tag=mtg.play,nbt=!{foodLevel:20,foodSaturationLevel:0.0f}] run return 0
+execute as @a[tag=mtg.member,tag=mtg.play] run function mtgame:vitals/ready
+function mtgate:match/reset
+function mtgame:ore/start
+function mtnpc:market/start_round
+function mtgame:death/enable
+scoreboard players add #round mtg.match 1
+scoreboard players set #elapsed mtg.match 0
+function mtgame:recovery/reset
+scoreboard players set #winner mtg.match -1
+scoreboard players set #factor mtg.match 1200
+scoreboard players operation #deadline mtg.match = #limit mtg.match
+scoreboard players operation #deadline mtg.match *= #factor mtg.match
+scoreboard players set #phase mtg.match 1
+execute as @a[tag=mtg.member,tag=mtg.play] at @s run function mtgame:kit/enter
+function mtgame:clock/start
+title @a[tag=mtg.member] reset
+title @a[tag=mtg.member] title {"translate":"minetide.text.d295872179b1","fallback":"矿井开工","color":"gold"}
+execute if score #practice mtg.match matches 1 run tellraw @a[tag=mtg.member] {"translate":"minetide.text.7597be960176","fallback":"单人测试中。输入 /trigger mt.exit 可退出测试并重置地图。","color":"yellow"}

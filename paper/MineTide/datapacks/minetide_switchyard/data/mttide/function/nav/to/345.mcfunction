@@ -1,0 +1,7 @@
+scoreboard players set @s mt.i 345
+scoreboard players set @s mt.guard -1
+scoreboard players set @s mt.glide 1
+scoreboard players set @s mt.x 31099
+scoreboard players set @s mt.y 78000
+scoreboard players set @s mt.z 79099
+execute at @s facing 31.099 78 79.099 run rotate @s ~ 0

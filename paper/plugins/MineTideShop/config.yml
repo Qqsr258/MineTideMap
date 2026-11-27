@@ -1,0 +1,9 @@
+# Place the MineTide language ZIP beside this file as resources.zip.
+# The configured server.properties resource-pack takes precedence.
+language-pack:
+  # Full HTTP(S) URL of an externally hosted copy of resources.zip, if any.
+  # When empty, the plugin serves the ZIP using the hostname each client joined.
+  public-url: ''
+  # By default the HTTP listener uses the game port + 1. Set a fixed TCP port
+  # for a port forward, or use 0 to let the operating system pick a free port.
+  # port: 25566

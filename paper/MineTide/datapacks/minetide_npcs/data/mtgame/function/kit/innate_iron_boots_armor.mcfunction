@@ -1,0 +1,4 @@
+execute if items entity @s armor.head minecraft:iron_boots[!minecraft:enchantments~[{enchantments:"minecraft:feather_falling",levels:{min:1}}]] run item modify entity @s armor.head mtgame:innate_iron_boots
+execute if items entity @s armor.chest minecraft:iron_boots[!minecraft:enchantments~[{enchantments:"minecraft:feather_falling",levels:{min:1}}]] run item modify entity @s armor.chest mtgame:innate_iron_boots
+execute if items entity @s armor.legs minecraft:iron_boots[!minecraft:enchantments~[{enchantments:"minecraft:feather_falling",levels:{min:1}}]] run item modify entity @s armor.legs mtgame:innate_iron_boots
+execute if items entity @s armor.feet minecraft:iron_boots[!minecraft:enchantments~[{enchantments:"minecraft:feather_falling",levels:{min:1}}]] run item modify entity @s armor.feet mtgame:innate_iron_boots

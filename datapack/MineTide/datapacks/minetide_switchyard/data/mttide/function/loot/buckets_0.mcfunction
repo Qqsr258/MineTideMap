@@ -1,0 +1,3 @@
+execute if score #loot mt.vec matches 1..800 run return run function mttide:loot/iron_ingot
+execute if score #loot mt.vec matches 801..900 run return run function mttide:loot/gold_ingot
+execute if score #loot mt.vec matches 901..925 run return run function mttide:loot/diamond

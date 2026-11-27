@@ -1,0 +1,33 @@
+function mttide:squad/reset
+scoreboard players set #active mt.wave 0
+scoreboard players set #source mt.wave 0
+scoreboard players set #mouth mt.wave 0
+scoreboard players set #batch mt.wave 0
+scoreboard players set #merged mt.wave 0
+scoreboard players set #exit mt.wave 0
+scoreboard players set #pending mt.wave 0
+scoreboard players set #sent mt.wave 0
+scoreboard players set #arrived mt.wave 0
+scoreboard players set #stranded mt.wave 0
+scoreboard players set #hits mt.wave 0
+scoreboard players set #cool mt.wave 0
+scoreboard players set #demo mt.wave 0
+scoreboard players set #housekeep mt.wave 0
+scoreboard players set #age mt.wave 0
+scoreboard players set #empty mt.wave 0
+scoreboard players set #alive mt.wave 0
+scoreboard players set #resume mt.wave 0
+scoreboard players set #tier mt.wave 0
+scoreboard players set #cadence mt.wave 0
+scoreboard players set #delay mt.wave 0
+scoreboard players set #tries mt.wave 0
+scoreboard players set #port1 mt.wave 0
+scoreboard players set #port2 mt.wave 0
+scoreboard players set #port3 mt.wave 0
+scoreboard players set #expected mt.wave 0
+scoreboard players set #seen mt.wave 0
+scoreboard players set #total mt.wave 0
+scoreboard players set #half mt.wave 0
+scoreboard players add #round mt.wave 0
+function mttide:world/intermission
+scoreboard players set #init mt.wave 1

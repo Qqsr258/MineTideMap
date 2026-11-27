@@ -1,0 +1,18 @@
+execute if score @s mtn.buy matches 1 run function mtnpc:ui/act/steak
+execute if score @s mtn.buy matches 2 run function mtnpc:ui/act/arrow
+execute if score @s mtn.buy matches 3 run function mtnpc:ui/act/lever
+execute if score @s mtn.buy matches 4 run function mtnpc:ui/act/apple
+execute if score @s mtn.buy matches 16 run function mtnpc:ui/act/recall
+execute if score @s mtn.buy matches 15 run function mtnpc:ui/act/stone_axe
+execute if score @s mtn.buy matches 7 run function mtnpc:ui/act/bow
+execute if score @s mtn.buy matches 5 run function mtnpc:ui/act/stick
+execute if score @s mtn.buy matches 6 run function mtnpc:ui/act/mace
+execute if score @s mtn.buy matches 8 run function mtnpc:ui/act/speed
+execute if score @s mtn.buy matches 9 run function mtnpc:ui/act/haste
+execute if score @s mtn.buy matches 10 run function mtnpc:ui/act/strength
+execute if score @s mtn.buy matches 11 run function mtnpc:ui/act/resistance
+execute if score @s mtn.buy matches 14 run function mtnpc:ui/act/vitality
+execute if score @s mtn.buy matches 13 run function mtnpc:ui/act/backpack
+execute if score @s mtn.buy matches 12 run function mtnpc:ui/act/smith_boost
+scoreboard players set @s mtn.buy 0
+execute unless score #gui mtn.sys matches 1.. if score @s mtn.view matches 1.. run scoreboard players enable @s mtn.buy

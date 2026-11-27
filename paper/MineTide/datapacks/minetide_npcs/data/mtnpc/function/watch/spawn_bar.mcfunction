@@ -1,0 +1,2 @@
+summon minecraft:text_display ~ ~3.9 ~ {UUID:[I;-1744181775,-2081140610,-1162924298,-164486483],Tags:["mtn.watch_bar"],billboard:"center",brightness:{block:15,sky:15},background:-1073741824,shadow:1b,alignment:"center",line_width:300,transformation:{translation:[0f,0f,0f],scale:[1.4f,1.4f,1.4f],left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f]}}
+scoreboard players reset 9809e5f1-83f4-507e-baaf-2ef6f63222ad mtn.sys

@@ -1,0 +1,11 @@
+setblock 55 81 69 minecraft:waxed_copper_grate keep
+setblock 56 81 70 minecraft:waxed_copper_grate keep
+setblock 57 81 71 minecraft:waxed_copper_grate keep
+setblock 58 81 72 minecraft:waxed_copper_grate keep
+setblock 59 81 73 minecraft:waxed_copper_grate keep
+setblock 54 81 69 minecraft:waxed_copper_grate keep
+setblock 55 81 70 minecraft:waxed_copper_grate keep
+setblock 56 81 71 minecraft:waxed_copper_grate keep
+setblock 57 81 72 minecraft:waxed_copper_grate keep
+setblock 58 81 73 minecraft:waxed_copper_grate keep
+setblock 59 81 74 minecraft:waxed_copper_grate keep
