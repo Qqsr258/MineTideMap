@@ -1,0 +1,1 @@
+{"criteria":{"changed":{"trigger":"minecraft:inventory_changed","conditions":{"items":[{"items":"minecraft:mace","predicates":{"minecraft:custom_data":"{mt_mace_leap:1b}"}}]}}},"rewards":{"function":"mtnpc:mace/changed"}}
