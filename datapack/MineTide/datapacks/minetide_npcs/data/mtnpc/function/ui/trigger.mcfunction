@@ -4,7 +4,7 @@ execute if score @s mtn.buy matches 3 run function mtnpc:ui/act/lever
 execute if score @s mtn.buy matches 4 run function mtnpc:ui/act/apple
 execute if score @s mtn.buy matches 16 run function mtnpc:ui/act/recall
 execute if score @s mtn.buy matches 15 run function mtnpc:ui/act/stone_axe
-execute if score @s mtn.buy matches 7 run function mtnpc:ui/act/bow
+execute if score @s mtn.buy matches 7 run function mtnpc:ui/act/crossbow
 execute if score @s mtn.buy matches 5 run function mtnpc:ui/act/stick
 execute if score @s mtn.buy matches 6 run function mtnpc:ui/act/mace
 execute if score @s mtn.buy matches 8 run function mtnpc:ui/act/speed

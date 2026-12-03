@@ -100,6 +100,7 @@ scoreboard players reset @s mtn.price
 $execute if data storage mtgame:personal p$(id).price store result score @s mtn.price run data get storage mtgame:personal p$(id).price
 $data remove storage mtgame:personal p$(id)
 tag @s remove mtg.kitted
+tag @s remove mtg.inventory_v2
 tag @s remove mtg.inventory_checked
 scoreboard players reset @s mtg.deaths
 scoreboard players reset @s mtg.revive

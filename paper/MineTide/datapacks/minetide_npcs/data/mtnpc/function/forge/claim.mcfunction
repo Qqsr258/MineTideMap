@@ -1,4 +1,5 @@
 execute unless function mtnpc:items/empty run return run tellraw @s {"translate":"minetide.text.d656f4618491","fallback":"装备已安全寄存。腾出一格背包后右键取回。","color":"gold","italic":false}
+execute if score @s mtn.kind matches 14 run function mtnpc:forge/check_old_bow
 execute store result storage mtnpc:work args.id int 1 run scoreboard players get @s mtn.id
 scoreboard players operation #kind mtn.sys = @s mtn.kind
 execute if score @s mtn.time matches -2 run scoreboard players set #kind mtn.sys 0

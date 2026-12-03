@@ -1,4 +1,5 @@
 execute if score #phase mtg.match matches 3 run return 0
+scoreboard players reset * mtg.guard
 execute as @a[tag=mtg.kitted] run function mtgame:burden/clear
 function mtgame:clock/hide
 scoreboard players set #phase mtg.match 3

@@ -1,5 +1,6 @@
 scoreboard players set #phase mtg.match 2
 scoreboard players set #result mtg.match 200
+scoreboard players reset * mtg.guard
 execute as @a[tag=mtg.kitted] run function mtgame:burden/clear
 function mtgame:clock/hide
 execute as @a[tag=mtg.member] run function mtgame:vitals/restore

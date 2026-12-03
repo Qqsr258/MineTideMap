@@ -2,6 +2,8 @@ data merge entity @s {Invisible:1b,Marker:1b,NoGravity:1b,Tags:["mtn.stage"],Han
 function mtnpc:forge/read with storage mtnpc:work args
 execute unless items entity @s weapon.mainhand * run return 0
 execute if score #kind mtn.sys matches 0 run return run scoreboard players set #modified mtn.sys 1
+execute if score #kind mtn.sys matches 14 if items entity @s weapon.mainhand minecraft:crossbow[minecraft:enchantments~[{enchantments:"minecraft:power",levels:1},{enchantments:"minecraft:quick_charge",levels:2}]] run return run scoreboard players set #modified mtn.sys 1
+execute if score #kind mtn.sys matches 14 unless items entity @s weapon.mainhand minecraft:crossbow run return run scoreboard players set #modified mtn.sys 1
 execute if score #kind mtn.sys matches 5 unless items entity @s weapon.mainhand #mtnpc:diamond_melee run return run scoreboard players set #modified mtn.sys 1
 execute if score #kind mtn.sys matches 9..16 run return run function mtnpc:forge/apply_current
 execute if score #kind mtn.sys matches 17 run return run function mtnpc:forge/apply_mace_leap

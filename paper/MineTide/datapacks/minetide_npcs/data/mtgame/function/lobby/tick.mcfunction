@@ -2,7 +2,7 @@ execute as @a[team=] run team join mt_neutral @s
 execute unless score #phase mtg.match matches 3 as @a[tag=mtg.preparing] run function mtgame:vitals/ready
 execute as @a[tag=mtg.member,tag=!mtg.preparing,x=29,y=139,z=13,dx=22,dy=10,dz=22] at @s if dimension minecraft:overworld unless data entity @s active_effects[{id:"minecraft:saturation"}] run effect give @s minecraft:saturation 30 0 true
 execute unless score #room mtg.match matches 2 if loaded 29 140 13 if loaded 29 140 24 if loaded 29 140 35 if loaded 40 140 13 if loaded 40 140 24 if loaded 40 140 35 if loaded 51 140 13 if loaded 51 140 24 if loaded 51 140 35 run function mtgame:lobby/build
-execute unless score #book_burden mtg.match matches 10 if loaded 46 140 34 if block 46 140 34 minecraft:lectern[has_book=true] run function mtgame:lobby/book_burden
+execute unless score #book_burden mtg.match matches 14 if loaded 46 140 34 if block 46 140 34 minecraft:lectern[has_book=true] run function mtgame:lobby/book_burden
 execute unless score #wavegap mtg.match = #book_gap mtg.match if loaded 46 140 34 if block 46 140 34 minecraft:lectern[has_book=true] run function mtgame:lobby/book_interval
 execute if score #room mtg.match matches 2 unless score #panels mtg.match matches 2 if loaded 29 140 13 if loaded 29 140 24 if loaded 29 140 35 if loaded 40 140 13 if loaded 40 140 24 if loaded 40 140 35 if loaded 51 140 13 if loaded 51 140 24 if loaded 51 140 35 run function mtgame:lobby/wall/install
 execute if score #panels mtg.match matches 2 if loaded 50 143 24 run function mtgame:lobby/wall/refresh

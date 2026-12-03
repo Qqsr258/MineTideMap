@@ -5,7 +5,7 @@ execute store result storage mtgame:kit args.id int 1 run scoreboard players get
 function mtgame:kit/save with storage mtgame:kit args
 tag @s add mtg.kitted
 advancement revoke @s only mtgame:equipment_change
-tag @s remove mtg.inventory_checked
+tag @s remove mtg.inventory_v2
 scoreboard players operation @s mtg.round = #round mtg.match
 clear @s
 experience set @s 0 levels

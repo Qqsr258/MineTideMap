@@ -2,6 +2,7 @@ scoreboard objectives add mtg.match dummy
 scoreboard objectives add mtg.round dummy
 scoreboard objectives add mtg.tickets dummy
 scoreboard objectives add mtg.deaths deathCount
+scoreboard objectives add mtg.guard dummy
 scoreboard objectives add mtg.revive dummy
 scoreboard players set #two mtg.match 2
 bossbar add mtgame:clock {"text":""}

@@ -2,10 +2,10 @@ data remove storage mtnpc:work item.components."!minecraft:enchantments"
 data modify storage mtnpc:work previous set value {}
 scoreboard players set #level mtn.sys 0
 execute if data storage mtnpc:work item.components."minecraft:enchantments".levels."minecraft:power" store result score #level mtn.sys run data get storage mtnpc:work item.components."minecraft:enchantments".levels."minecraft:power"
-execute if score #level mtn.sys matches ..4 run function mtnpc:forge/raise_power
+execute unless score #level mtn.sys matches 1 run function mtnpc:forge/raise_power
 scoreboard players set #level mtn.sys 0
-execute if data storage mtnpc:work item.components."minecraft:enchantments".levels."minecraft:punch" store result score #level mtn.sys run data get storage mtnpc:work item.components."minecraft:enchantments".levels."minecraft:punch"
-execute if score #level mtn.sys matches ..1 run function mtnpc:forge/raise_punch
+execute if data storage mtnpc:work item.components."minecraft:enchantments".levels."minecraft:quick_charge" store result score #level mtn.sys run data get storage mtnpc:work item.components."minecraft:enchantments".levels."minecraft:quick_charge"
+execute unless score #level mtn.sys matches 2 run function mtnpc:forge/raise_quick_charge
 data remove storage mtnpc:work item.components."!minecraft:custom_data"
 data modify storage mtnpc:work item.components."minecraft:custom_data".mtg_enchant_history append from storage mtnpc:work previous
 scoreboard players set #uses mtn.sys 0

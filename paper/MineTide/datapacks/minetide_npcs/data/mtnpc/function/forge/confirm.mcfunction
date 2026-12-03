@@ -1,3 +1,5 @@
+execute if score @s mtn.kind matches 14 run function mtnpc:forge/check_old_bow
+execute if score @s mtn.time matches -2 run return run function mtnpc:forge/claim
 execute unless score @s mtn.time matches -1 run return 0
 execute store result storage mtnpc:forge_tx args.id int 1 run scoreboard players get @s mtn.id
 execute store result score #stored mtn.sys run function mtnpc:forge/exists with storage mtnpc:forge_tx args
