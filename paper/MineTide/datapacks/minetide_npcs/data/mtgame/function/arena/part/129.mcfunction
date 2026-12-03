@@ -1,85 +1,117 @@
-execute store result score #writes mtg.match run fill 66 37 52 74 37 52 minecraft:cobbled_deepslate
+execute store result score #writes mtg.match run fill 92 56 111 95 57 111 minecraft:cobbled_deepslate
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 65 37 53 74 37 54 minecraft:cobbled_deepslate
+execute store result score #writes mtg.match run fill 94 56 110 95 58 110 minecraft:cobbled_deepslate
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 65 37 55 79 37 57 minecraft:cobbled_deepslate
+execute store result score #writes mtg.match run fill 96 56 96 100 56 97 minecraft:smooth_basalt
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 66 37 58 68 37 58 minecraft:cobbled_deepslate
+execute store result score #writes mtg.match run fill 96 56 98 101 56 99 minecraft:smooth_basalt
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 75 37 58 79 37 58 minecraft:cobbled_deepslate
+execute store result score #writes mtg.match run fill 97 56 100 100 56 100 minecraft:smooth_basalt
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 67 37 59 68 37 59 minecraft:cobbled_deepslate
+execute store result score #writes mtg.match run fill 107 56 105 109 56 105 minecraft:cobbled_deepslate
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 78 37 59 79 37 59 minecraft:cobbled_deepslate
+execute store result score #writes mtg.match run fill 105 56 106 111 56 106 minecraft:cobbled_deepslate
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run execute unless block 78 37 60 minecraft:cobbled_deepslate run setblock 78 37 60 minecraft:cobbled_deepslate
+execute store result score #writes mtg.match run fill 97 56 109 105 56 109 minecraft:cobbled_deepslate
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run execute unless block 88 37 50 minecraft:cobbled_deepslate run setblock 88 37 50 minecraft:cobbled_deepslate
+execute store result score #writes mtg.match run execute unless block 107 56 109 minecraft:cobbled_deepslate run setblock 107 56 109 minecraft:cobbled_deepslate
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run execute unless block 87 37 51 minecraft:cobbled_deepslate run setblock 87 37 51 minecraft:cobbled_deepslate
+execute store result score #writes mtg.match run fill 108 56 109 110 56 109 minecraft:smooth_basalt
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 86 37 52 87 37 53 minecraft:cobbled_deepslate
+execute store result score #writes mtg.match run execute unless block 111 56 109 minecraft:cobbled_deepslate run setblock 111 56 109 minecraft:cobbled_deepslate
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 81 37 54 86 37 54 minecraft:cobbled_deepslate
+execute store result score #writes mtg.match run fill 96 56 110 102 56 110 minecraft:cobbled_deepslate
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 80 37 55 85 37 55 minecraft:cobbled_deepslate
+execute store result score #writes mtg.match run fill 109 56 110 111 56 110 minecraft:smooth_basalt
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 80 37 56 84 37 56 minecraft:cobbled_deepslate
+execute store result score #writes mtg.match run execute unless block 111 56 111 minecraft:smooth_basalt run setblock 111 56 111 minecraft:smooth_basalt
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 80 37 57 83 37 57 minecraft:cobbled_deepslate
+execute store result score #writes mtg.match run fill 101 56 107 111 57 107 minecraft:cobbled_deepslate
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 80 37 58 82 37 58 minecraft:cobbled_deepslate
+execute store result score #writes mtg.match run fill 100 56 108 111 57 108 minecraft:cobbled_deepslate
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run execute unless block 80 37 59 minecraft:cobbled_deepslate run setblock 80 37 59 minecraft:cobbled_deepslate
+execute store result score #writes mtg.match run fill 96 56 111 100 57 111 minecraft:cobbled_deepslate
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 92 37 59 94 37 59 minecraft:air
+execute store result score #writes mtg.match run fill 115 56 96 120 56 98 minecraft:cobbled_deepslate
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 92 37 60 95 37 60 minecraft:air
+execute store result score #writes mtg.match run fill 116 56 99 119 56 99 minecraft:cobbled_deepslate
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 93 37 61 95 37 61 minecraft:air
+execute store result score #writes mtg.match run fill 116 56 100 118 56 100 minecraft:cobbled_deepslate
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 94 37 62 95 37 62 minecraft:air
+execute store result score #writes mtg.match run fill 116 56 101 117 56 101 minecraft:cobbled_deepslate
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run execute unless block 95 37 63 minecraft:air run setblock 95 37 63 minecraft:air
+execute store result score #writes mtg.match run execute unless block 115 56 105 minecraft:cobbled_deepslate run setblock 115 56 105 minecraft:cobbled_deepslate
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run execute unless block 103 37 56 minecraft:cobbled_deepslate run setblock 103 37 56 minecraft:cobbled_deepslate
+execute store result score #writes mtg.match run fill 112 56 106 115 56 110 minecraft:cobbled_deepslate
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 102 37 57 103 37 57 minecraft:cobbled_deepslate
+execute store result score #writes mtg.match run fill 112 56 111 114 56 111 minecraft:cobbled_deepslate
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 102 37 58 104 37 58 minecraft:cobbled_deepslate
+execute store result score #writes mtg.match run execute unless block 31 56 112 minecraft:cobbled_deepslate run setblock 31 56 112 minecraft:cobbled_deepslate
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 102 37 59 106 37 59 minecraft:cobbled_deepslate
+execute store result score #writes mtg.match run fill 45 56 114 47 56 115 minecraft:cobbled_deepslate
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 103 37 60 107 37 60 minecraft:cobbled_deepslate
+execute store result score #writes mtg.match run fill 44 56 116 45 56 116 minecraft:cobbled_deepslate
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 103 37 62 107 37 62 minecraft:cobbled_deepslate
+execute store result score #writes mtg.match run fill 47 56 112 47 57 112 minecraft:cobbled_deepslate
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 96 37 61 96 37 63 minecraft:air
+execute store result score #writes mtg.match run fill 46 56 113 47 57 113 minecraft:cobbled_deepslate
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 103 37 61 109 39 61 minecraft:cobbled_deepslate
+execute store result score #writes mtg.match run fill 48 56 112 50 56 112 minecraft:cobbled_deepslate
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 0 37 66 7 39 66 minecraft:air
+execute store result score #writes mtg.match run fill 51 56 112 52 56 112 minecraft:smooth_basalt
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 0 37 67 8 39 67 minecraft:air
+execute store result score #writes mtg.match run fill 55 56 112 60 56 112 minecraft:smooth_basalt
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 0 37 68 9 39 68 minecraft:air
+execute store result score #writes mtg.match run fill 48 56 113 49 56 113 minecraft:cobbled_deepslate
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 0 37 69 10 39 69 minecraft:air
+execute store result score #writes mtg.match run execute unless block 50 56 113 minecraft:smooth_basalt run setblock 50 56 113 minecraft:smooth_basalt
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 0 37 70 12 39 71 minecraft:air
+execute store result score #writes mtg.match run fill 56 56 113 60 56 113 minecraft:smooth_basalt
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 0 37 72 13 39 73 minecraft:air
+execute store result score #writes mtg.match run execute unless block 48 56 114 minecraft:cobbled_deepslate run setblock 48 56 114 minecraft:cobbled_deepslate
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 0 37 74 12 39 74 minecraft:air
+execute store result score #writes mtg.match run fill 58 56 115 61 56 115 minecraft:smooth_basalt
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 31 37 73 31 37 75 minecraft:cobbled_deepslate
+execute store result score #writes mtg.match run execute unless block 57 56 116 minecraft:cobbled_deepslate run setblock 57 56 116 minecraft:cobbled_deepslate
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 29 37 76 30 37 76 minecraft:cobbled_deepslate
+execute store result score #writes mtg.match run fill 58 56 116 62 56 116 minecraft:smooth_basalt
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run execute unless block 23 37 78 minecraft:cobbled_deepslate run setblock 23 37 78 minecraft:cobbled_deepslate
+execute store result score #writes mtg.match run fill 57 56 117 58 56 118 minecraft:cobbled_deepslate
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 22 37 79 23 37 79 minecraft:cobbled_deepslate
+execute store result score #writes mtg.match run fill 59 56 117 63 56 118 minecraft:smooth_basalt
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 28 37 77 30 37 79 minecraft:cobbled_deepslate
+execute store result score #writes mtg.match run fill 58 56 119 59 56 119 minecraft:cobbled_deepslate
+scoreboard players operation #changed mtg.match += #writes mtg.match
+execute store result score #writes mtg.match run execute unless block 59 56 120 minecraft:cobbled_deepslate run setblock 59 56 120 minecraft:cobbled_deepslate
+scoreboard players operation #changed mtg.match += #writes mtg.match
+execute store result score #writes mtg.match run fill 62 56 120 63 56 120 minecraft:smooth_basalt
+scoreboard players operation #changed mtg.match += #writes mtg.match
+execute store result score #writes mtg.match run fill 57 56 114 60 57 114 minecraft:smooth_basalt
+scoreboard players operation #changed mtg.match += #writes mtg.match
+execute store result score #writes mtg.match run fill 50 56 116 50 57 116 minecraft:cobbled_deepslate
+scoreboard players operation #changed mtg.match += #writes mtg.match
+execute store result score #writes mtg.match run fill 60 56 119 63 57 119 minecraft:smooth_basalt
+scoreboard players operation #changed mtg.match += #writes mtg.match
+execute store result score #writes mtg.match run fill 53 56 113 55 58 113 minecraft:cobbled_deepslate
+scoreboard players operation #changed mtg.match += #writes mtg.match
+execute store result score #writes mtg.match run fill 52 56 114 56 58 114 minecraft:cobbled_deepslate
+scoreboard players operation #changed mtg.match += #writes mtg.match
+execute store result score #writes mtg.match run fill 56 56 115 57 58 115 minecraft:cobbled_deepslate
+scoreboard players operation #changed mtg.match += #writes mtg.match
+execute store result score #writes mtg.match run fill 51 56 115 52 59 115 minecraft:cobbled_deepslate
+scoreboard players operation #changed mtg.match += #writes mtg.match
+execute store result score #writes mtg.match run execute unless block 72 56 115 minecraft:cobbled_deepslate run setblock 72 56 115 minecraft:cobbled_deepslate
+scoreboard players operation #changed mtg.match += #writes mtg.match
+execute store result score #writes mtg.match run execute unless block 67 56 117 minecraft:smooth_basalt run setblock 67 56 117 minecraft:smooth_basalt
+scoreboard players operation #changed mtg.match += #writes mtg.match
+execute store result score #writes mtg.match run fill 68 56 117 71 56 117 minecraft:cobbled_deepslate
+scoreboard players operation #changed mtg.match += #writes mtg.match
+execute store result score #writes mtg.match run fill 64 56 118 66 56 118 minecraft:smooth_basalt
+scoreboard players operation #changed mtg.match += #writes mtg.match
+execute store result score #writes mtg.match run fill 67 56 118 70 56 118 minecraft:cobbled_deepslate
+scoreboard players operation #changed mtg.match += #writes mtg.match
+execute store result score #writes mtg.match run fill 64 56 119 65 56 119 minecraft:smooth_basalt
+scoreboard players operation #changed mtg.match += #writes mtg.match
+execute store result score #writes mtg.match run fill 66 56 119 69 56 119 minecraft:cobbled_deepslate
 scoreboard players operation #changed mtg.match += #writes mtg.match
 scoreboard players add #part mtg.match 1

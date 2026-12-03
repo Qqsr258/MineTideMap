@@ -1,0 +1,2 @@
+execute if items entity @s container.* *[minecraft:use_cooldown={seconds:30.0f,cooldown_group:"mtnpc:mace_leap"},minecraft:custom_data~{PublicBukkitValues:{"minetideshop:team_marker":1b}}] run function mtgame:marker/retire_carried
+execute if items entity @s weapon.offhand *[minecraft:use_cooldown={seconds:30.0f,cooldown_group:"mtnpc:mace_leap"},minecraft:custom_data~{PublicBukkitValues:{"minetideshop:team_marker":1b}}] run item modify entity @s weapon.offhand [{function:"minecraft:set_components",components:{"!minecraft:use_cooldown":{}}}]

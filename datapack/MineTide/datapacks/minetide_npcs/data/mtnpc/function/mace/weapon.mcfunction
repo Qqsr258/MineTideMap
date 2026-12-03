@@ -1,0 +1,1 @@
+execute if items entity @s weapon.offhand minecraft:mace[minecraft:custom_data~{mt_mace_leap:1b}|minecraft:enchantments~[{enchantments:"mtnpc:mace_leap"}]|minecraft:enchantments~[{enchantments:"minecraft:sharpness",levels:1}]] run function mtnpc:mace/slot {slot:"weapon.offhand",index:-106}

@@ -1,3 +1,3 @@
-execute store result score #writes mtg.match run fill 64 104 0 79 107 15 minecraft:air
+execute store result score #writes mtg.match run fill 112 68 48 127 71 63 minecraft:deepslate[axis=y]
 scoreboard players operation #changed mtg.match += #writes mtg.match
 scoreboard players add #part mtg.match 1

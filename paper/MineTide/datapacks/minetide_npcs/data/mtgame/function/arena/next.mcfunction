@@ -1,4 +1,4 @@
-execute if score #part mtg.match matches 2138.. run return run function mtgame:arena/finish
+execute if score #part mtg.match matches 2085.. run return run function mtgame:arena/finish
 execute store result storage mtgame:reset cursor.part int 1 run scoreboard players get #part mtg.match
 function mtgame:arena/dispatch with storage mtgame:reset cursor
 scoreboard players remove #budget mtg.match 1

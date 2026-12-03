@@ -4,6 +4,7 @@ execute unless score @s mtn.id matches 1.. run function mtnpc:forge/id
 execute store result storage mtgame:kit args.id int 1 run scoreboard players get @s mtn.id
 function mtgame:kit/save with storage mtgame:kit args
 tag @s add mtg.kitted
+tag @s remove mtg.settled
 advancement revoke @s only mtgame:equipment_change
 tag @s remove mtg.inventory_v2
 scoreboard players operation @s mtg.round = #round mtg.match

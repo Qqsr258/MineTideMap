@@ -1,6 +1,8 @@
 function mtgame:ore/collect
+execute if score #rebuild mtg.rank matches 1 run function mtgame:rank/batch
 execute as @a[tag=mtg.kitted] at @s unless score @s mtg.round = #round mtg.match run function mtgame:kit/leave
 execute if score #phase mtg.match matches 0 as @a[tag=mtg.kitted] at @s run function mtgame:kit/leave
+execute if score #phase mtg.match matches 2..3 as @a[tag=mtg.kitted,tag=!mtg.settled] run function mtgame:match/clear_player
 execute as @a[tag=mtg.kitted] at @s run function mtgame:marker/check
 execute if score #phase mtg.match matches 1 as @a[tag=mtg.play,tag=!mtg.kitted] unless score @s mtg.round = #round mtg.match run function mtgame:lobby/return
 function mtgame:lobby/tick

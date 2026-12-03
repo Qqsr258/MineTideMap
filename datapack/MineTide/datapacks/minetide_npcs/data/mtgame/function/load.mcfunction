@@ -1,6 +1,7 @@
 scoreboard objectives add mtg.match dummy
 scoreboard objectives add mtg.round dummy
 scoreboard objectives add mtg.tickets dummy
+execute in minecraft:overworld run function mtgame:containers/load
 scoreboard objectives add mtg.deaths deathCount
 scoreboard objectives add mtg.guard dummy
 scoreboard objectives add mtg.revive dummy
@@ -18,4 +19,5 @@ team modify mt_east friendlyFire false
 function mtgame:ore/load
 function mtgame:burden/load
 function mtgame:recovery/load
+function mtgame:rank/load
 function mtgame:lobby/load

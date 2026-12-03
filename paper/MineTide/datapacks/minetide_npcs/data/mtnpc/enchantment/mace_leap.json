@@ -1,1 +1,1 @@
-{"description":{"translate":"minetide.text.4714879e5f7d","fallback":"重锤专精 · 跳跃提升 II"},"supported_items":"minecraft:mace","weight":1,"max_level":1,"min_cost":{"base":1,"per_level_above_first":0},"max_cost":{"base":1,"per_level_above_first":0},"anvil_cost":0,"slots":["mainhand"],"effects":{}}
+{"description":{"translate":"minetide.text.126f57a5b14c","fallback":"旧重锤升级"},"supported_items":"minecraft:mace","weight":1,"max_level":1,"min_cost":{"base":1,"per_level_above_first":0},"max_cost":{"base":1,"per_level_above_first":0},"anvil_cost":0,"slots":["mainhand"],"effects":{}}

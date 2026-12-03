@@ -1,0 +1,6 @@
+scoreboard players operation #item_left mtn.sys = @s mtn.bl_due
+scoreboard players operation #item_left mtn.sys -= #elapsed mtg.match
+execute if score #item_left mtn.sys matches 4 run return run title @s actionbar [{"translate":"minetide.text.821c9358206e","fallback":"瞬移蓄力","color":"light_purple"},{"text":"  "},{"text":"","color":"light_purple"},{"text":"▌▌▌▌","color":"dark_gray"},{"text":"  0.20 s","color":"white"}]
+execute if score #item_left mtn.sys matches 3 run return run title @s actionbar [{"translate":"minetide.text.821c9358206e","fallback":"瞬移蓄力","color":"light_purple"},{"text":"  "},{"text":"▌","color":"light_purple"},{"text":"▌▌▌","color":"dark_gray"},{"text":"  0.15 s","color":"white"}]
+execute if score #item_left mtn.sys matches 2 run return run title @s actionbar [{"translate":"minetide.text.821c9358206e","fallback":"瞬移蓄力","color":"light_purple"},{"text":"  "},{"text":"▌▌","color":"light_purple"},{"text":"▌▌","color":"dark_gray"},{"text":"  0.10 s","color":"white"}]
+execute if score #item_left mtn.sys matches 1 run return run title @s actionbar [{"translate":"minetide.text.821c9358206e","fallback":"瞬移蓄力","color":"light_purple"},{"text":"  "},{"text":"▌▌▌","color":"light_purple"},{"text":"▌","color":"dark_gray"},{"text":"  0.05 s","color":"white"}]

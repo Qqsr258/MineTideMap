@@ -1,0 +1,1 @@
+{"condition":"minecraft:entity_properties","entity":"this","predicate":{"effects":{"minecraft:blindness":{"amplifier":0,"duration":{"min":1,"max":40},"visible":false}}}}

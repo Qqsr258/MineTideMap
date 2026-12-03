@@ -1,10 +1,9 @@
 function mtgate:match/reset
 function mtgame:arena/corners
 function mtgame:ore/reset
+function mtgame:arena/clear_arrows
 kill @e[type=minecraft:item,x=0,y=32,z=0,dx=127,dy=79,dz=127]
 kill @e[type=minecraft:experience_orb,x=0,y=32,z=0,dx=127,dy=79,dz=127]
-kill @e[type=minecraft:arrow,x=0,y=32,z=0,dx=127,dy=79,dz=127]
-kill @e[type=minecraft:spectral_arrow,x=0,y=32,z=0,dx=127,dy=79,dz=127]
 kill @e[type=minecraft:trident,x=0,y=32,z=0,dx=127,dy=79,dz=127]
 kill @e[type=minecraft:potion,x=0,y=32,z=0,dx=127,dy=79,dz=127]
 kill @e[type=minecraft:area_effect_cloud,x=0,y=32,z=0,dx=127,dy=79,dz=127]

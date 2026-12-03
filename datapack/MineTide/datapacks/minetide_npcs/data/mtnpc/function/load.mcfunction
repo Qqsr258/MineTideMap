@@ -15,6 +15,9 @@ scoreboard players add #anger mtn.sys 0
 scoreboard players add #sonic_cd mtn.sys 0
 scoreboard players set #watch_second mtn.sys 20
 function mtnpc:recall/load
+function mtnpc:blink/load
+function mtnpc:reflect/load
+function mtnpc:wind/load
 scoreboard players reset 9809e5f1-83f4-507e-baaf-2ef6f63222ad mtn.sys
 scoreboard players reset c0bd9703-4457-5c9e-9f8b-3f40791b10b1 mtn.sys
 scoreboard players reset e11cfcdd-f5f3-57b7-b9ba-94599290e6ef mtn.sys

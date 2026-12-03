@@ -8,6 +8,7 @@ execute if score #kind mtn.sys matches 13 store result score #applied mtn.sys ru
 execute if score #kind mtn.sys matches 14 store result score #applied mtn.sys run function mtnpc:forge/apply_enchant_14
 execute if score #kind mtn.sys matches 15 store result score #applied mtn.sys run function mtnpc:forge/apply_enchant_15
 execute if score #kind mtn.sys matches 16 store result score #applied mtn.sys run function mtnpc:forge/apply_enchant_16
+execute if score #kind mtn.sys matches 18 store result score #applied mtn.sys run function mtnpc:forge/apply_enchant_18
 execute unless score #applied mtn.sys matches 1 run return 0
 execute store success score #modified mtn.sys run data modify entity @s HandItems[0] set from storage mtnpc:work item
 execute unless items entity @s weapon.mainhand * run scoreboard players set #modified mtn.sys 0

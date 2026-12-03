@@ -1,57 +1,61 @@
-execute store result score #writes mtg.match run fill 32 91 29 46 91 29 minecraft:air
+execute store result score #writes mtg.match run fill 68 53 44 79 53 45 minecraft:deepslate[axis=y]
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run execute unless block 47 91 29 minecraft:andesite run setblock 47 91 29 minecraft:andesite
+execute store result score #writes mtg.match run fill 69 53 46 79 53 47 minecraft:deepslate[axis=y]
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 38 91 30 47 91 30 minecraft:andesite
+execute store result score #writes mtg.match run fill 6 53 54 8 53 54 minecraft:deepslate[axis=y]
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 34 91 30 37 91 31 minecraft:cobbled_deepslate
+execute store result score #writes mtg.match run fill 10 53 54 15 53 54 minecraft:deepslate[axis=y]
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 38 91 31 46 91 31 minecraft:andesite
+execute store result score #writes mtg.match run fill 0 53 56 0 53 57 minecraft:deepslate[axis=y]
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run execute unless block 47 91 31 minecraft:stone run setblock 47 91 31 minecraft:stone
+execute store result score #writes mtg.match run fill 0 53 59 3 53 59 minecraft:deepslate[axis=y]
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 48 91 16 63 91 27 minecraft:air
+execute store result score #writes mtg.match run execute unless block 8 53 59 minecraft:deepslate[axis=y] run setblock 8 53 59 minecraft:deepslate[axis=y]
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 48 91 28 51 91 28 minecraft:air
+execute store result score #writes mtg.match run fill 0 53 60 2 53 61 minecraft:deepslate[axis=y]
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 52 91 28 58 91 28 minecraft:stone
+execute store result score #writes mtg.match run fill 11 53 55 15 54 55 minecraft:deepslate[axis=y]
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 59 91 28 63 91 28 minecraft:air
+execute store result score #writes mtg.match run fill 14 53 63 15 54 63 minecraft:deepslate[axis=y]
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run execute unless block 48 91 29 minecraft:andesite run setblock 48 91 29 minecraft:andesite
+execute store result score #writes mtg.match run fill 16 53 48 21 53 48 minecraft:deepslate[axis=y]
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 49 91 29 63 91 29 minecraft:stone
+execute store result score #writes mtg.match run fill 16 53 49 22 53 49 minecraft:deepslate[axis=y]
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 48 91 30 52 91 30 minecraft:stone
+execute store result score #writes mtg.match run fill 16 53 50 23 53 50 minecraft:deepslate[axis=y]
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 53 91 30 54 91 30 minecraft:andesite
+execute store result score #writes mtg.match run execute unless block 31 53 51 minecraft:deepslate[axis=y] run setblock 31 53 51 minecraft:deepslate[axis=y]
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 58 91 30 62 91 30 minecraft:stone
+execute store result score #writes mtg.match run fill 16 53 52 31 53 57 minecraft:deepslate[axis=y]
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run execute unless block 63 91 30 minecraft:tuff run setblock 63 91 30 minecraft:tuff
+execute store result score #writes mtg.match run fill 17 53 58 31 53 58 minecraft:deepslate[axis=y]
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 48 91 31 54 91 31 minecraft:andesite
+execute store result score #writes mtg.match run fill 18 53 59 31 53 62 minecraft:deepslate[axis=y]
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 55 91 30 57 91 31 minecraft:granite
+execute store result score #writes mtg.match run fill 17 53 63 31 53 63 minecraft:deepslate[axis=y]
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 58 91 31 60 91 31 minecraft:stone
+execute store result score #writes mtg.match run fill 16 53 51 25 54 51 minecraft:deepslate[axis=y]
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 64 91 16 79 91 28 minecraft:air
+execute store result score #writes mtg.match run fill 32 53 48 47 53 56 minecraft:deepslate[axis=y]
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run execute unless block 64 91 29 minecraft:stone run setblock 64 91 29 minecraft:stone
+execute store result score #writes mtg.match run fill 32 53 57 46 53 58 minecraft:deepslate[axis=y]
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 65 91 29 67 91 29 minecraft:air
+execute store result score #writes mtg.match run fill 32 53 59 47 53 63 minecraft:deepslate[axis=y]
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 68 91 29 70 91 29 minecraft:stone
+execute store result score #writes mtg.match run fill 48 53 48 58 53 48 minecraft:deepslate[axis=y]
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 64 91 30 65 91 30 minecraft:tuff
+execute store result score #writes mtg.match run fill 48 53 49 59 53 49 minecraft:deepslate[axis=y]
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 66 91 30 70 91 30 minecraft:stone
+execute store result score #writes mtg.match run fill 48 53 50 60 53 50 minecraft:deepslate[axis=y]
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 64 91 31 66 91 31 minecraft:tuff
+execute store result score #writes mtg.match run fill 51 53 56 63 53 56 minecraft:deepslate[axis=y]
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 67 91 31 70 91 31 minecraft:stone
+execute store result score #writes mtg.match run fill 53 53 57 63 53 57 minecraft:deepslate[axis=y]
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 71 91 29 79 91 31 minecraft:air
+execute store result score #writes mtg.match run fill 54 53 58 63 53 58 minecraft:deepslate[axis=y]
+scoreboard players operation #changed mtg.match += #writes mtg.match
+execute store result score #writes mtg.match run execute unless block 48 53 61 minecraft:deepslate[axis=y] run setblock 48 53 61 minecraft:deepslate[axis=y]
+scoreboard players operation #changed mtg.match += #writes mtg.match
+execute store result score #writes mtg.match run fill 48 53 62 49 53 62 minecraft:deepslate[axis=y]
 scoreboard players operation #changed mtg.match += #writes mtg.match
 scoreboard players add #part mtg.match 1

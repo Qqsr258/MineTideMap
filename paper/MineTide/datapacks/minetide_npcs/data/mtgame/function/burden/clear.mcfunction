@@ -1,3 +1,5 @@
+execute unless score @s mtg.hud_kg matches 0.. if entity @s[tag=mtn.item_hud] run title @s actionbar {"text":""}
+tag @s remove mtn.item_hud
 execute if score @s mtg.hud_kg matches 0.. run title @s actionbar {"text":""}
 scoreboard players reset @s mtg.hud_kg
 tag @s remove mtg.redraw_weight

@@ -14,6 +14,7 @@ scoreboard players operation #deadline mtg.match = #limit mtg.match
 scoreboard players operation #deadline mtg.match *= #factor mtg.match
 scoreboard players set #phase mtg.match 1
 execute as @a[tag=mtg.member,tag=mtg.play] at @s run function mtgame:kit/enter
+execute if score #practice mtg.match matches 0 run function mtgame:rank/begin
 function mtgame:clock/start
 title @a[tag=mtg.member] reset
 title @a[tag=mtg.member] title {"translate":"minetide.text.d295872179b1","fallback":"矿井开工","color":"gold"}

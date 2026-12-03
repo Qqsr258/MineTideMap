@@ -6,6 +6,8 @@ execute as @a[tag=mtg.kitted,tag=!mtg.inventory_v2] if score @s mtg.round = #rou
 execute as @a[tag=mtg.kitted,scores={mtg.deaths=1..}] unless score @s mtg.revive matches 0.. run function mtgame:death/start
 execute as @a[tag=mtg.kitted,scores={mtg.deaths=1..}] at @s unless entity @s[nbt={Health:0.0f}] run function mtgame:death/settle
 execute as @a[tag=mtg.kitted,tag=mtg.down] at @s run function mtgame:death/wait
+function mtnpc:bank/tick
+execute unless score #phase mtg.match matches 1 run return 0
 function mtgame:recovery/tick
 function mtgame:burden/tick
 function mtgame:match/check_goal

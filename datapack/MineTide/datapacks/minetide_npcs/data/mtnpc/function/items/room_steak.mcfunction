@@ -2,7 +2,7 @@ execute if function mtnpc:items/empty run return 1
 execute unless data storage mtnpc:templates entries.steak summon minecraft:armor_stand run function mtnpc:items/model_steak
 data modify storage mtnpc:txn prototype set from storage mtnpc:templates entries.steak
 data modify storage mtnpc:txn bag set from entity @s Inventory
-scoreboard players set #quantity mtn.sys 6
+scoreboard players set #quantity mtn.sys 3
 scoreboard players set #room mtn.sys 0
 execute store result score #fits mtn.sys run function mtnpc:items/scan
 data remove storage mtnpc:txn bag

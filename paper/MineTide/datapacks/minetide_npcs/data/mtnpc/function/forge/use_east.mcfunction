@@ -7,6 +7,6 @@ execute if score @s mtn.job matches 1..2 if score @s mtn.time matches 1.. run re
 execute unless score #match mtn.sys matches 1 run return run tellraw @s {"translate":"minetide.text.c06a49bac307","fallback":"本局已结束。","color":"gold","italic":false}
 execute if score #east_owner mtn.sys matches 1.. unless score @s mtn.id = #east_owner mtn.sys run return run tellraw @s {"translate":"minetide.text.615ec33ab9f5","fallback":"这座铁砧正在处理另一位队员的装备。","color":"yellow","italic":false}
 execute if score @s mtn.job matches 2 if score @s mtn.time matches -1 run return run function mtnpc:forge/confirm
-execute unless items entity @s weapon.mainhand * run return run tellraw @s {"translate":"minetide.text.0daa013fc6c7","fallback":"手持装备右键升级材质或强化重锤，潜行右键附魔。","color":"gold","italic":false}
+execute unless items entity @s weapon.mainhand * run return run tellraw @s {"translate":"minetide.text.00f484836224","fallback":"主手持装备右键升级材质，潜行右键附魔。","color":"gold","italic":false}
 execute if predicate mtnpc:bank/sneaking run return run function mtnpc:forge/diamond
 function mtnpc:forge/basic
