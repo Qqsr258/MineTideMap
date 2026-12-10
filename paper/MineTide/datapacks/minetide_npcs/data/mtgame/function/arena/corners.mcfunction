@@ -1,7 +1,2 @@
-setblock 60 84 42 minecraft:mossy_stone_brick_stairs[waterlogged=false,half=top,facing=east,shape=inner_left]
-setblock 52 80 49 minecraft:mossy_stone_brick_stairs[waterlogged=false,half=bottom,facing=west,shape=inner_left]
-setblock 62 84 50 minecraft:stone_brick_stairs[waterlogged=false,half=top,facing=south,shape=inner_left]
-setblock 79 78 75 minecraft:deepslate_brick_stairs[waterlogged=false,half=bottom,facing=north,shape=inner_left]
-setblock 79 78 77 minecraft:stone_brick_stairs[waterlogged=false,half=bottom,facing=north,shape=inner_left]
-setblock 89 78 71 minecraft:mossy_stone_brick_stairs[waterlogged=false,half=bottom,facing=east,shape=inner_left]
-setblock 89 79 71 minecraft:stone_brick_stairs[waterlogged=false,half=top,facing=east,shape=inner_left]
+execute if score #active mt.maps matches 2 run return run function mtgame:maps/shaft/arena/corners
+return run function mtgame:maps/classic/arena/corners

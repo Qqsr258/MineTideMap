@@ -3,4 +3,4 @@ execute unless score #east mtn.diamond matches 5.. run return run function mtnpc
 scoreboard players remove #east mtn.diamond 5
 scoreboard players set #east mtn.vitality 1
 function mtnpc:perks/refresh
-tellraw @a[team=mt_east] {"translate":"minetide.text.9f5dcf78279f","fallback":"东翼已解锁生命上限升级，全队生效至本局结束。","color":"green"}
+tellraw @a[team=mt_east] {"translate":"minetide.text.9f5dcf78279f","fallback":"橙队已解锁生命上限升级，全队生效至本局结束。","color":"green"}

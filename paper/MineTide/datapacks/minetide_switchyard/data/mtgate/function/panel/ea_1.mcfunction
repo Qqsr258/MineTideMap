@@ -23,4 +23,5 @@ scoreboard players set @s mtg.panel 14
 scoreboard players operation @s mtg.rev = #ea mtg.rev
 scoreboard players operation @s mtg.beat = #clock mtg.sys
 scoreboard players set @s mtg.work 50
+execute if entity @s[tag=mtg.asym] run scoreboard players set @s mtg.work 25
 function mtgate:work/progress

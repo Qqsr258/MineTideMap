@@ -1,0 +1,2 @@
+summon minecraft:item_display 36.80 79.00 21.24 {UUID:[I;-1258364377,76894999,-1964247165,-790534337],Tags:["mtn.visual.north","mtn.visual.north.hammer"],NoGravity:1b,Invulnerable:1b,shadow_radius:0f,item_display:"fixed",item:{id:"minecraft:mace",count:1},transformation:{translation:[0.00000f,0.66000f,0.00000f],scale:[0.60000f,0.60000f,0.60000f],left_rotation:[0.00000f,0.00000f,0.00000f,1.00000f],right_rotation:[-0.21644f,-0.00000f,-0.00000f,0.97630f]}}
+scoreboard players reset b4fee227-0495-5317-8aeb-f783d0e1673f mtn.sys

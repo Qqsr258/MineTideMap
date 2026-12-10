@@ -1,0 +1,26 @@
+{
+  "criteria": {
+    "received": {
+      "trigger": "minecraft:thrown_item_picked_up_by_player",
+      "conditions": {
+        "item": {
+          "items": "minecraft:emerald",
+          "predicates": {
+            "minecraft:custom_data": {
+              "mtach_delivery": {
+                "pending": true
+              }
+            }
+          }
+        },
+        "entity": {
+          "type": "minecraft:marker",
+          "nbt": "{Tags:[\"mtach.delivery_source\"]}"
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "mtach:delivery/pickup"
+  }
+}

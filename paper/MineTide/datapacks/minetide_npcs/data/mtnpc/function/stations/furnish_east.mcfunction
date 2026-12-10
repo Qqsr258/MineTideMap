@@ -1,0 +1,5 @@
+execute if block 92 80 121 #minecraft:wall_signs run data modify block 92 80 121 front_text.messages set value ["{\"translate\":\"minetide.text.5da9a1e3f615\",\"fallback\":\"橙队矿棚\"}","{\"translate\":\"minetide.text.0898e7598c2a\",\"fallback\":\"3 × 3 交矿区\"}","{\"translate\":\"minetide.text.ea5d7f685200\",\"fallback\":\"踩上自动存矿\"}","{\"translate\":\"minetide.text.90e27ff197b0\",\"fallback\":\"出棚沿铁轨北行\"}"]
+execute if block 82 80 121 #minecraft:wall_signs run data modify block 82 80 121 front_text.messages set value ["{\"text\":\"赛况屏幕\"}","{\"text\":\"中央潮口 · 环线\"}","{\"text\":\"队库及目标\"}","{\"text\":\"怪潮实时位置\"}"]
+setblock 79 78 118 minecraft:spruce_slab[type=top] keep
+setblock 79 78 119 minecraft:spruce_slab[type=top] keep
+data modify storage mtnpc:shaft furnishings.east set value 1b

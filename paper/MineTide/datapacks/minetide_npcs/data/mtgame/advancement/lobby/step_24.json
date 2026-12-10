@@ -1,1 +1,0 @@
-{"criteria": {"use": {"trigger": "minecraft:player_interacted_with_entity", "conditions": {"entity": {"type": "minecraft:interaction", "nbt": "{Tags:[\"mtg.panel_step_24\"]}"}}}}, "rewards": {"function": "mtgame:lobby/click/step_24"}}

@@ -62,6 +62,7 @@ execute unless loaded 64 78 112 run return run function mtgame:arena/wait_for_ch
 execute unless loaded 80 78 112 run return run function mtgame:arena/wait_for_chunks
 execute unless loaded 96 78 112 run return run function mtgame:arena/wait_for_chunks
 execute unless loaded 112 78 112 run return run function mtgame:arena/wait_for_chunks
+execute if score #build mt.maps matches 1..2 run return run function mtengine:build_tick
 execute if score #op mtg.match matches 1 run return run function mtgame:match/begin
 function mtgame:arena/clear_arrows
 function mtgame:arena/step

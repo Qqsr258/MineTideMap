@@ -1,5 +1,2 @@
-function mtgame:kit/teleport
-execute if entity @s[team=mt_north] in minecraft:overworld run spawnpoint @s 40 78 24 0
-execute if entity @s[team=mt_east] in minecraft:overworld run spawnpoint @s 104 78 88 90
-function mtnpc:perks/vitality
-effect give @s minecraft:instant_health 1 8 true
+execute if score #active mt.maps matches 2 run return run function mtgame:maps/shaft/kit/spawn
+return run function mtgame:maps/classic/kit/spawn

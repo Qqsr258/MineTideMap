@@ -1,0 +1,1 @@
+{"criteria":{"use":{"trigger":"minecraft:player_interacted_with_entity","conditions":{"entity":{"type":"minecraft:interaction","nbt":"{Tags:[\"mtwall.use_prev\"]}"}}}},"rewards":{"function":"mtmaps:ui/grid/click_prev"}}

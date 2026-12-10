@@ -1,0 +1,6 @@
+execute if score @s mt.dleft matches 6 run return run tp @s 63.50000000 78.83333333 53.66666667 0 0
+execute if score @s mt.dleft matches 5 run return run tp @s 63.50000000 78.66666667 53.83333333 0 0
+execute if score @s mt.dleft matches 4 run return run tp @s 63.50000000 78.50000000 54.00000000 0 0
+execute if score @s mt.dleft matches 3 run return run tp @s 63.50000000 78.33333333 54.16666667 0 0
+execute if score @s mt.dleft matches 2 run return run tp @s 63.50000000 78.16666667 54.33333333 0 0
+execute if score @s mt.dleft matches 1 run return run tp @s 63.50000000 78.00000000 54.50000000 0 0

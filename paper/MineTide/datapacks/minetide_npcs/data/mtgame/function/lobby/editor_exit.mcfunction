@@ -1,9 +1,2 @@
-execute unless score #phase mtg.match matches 0 run return run tellraw @s ["",{"translate":"minetide.text.4a814da13691","fallback":"本轮已经锁定。请等待返回大厅。","color":"yellow"}]
-execute unless entity @s[tag=mtg.member,tag=mtg.was_creative] run return 0
-function mtgame:lobby/return
-effect clear @s minecraft:saturation
-gamemode creative @s
-tag @s remove mtg.member
-tag @s remove mtg.was_creative
-execute in minecraft:overworld run tp @s 40.5 78 24.5
-execute in minecraft:overworld run spawnpoint @s 40 78 24
+execute if score #active mt.maps matches 2 run return run function mtgame:maps/shaft/lobby/editor_exit
+return run function mtgame:maps/classic/lobby/editor_exit

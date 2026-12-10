@@ -1,0 +1,2 @@
+$execute if score #choice mt.maps matches $(choice) run data modify entity ccd9af40-98ad-5acf-aa94-a48290644e65 text set value "{\"translate\":\"$(label)\",\"fallback\":\"$(fallback)\",\"bold\":true,\"color\":\"green\"}"
+$execute unless score #choice mt.maps matches $(choice) run data modify entity ccd9af40-98ad-5acf-aa94-a48290644e65 text set value "{\"translate\":\"$(label)\",\"fallback\":\"$(fallback)\",\"bold\":true,\"color\":\"white\"}"

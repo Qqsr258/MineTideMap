@@ -1,0 +1,1 @@
+$execute if score #phase mtg.match matches 1 as @a[tag=mtg.kitted,tag=mtg.play,tag=!mtg.down,gamemode=!spectator,nbt={UUID:$(owner)},limit=1] run function mtguard:alarm {post:"$(post)",limit:$(limit)}

@@ -1,0 +1,6 @@
+scoreboard players set #dest mt.field 27
+scoreboard players set #gx mt.field 66
+scoreboard players set #gy mt.field 78
+scoreboard players set #gz mt.field 60
+data modify storage mttide:field_work goalpos set value [66.5d,78d,60.5d]
+execute positioned 66.5 78 60.5 if entity @s[distance=..0.60] run scoreboard players set #near mt.field 1

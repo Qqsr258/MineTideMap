@@ -1,4 +1,4 @@
-怪潮矿井 MineTide | Paper 1.21.4 移植说明
+怪潮矿井 MineTide | Paper v1.1.0（Minecraft 1.21.4）移植说明
 
 安装位置
 本包按服务器根目录排列。把它用于独立的小游戏实例，MineTide 需要作为主世界运行。游戏会分队、传送玩家，并使用服务器的记分板。若要与生存服共用入口，可把此实例接在现有代理后面。
@@ -20,6 +20,6 @@ plugins/MineTideShop/resources.zip 是给玩家分发的中英文资源包。默
 若 server.properties 已配置 resource-pack，商店插件会让该配置接管分发。要同时保留服务器原有资源，请把两者合并后更新下载地址和 SHA-1。玩家进服接受资源包后，界面会跟随客户端语言。
 
 首次验收
-• 控制台运行 plugins，确认 MineTideShop 和 MineTideSpeedStick 已启用。运行 minecraft:datapack list enabled，确认有 file/minetide_arrival、file/minetide_switchyard、file/minetide_npcs。
-• 新玩家进服应到达大厅，能看到规则书、选队地砖和设置墙。单人验收时先选队，再从大厅开启「单人测试」；输入 /trigger mt.exit 可退出并还原矿井。正式局需要两翼各有至少一人。
+• 控制台运行 plugins，确认 MineTideShop 和 MineTideSpeedStick 已启用。运行 minecraft:datapack list enabled，确认有 file/minetide_arrival、file/minetide_switchyard、file/minetide_npcs、file/minetide_maps。
+• 新玩家进服应到达大厅，能看到规则书、选队地砖和设置墙。单人验收时先选队，再从大厅开启「单人测试」；输入 /trigger mt.exit 可退出并还原矿井。正式局需要青队和橙队各有至少一人。
 • 在己方基地右键商人，应打开六行「商店」，有售价 4 钻石的队伍背包升级。铁匠、闸门、矿点与怪潮由地图内置数据包运行。

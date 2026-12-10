@@ -1,4 +1,2 @@
-execute if score #north_rate mtn.sys matches 1 run data merge entity b4fee227-0495-5317-8aeb-f783d0e1673f {start_interpolation:0,interpolation_duration:6,transformation:{translation:[0.00000f,0.42000f,0.04000f],scale:[0.60000f,0.60000f,0.60000f],left_rotation:[0.00000f,0.00000f,0.00000f,1.00000f],right_rotation:[0.14781f,0.00000f,0.00000f,0.98902f]}}
-execute if score #north_rate mtn.sys matches 2 run data merge entity b4fee227-0495-5317-8aeb-f783d0e1673f {start_interpolation:0,interpolation_duration:3,transformation:{translation:[0.00000f,0.42000f,0.04000f],scale:[0.60000f,0.60000f,0.60000f],left_rotation:[0.00000f,0.00000f,0.00000f,1.00000f],right_rotation:[0.14781f,0.00000f,0.00000f,0.98902f]}}
-execute if score #north_rate mtn.sys matches 4 run data merge entity b4fee227-0495-5317-8aeb-f783d0e1673f {start_interpolation:0,interpolation_duration:2,transformation:{translation:[0.00000f,0.42000f,0.04000f],scale:[0.60000f,0.60000f,0.60000f],left_rotation:[0.00000f,0.00000f,0.00000f,1.00000f],right_rotation:[0.14781f,0.00000f,0.00000f,0.98902f]}}
-execute positioned 36.50 79.075 21.50 run playsound minecraft:block.anvil.place block @a[distance=..16] ~ ~ ~ 0.75 1
+execute if score #active mt.maps matches 2 run return run function mtnpc:maps/shaft/visual/north/rebound
+return run function mtnpc:maps/classic/visual/north/rebound

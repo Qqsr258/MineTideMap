@@ -1,0 +1,2 @@
+execute if score #w3 mt.gate matches 1 run return 8
+return 0

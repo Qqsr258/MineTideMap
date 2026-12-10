@@ -3,4 +3,4 @@ execute unless score #east mtn.diamond matches 3.. run return run function mtnpc
 scoreboard players remove #east mtn.diamond 3
 scoreboard players set #east mtn.speed 1
 function mtnpc:perks/refresh
-tellraw @a[team=mt_east] {"translate":"minetide.text.f2927a42273e","fallback":"东翼已解锁速度 I，全队生效至本局结束。","color":"green"}
+tellraw @a[team=mt_east] {"translate":"minetide.text.f2927a42273e","fallback":"橙队已解锁速度 I，全队生效至本局结束。","color":"green"}

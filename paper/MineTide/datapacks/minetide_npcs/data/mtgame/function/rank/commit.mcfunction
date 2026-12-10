@@ -10,3 +10,4 @@ scoreboard players operation #kills mtg.rank += #delta mtg.rank
 $execute store result storage mtgame:rank records[$(i)].games int 1 run scoreboard players get #games mtg.rank
 $execute store result storage mtgame:rank records[$(i)].wins int 1 run scoreboard players get #wins mtg.rank
 $execute store result storage mtgame:rank records[$(i)].kills int 1 run scoreboard players get #kills mtg.rank
+execute if score #side mtg.rank = #winner mtg.match run function mtach:pvp/win_committed with storage mtgame:rank_work entry

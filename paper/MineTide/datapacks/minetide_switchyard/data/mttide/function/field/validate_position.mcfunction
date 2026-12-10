@@ -1,4 +1,2 @@
-$execute positioned $(x) $(floor) $(z) unless function mttide:field/surface run return 0
-$execute if score #height mt.field matches 2.. positioned $(x) $(floor) $(z) unless block ~ ~2 ~ #mttide:field/clear run return 0
-$execute if score #height mt.field matches 3.. positioned $(x) $(floor) $(z) unless block ~ ~3 ~ #mttide:field/clear run return 0
-return 1
+$execute if score #active mt.maps matches 2 run return run function mttide:maps/shaft/field/validate_position {floor:"$(floor)",x:"$(x)",z:"$(z)"}
+$return run function mttide:maps/classic/field/validate_position {floor:"$(floor)",x:"$(x)",z:"$(z)"}

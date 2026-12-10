@@ -1,4 +1,2 @@
-execute unless items entity @s weapon.mainhand minecraft:echo_shard[minecraft:custom_data~{mtgate:"switchyard_pull"}] run return 0
-execute unless function mtroller:open run return 0
-function mtgate:tool/spend
-return 1
+execute if score #active mt.maps matches 2 run return run function mtroller:maps/shaft/open_lever
+return run function mtroller:maps/classic/open_lever

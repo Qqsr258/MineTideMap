@@ -17,4 +17,5 @@ execute if score @s mtr.hand matches 1.. if score @s mtr.side matches 0 run retu
 scoreboard players set @s mtr.side 0
 scoreboard players operation @s mtr.beat = #clock mt.roll
 scoreboard players set @s mtr.hand 50
+execute if entity @s[tag=mtg.asym] run scoreboard players set @s mtr.hand 25
 function mtroller:hand/progress

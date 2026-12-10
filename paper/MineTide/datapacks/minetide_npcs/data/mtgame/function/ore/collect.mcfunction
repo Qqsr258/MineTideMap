@@ -1,2 +1,2 @@
-execute if score #phase mtg.match matches 1 as @a[tag=mtg.play,tag=mtg.kitted] if items entity @s weapon.mainhand #minecraft:pickaxes[minecraft:can_break={predicates:[{blocks:"#mtgame:mineable"}]},!minecraft:enchantments~[{enchantments:"mtgame:mine_ore"}]] run item modify entity @s weapon.mainhand {function:"minecraft:set_enchantments",enchantments:{"mtgame:mine_ore":1}}
-execute as @e[type=minecraft:item,x=17,dx=63,y=72,dy=10,z=48,dz=63,nbt={Item:{components:{"minecraft:custom_data":{mtg_ore:{}}}}}] run function mtgame:ore/deliver
+execute if score #active mt.maps matches 2 run return run function mtgame:maps/shaft/ore/collect
+return run function mtgame:maps/classic/ore/collect

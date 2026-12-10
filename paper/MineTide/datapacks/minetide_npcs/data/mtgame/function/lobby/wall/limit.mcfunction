@@ -1,3 +1,3 @@
-$data modify entity 1b248aee-98ae-5d43-a8a2-c9e05b734661 text set value "[\"\",{\"translate\":\"minetide.text.d1d8967fb51e\",\"fallback\":\"对局时限\",\"bold\":true,\"color\":\"gold\"},\"\\n\",{\"text\":\"$(value) \",\"color\":\"white\"},{\"translate\":\"minetide.text.28bf227b9bf7\",\"fallback\":\"分钟\",\"color\":\"white\"},{\"text\":\"\\n0 – 60\",\"color\":\"gray\"}]"
-execute if score #limit mtg.match matches 0 run data modify entity 1b248aee-98ae-5d43-a8a2-c9e05b734661 text set value "[\"\",{\"translate\":\"minetide.text.d1d8967fb51e\",\"fallback\":\"对局时限\",\"bold\":true,\"color\":\"gold\"},\"\\n\",{\"translate\":\"minetide.text.6178e743c157\",\"fallback\":\"不限时\",\"color\":\"white\"},{\"text\":\"\\n0 – 60\",\"color\":\"gray\"}]"
-scoreboard players operation #shown_limit mtg.match = #limit mtg.match
+$data modify entity cb96de6f-adb9-5bfc-a23e-b1e062f8f67f text set value "{\"translate\":\"minetide.wall.value_limit\",\"fallback\":\"%s 分钟\",\"color\":\"white\",\"bold\":true,\"with\":[{\"text\":\"$(value)\"}]}"
+execute if score #limit mtg.match matches 0 run data modify entity cb96de6f-adb9-5bfc-a23e-b1e062f8f67f text set value "{\"translate\":\"minetide.wall.unlimited\",\"fallback\":\"无时限\",\"color\":\"white\",\"bold\":true}"
+scoreboard players operation #wall_limit mtg.match = #limit mtg.match

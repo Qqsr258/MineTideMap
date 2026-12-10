@@ -1,5 +1,2 @@
-execute unless dimension minecraft:overworld run return 0
-execute unless function mtgate:gate/eb/valid run return 0
-execute if score #eb mt.gate matches 0 run function mtgate:gate/eb/apply_0
-execute if score #eb mt.gate matches 1 run function mtgate:gate/eb/apply_1
-scoreboard players set #eb mtg.sys 1
+execute if score #active mt.maps matches 2 run return run function mtgate:maps/shaft/sync/eb
+return run function mtgate:maps/classic/sync/eb

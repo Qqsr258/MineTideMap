@@ -1,3 +1,2 @@
-execute if score @s mt.mode matches 2 run return run function mttide:pursuit/regroup
-execute if score @s mt.mode matches 0 run return run function mttide:pursuit/lane
-function mttide:pursuit/exit_first
+execute if score #active mt.maps matches 2 run return run function mttide:maps/shaft/pursuit/travel
+return run function mttide:maps/classic/pursuit/travel

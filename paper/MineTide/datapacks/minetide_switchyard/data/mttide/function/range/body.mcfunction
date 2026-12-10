@@ -1,9 +1,2 @@
-execute positioned ~-0.29 ~ ~-0.29 unless block ~ ~ ~ #mttide:field/clear run return 0
-execute positioned ~-0.29 ~ ~-0.29 unless block ~ ~1 ~ #mttide:field/clear run return 0
-execute positioned ~-0.29 ~ ~0.29 unless block ~ ~ ~ #mttide:field/clear run return 0
-execute positioned ~-0.29 ~ ~0.29 unless block ~ ~1 ~ #mttide:field/clear run return 0
-execute positioned ~0.29 ~ ~-0.29 unless block ~ ~ ~ #mttide:field/clear run return 0
-execute positioned ~0.29 ~ ~-0.29 unless block ~ ~1 ~ #mttide:field/clear run return 0
-execute positioned ~0.29 ~ ~0.29 unless block ~ ~ ~ #mttide:field/clear run return 0
-execute positioned ~0.29 ~ ~0.29 unless block ~ ~1 ~ #mttide:field/clear run return 0
-return 1
+execute if score #active mt.maps matches 2 run return run function mttide:maps/shaft/range/body
+return run function mttide:maps/classic/range/body

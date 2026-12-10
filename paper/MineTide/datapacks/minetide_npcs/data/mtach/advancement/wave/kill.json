@@ -1,0 +1,39 @@
+{
+  "criteria": {
+    "kill": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "#mttide:runners",
+              "nbt": "{Tags:[\"mt_tide\"]}"
+            }
+          },
+          {
+            "condition": "minecraft:inverted",
+            "term": {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {"nbt": "{Tags:[\"mtg.guard\"]}"}
+            }
+          },
+          {
+            "condition": "minecraft:inverted",
+            "term": {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {"nbt": "{Tags:[\"mtn.station\"]}"}
+            }
+          }
+        ],
+        "killing_blow": {
+          "source_entity": {"type": "minecraft:player"}
+        }
+      }
+    }
+  },
+  "rewards": {"function": "mtach:wave/kill"}
+}

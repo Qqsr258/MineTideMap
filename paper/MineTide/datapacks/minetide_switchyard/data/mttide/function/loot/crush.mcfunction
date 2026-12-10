@@ -6,3 +6,4 @@ execute if score @s mt.tier matches 3 run function mttide:loot/roll_3
 execute if score @s mt.tier matches 4 run function mttide:loot/roll_4
 execute if score @s mt.tier matches 5 run function mttide:loot/roll_5
 function mttide:mob/retire
+execute if entity @s[type=#mttide:runners,tag=!mtg.guard,tag=!mtn.station,nbt={Health:0f}] run scoreboard players add #gate_crushed mtg.sys 1

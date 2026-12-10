@@ -1,9 +1,11 @@
 execute unless score #phase mtg.match matches 0 run return 0
 function mtgame:match/roster
-execute unless score #north mtg.match matches 1..4 run return run tellraw @a[tag=mtg.member] {"translate":"minetide.text.7ede186ce807","fallback":"正式局需要两翼各有 1 至 4 名玩家。","color":"yellow"}
-execute unless score #east mtg.match matches 1..4 run return run tellraw @a[tag=mtg.member] {"translate":"minetide.text.7ede186ce807","fallback":"正式局需要两翼各有 1 至 4 名玩家。","color":"yellow"}
+execute unless score #north mtg.match matches 1..4 run return run tellraw @a[tag=mtg.member] {"translate":"minetide.text.7ede186ce807","fallback":"正式局需要两队各有 1 至 4 名玩家。","color":"yellow"}
+execute unless score #east mtg.match matches 1..4 run return run tellraw @a[tag=mtg.member] {"translate":"minetide.text.7ede186ce807","fallback":"正式局需要两队各有 1 至 4 名玩家。","color":"yellow"}
 scoreboard players set #practice mtg.match 0
 scoreboard players set #countdown mtg.match 100
 title @a[tag=mtg.member] times 0 25 0
 scoreboard players set #op mtg.match 1
+function mtmaps:select_round
 function mtgame:arena/prepare
+execute unless score #next mt.maps = #active mt.maps run function mtengine:request

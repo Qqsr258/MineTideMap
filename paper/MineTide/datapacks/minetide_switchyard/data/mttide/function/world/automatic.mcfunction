@@ -1,3 +1,2 @@
-scoreboard players set #demo mt.wave 0
-execute store result score #source mt.wave run random value 0..1
-function mttide:world/start
+execute if score #active mt.maps matches 2 run return run function mttide:maps/shaft/world/automatic
+return run function mttide:maps/classic/world/automatic

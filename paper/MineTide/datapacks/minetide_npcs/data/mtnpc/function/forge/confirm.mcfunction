@@ -21,6 +21,8 @@ execute if score @s mtn.kind matches 10 store result score #paid mtn.sys run fun
 execute if score @s mtn.kind matches 11..18 unless score @s mtn.kind matches 17 store result score #paid mtn.sys run function mtnpc:market/pay_enchant
 execute unless score #paid mtn.sys matches 1 run return 0
 scoreboard players set @s mtn.time 480
+scoreboard players reset @s mtach.order
+execute if function mtach:player/ensure_participant run scoreboard players operation @s mtach.order = #round mtg.match
 function mtnpc:forge/bind
 playsound minecraft:block.anvil.use block @s ~ ~ ~ 0.6 1
 tellraw @s {"translate":"minetide.text.9c872a9ff008","fallback":"队库已扣款，开始锻造。","color":"aqua","italic":false}

@@ -1,6 +1,7 @@
 scoreboard objectives add mtg.match dummy
 scoreboard objectives add mtg.round dummy
 scoreboard objectives add mtg.tickets dummy
+function mtgame:sidebar/load
 execute in minecraft:overworld run function mtgame:containers/load
 scoreboard objectives add mtg.deaths deathCount
 scoreboard objectives add mtg.guard dummy

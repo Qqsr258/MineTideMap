@@ -1,0 +1,24 @@
+{
+  "criteria": {
+    "raw": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:emerald",
+            "predicates": {
+              "minecraft:custom_data": {
+                "mtach_delivery": {
+                  "pending": true
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "function": "mtach:delivery/unclaimed"
+  }
+}

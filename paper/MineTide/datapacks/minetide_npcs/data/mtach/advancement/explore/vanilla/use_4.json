@@ -1,0 +1,32 @@
+{
+  "criteria": {
+    "press": {
+      "trigger": "minecraft:default_block_use",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "dimension": "minecraft:overworld",
+              "position": {
+                "x": 88.5,
+                "y": 86.5,
+                "z": 51.5
+              }
+            }
+          },
+          {
+            "condition": "minecraft:block_state_property",
+            "block": "minecraft:polished_blackstone_button",
+            "properties": {
+              "powered": "true"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "function": "mtach:explore/vanilla/use_4"
+  }
+}

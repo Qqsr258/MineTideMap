@@ -1,4 +1,2 @@
-$execute unless entity @e[type=minecraft:text_display,tag=mtn.pin_east_$(id),limit=1] run summon minecraft:text_display 110.935 $(y) $(u) {Tags:["mtn.wave_pin","mtn.pin_east_$(id)"],Rotation:[90f,0f],billboard:"fixed",alignment:"center",background:0,shadow:1b,brightness:{block:15,sky:15},transformation:{scale:[0.61f,0.61f,1f],translation:[0f,0f,0f],left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f]}}
-$execute as @e[type=minecraft:text_display,tag=mtn.pin_east_$(id),limit=1] unless score @s mtn.sys matches $(dir) run data modify entity @s text set from storage mtnpc:radar icons[$(dir)]
-$scoreboard players set @e[type=minecraft:text_display,tag=mtn.pin_east_$(id),limit=1] mtn.sys $(dir)
-$tag @e[type=minecraft:text_display,tag=mtn.pin_east_$(id),limit=1] remove mtn.pin_old
+$execute if score #active mt.maps matches 2 run return run function mtnpc:maps/shaft/screen/radar/east {dir:"$(dir)",id:"$(id)",u:"$(u)",y:"$(y)"}
+$return run function mtnpc:maps/classic/screen/radar/east {dir:"$(dir)",id:"$(id)",u:"$(u)",y:"$(y)"}

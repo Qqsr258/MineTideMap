@@ -1,0 +1,6 @@
+execute if score #north mtn.haste matches 1 run return run tellraw @s {"translate":"minetide.text.2cb902cac360","fallback":"本队本局已解锁急迫 I。","color":"gold"}
+execute unless score #north mtn.diamond matches 2.. run return run function mtnpc:market/short_diamond
+scoreboard players remove #north mtn.diamond 2
+scoreboard players set #north mtn.haste 1
+function mtnpc:perks/refresh
+tellraw @a[team=mt_north] {"translate":"minetide.text.c025df154d6d","fallback":"青队已解锁急迫 I，全队生效至本局结束。","color":"green"}

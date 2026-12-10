@@ -1,1 +1,2 @@
-tellraw @s [{"translate":"minetide.text.2f0a7d781e36","fallback":"北翼仓库　","color":"aqua"},{"translate":"minetide.text.60225e3a4459","fallback":"铁 "},{"score":{"name":"#north","objective":"mtn.iron"}},{"text":"　"},{"translate":"minetide.text.18dde618ce60","fallback":"金 "},{"score":{"name":"#north","objective":"mtn.gold"}},{"text":"　"},{"translate":"minetide.text.41d20125f0b7","fallback":"钻石 "},{"score":{"name":"#north","objective":"mtn.diamond"}},{"text":"　"}]
+execute if score #active mt.maps matches 2 run return run function mtnpc:maps/shaft/ui/balance/shop_north
+return run function mtnpc:maps/classic/ui/balance/shop_north

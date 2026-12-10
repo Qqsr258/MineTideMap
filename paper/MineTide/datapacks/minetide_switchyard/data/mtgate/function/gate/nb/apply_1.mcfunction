@@ -1,5 +1,2 @@
-execute unless dimension minecraft:overworld run return 0
-fill 48 78 59 48 80 61 minecraft:waxed_copper_grate replace #mtgate:air
-fill 43 78 55 45 80 55 minecraft:air replace minecraft:waxed_copper_grate
-execute unless block 48 81 60 minecraft:waxed_copper_bulb[lit=false,powered=false] run setblock 48 81 60 minecraft:waxed_copper_bulb[lit=false,powered=false]
-execute unless block 44 81 55 minecraft:waxed_copper_bulb[lit=true,powered=false] run setblock 44 81 55 minecraft:waxed_copper_bulb[lit=true,powered=false]
+execute if score #active mt.maps matches 2 run return run function mtgate:maps/shaft/gate/nb/apply_1
+return run function mtgate:maps/classic/gate/nb/apply_1

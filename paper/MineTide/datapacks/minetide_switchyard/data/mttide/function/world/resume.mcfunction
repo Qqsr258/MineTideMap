@@ -4,6 +4,7 @@ execute unless score #total mt.wave matches 1.. run function mttide:world/legacy
 function mttide:world/split_quota
 execute if score #phase mtg.match matches 1 run function mttide:world/strength
 execute as @e[type=minecraft:husk,tag=mt_tide,tag=!mt_fixed_runner,distance=0..] if score @s mt.id = #round mt.wave at @s run function mttide:mob/migrate
+execute as @e[type=minecraft:husk,tag=mt_tide,tag=mt_fixed_runner,tag=!mt.husk_hp6,nbt=!{Health:0f},distance=0..] if score @s mt.id = #round mt.wave at @s run function mttide:mob/strength
 scoreboard players operation #expected mt.wave = #alive mt.wave
 execute if score #c0_0 mt.hold matches 1 run forceload add 0 0
 execute unless score #c0_0 mt.hold matches 1 store success score #c0_0 mt.hold run forceload add 0 0

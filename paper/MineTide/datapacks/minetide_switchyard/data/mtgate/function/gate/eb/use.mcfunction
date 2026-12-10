@@ -1,3 +1,2 @@
-execute unless dimension minecraft:overworld run return 0
-execute if score #eb mt.gate matches 1 run return run function mtgate:gate/eb/select_0
-execute if score #eb mt.gate matches 0 run return run function mtgate:gate/eb/select_1
+execute if score #active mt.maps matches 2 run return run function mtgate:maps/shaft/gate/eb/use
+return run function mtgate:maps/classic/gate/eb/use

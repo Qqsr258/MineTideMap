@@ -1,3 +1,5 @@
+data remove storage mtach:gate roller
+execute if function mtach:player/ensure_round run function mtach:gate/roller_begin
 scoreboard players set #remaining mt.roll 0
 scoreboard players set #left mt.roll 6
 scoreboard players set #passable mt.roll 0

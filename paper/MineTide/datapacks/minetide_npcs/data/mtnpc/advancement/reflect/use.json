@@ -1,1 +1,0 @@
-{"criteria":{"consume":{"trigger":"minecraft:consume_item","conditions":{"item":{"items":"minecraft:armadillo_scute","predicates":{"minecraft:custom_data":"{mt_reflect:1b}"}}}}},"rewards":{"function":"mtnpc:reflect/use"}}

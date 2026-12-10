@@ -1,0 +1,1 @@
+{"criteria": {"use": {"trigger": "minecraft:player_interacted_with_entity", "conditions": {"entity": {"type": "minecraft:interaction", "nbt": "{Tags:[\"mtg.panel_select_limit_0\"]}"}}}}, "rewards": {"function": "mtgame:lobby/click/select_limit_0"}}

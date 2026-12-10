@@ -1,4 +1,2 @@
-data modify storage mtgame:ore delivery set from entity @s Item
-data modify storage mtgame:ore delivery.owner set from entity @s Item.components."minecraft:custom_data".mtg_ore.owner
-function mtgame:ore/give with storage mtgame:ore delivery
-data remove storage mtgame:ore delivery
+execute if score #active mt.maps matches 2 run return run function mtgame:maps/shaft/ore/deliver
+return run function mtgame:maps/classic/ore/deliver

@@ -1,5 +1,2 @@
-scoreboard players set @s mt.mode 4
-scoreboard players set @s mt.wait 0
-scoreboard players set @s mt.target 0
-scoreboard players set @s mt.miss 0
-execute if score #route mt.ai matches 2 run function mttide:mob/arrive
+execute if score #active mt.maps matches 2 run return run function mttide:maps/shaft/pursuit/exit_step
+return run function mttide:maps/classic/pursuit/exit_step

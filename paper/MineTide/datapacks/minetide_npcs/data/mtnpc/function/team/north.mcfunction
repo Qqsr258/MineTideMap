@@ -1,2 +1,2 @@
-team join mt_north @s
-tellraw @s {"translate":"minetide.text.5862b93655ed","fallback":"你属于北翼。踏上己方交矿区即可存入矿物。","color":"aqua"}
+execute if score #active mt.maps matches 2 run return run function mtnpc:maps/shaft/team/north
+return run function mtnpc:maps/classic/team/north

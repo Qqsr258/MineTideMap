@@ -1,3 +1,2 @@
-scoreboard players set #issued mt.squad 0
-data remove storage mttide:squads state
-function mttide:squad/clear_routes
+execute if score #active mt.maps matches 2 run return run function mttide:maps/shaft/squad/reset
+return run function mttide:maps/classic/squad/reset

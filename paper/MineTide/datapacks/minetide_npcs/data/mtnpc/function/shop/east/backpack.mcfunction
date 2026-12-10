@@ -4,4 +4,4 @@ scoreboard players remove #east mtn.diamond 4
 scoreboard players set #east mtn.backpack 1
 function mtnpc:perks/refresh
 tag @a[team=mt_east] add mtg.redraw_weight
-tellraw @a[team=mt_east] {"translate":"minetide.text.007b4c3a140a","fallback":"东翼已解锁背包升级，全队生效至本局结束。","color":"green"}
+tellraw @a[team=mt_east] {"translate":"minetide.text.007b4c3a140a","fallback":"橙队已解锁背包升级，全队生效至本局结束。","color":"green"}

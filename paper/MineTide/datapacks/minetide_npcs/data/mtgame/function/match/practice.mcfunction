@@ -5,4 +5,6 @@ scoreboard players set #practice mtg.match 1
 scoreboard players set #countdown mtg.match 100
 title @a[tag=mtg.member] times 0 25 0
 scoreboard players set #op mtg.match 1
+function mtmaps:select_round
 function mtgame:arena/prepare
+execute unless score #next mt.maps = #active mt.maps run function mtengine:request

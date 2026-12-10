@@ -1,7 +1,2 @@
-function mttide:spawn/setup
-function mttide:nav/start_n
-scoreboard players add #cadence mt.wave 1
-scoreboard players set #delay mt.wave 9
-execute if score #cadence mt.wave matches 3 run scoreboard players set #delay mt.wave 8
-execute if score #cadence mt.wave matches 3 run scoreboard players set #cadence mt.wave 0
-execute if score #sent mt.wave = #half mt.wave run scoreboard players set #delay mt.wave 127
+execute if score #active mt.maps matches 2 run return run function mttide:maps/shaft/spawn/merged_n
+return run function mttide:maps/classic/spawn/merged_n

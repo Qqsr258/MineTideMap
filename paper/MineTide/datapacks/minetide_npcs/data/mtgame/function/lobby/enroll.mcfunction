@@ -6,5 +6,6 @@ scoreboard players set @s mt.goal -2147483648
 scoreboard players set @s mt.limit -2147483648
 scoreboard players set @s mt.growth -2147483648
 scoreboard players set @s mt.wavegap -2147483648
+scoreboard players set @s mt.asym -2147483648
 function mtgame:lobby/return
 function mtgame:lobby/menu

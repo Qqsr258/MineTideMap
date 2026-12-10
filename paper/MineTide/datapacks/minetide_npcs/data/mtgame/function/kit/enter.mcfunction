@@ -8,6 +8,8 @@ tag @s remove mtg.settled
 advancement revoke @s only mtgame:equipment_change
 tag @s remove mtg.inventory_v2
 scoreboard players operation @s mtg.round = #round mtg.match
+execute if score #asym_round mtg.match matches 1 if entity @s[team=mt_north] run tag @s add mtg.asym
+execute if score #asym_round mtg.match matches 2 if entity @s[team=mt_east] run tag @s add mtg.asym
 clear @s
 experience set @s 0 levels
 experience set @s 0 points

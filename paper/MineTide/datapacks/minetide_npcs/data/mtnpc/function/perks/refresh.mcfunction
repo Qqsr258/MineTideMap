@@ -19,5 +19,6 @@ execute if score #match mtn.sys matches 1 if score #east mtn.resistance matches 
 execute if score #match mtn.sys matches 1 if score #east mtn.resistance matches 1 run tag @a[tag=mtg.kitted,team=mt_east,gamemode=!spectator] add mtn.perk_resistance
 execute as @a[tag=mtn.perk_resistance] run function mtnpc:perks/check_resistance
 execute as @a[tag=mtn.perk_vitality] run function mtnpc:perks/vitality
+execute if score #match mtn.sys matches 1 as @a[tag=mtg.asym,tag=mtg.kitted,gamemode=!spectator] if score @s mtg.round = #round mtg.match run function mtnpc:perks/asym_vitality
 execute if score #match mtn.sys matches 1 if score #north mtn.vitality matches 1 as @a[tag=mtg.kitted,tag=!mtn.perk_vitality,team=mt_north,gamemode=!spectator] run function mtnpc:perks/vitality
 execute if score #match mtn.sys matches 1 if score #east mtn.vitality matches 1 as @a[tag=mtg.kitted,tag=!mtn.perk_vitality,team=mt_east,gamemode=!spectator] run function mtnpc:perks/vitality

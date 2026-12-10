@@ -1,3 +1,2 @@
-function mttide:pursuit/probe_exit
-execute if score #route mt.ai matches 1.. run return run function mttide:pursuit/exit_step
-function mttide:pursuit/regroup
+execute if score #active mt.maps matches 2 run return run function mttide:maps/shaft/pursuit/exit_first
+return run function mttide:maps/classic/pursuit/exit_first

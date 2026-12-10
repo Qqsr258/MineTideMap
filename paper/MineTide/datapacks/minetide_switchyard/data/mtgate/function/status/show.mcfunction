@@ -1,4 +1,2 @@
-execute unless dimension minecraft:overworld run return 0
-scoreboard players set @s mt.status 0
-function mtgate:status/n
-function mtgate:status/e
+execute if score #active mt.maps matches 2 run return run function mtgate:maps/shaft/status/show
+return run function mtgate:maps/classic/status/show

@@ -1,0 +1,1 @@
+$function mtmaps:ui/$(route)

@@ -1,2 +1,2 @@
-summon minecraft:item_display 107.76 79.00 92.80 {UUID:[I;1416985010,-1287825016,-1656200047,-659210270],Tags:["mtn.visual.east","mtn.visual.east.hammer"],NoGravity:1b,Invulnerable:1b,shadow_radius:0f,item_display:"fixed",item:{id:"minecraft:mace",count:1},transformation:{translation:[0.00000f,0.66000f,0.00000f],scale:[0.60000f,0.60000f,0.60000f],left_rotation:[-0.00000f,-0.70711f,-0.00000f,0.70711f],right_rotation:[-0.21644f,-0.00000f,-0.00000f,0.97630f]}}
-scoreboard players reset 547579b2-b33d-5988-9d48-6491d8b53fe2 mtn.sys
+execute if score #active mt.maps matches 2 run return run function mtnpc:maps/shaft/visual/east/spawn_hammer
+return run function mtnpc:maps/classic/visual/east/spawn_hammer

@@ -1,9 +1,2 @@
-tag @s add mtg.play
-scoreboard players operation @s mtg.round = #round mtg.match
-execute if score #shuffle_side mtg.match matches 0 run team join mt_north @s
-execute if score #shuffle_side mtg.match matches 0 run tellraw @s ["",{"translate":"minetide.text.5372b2ef1209","fallback":"你已加入北翼。","color":"aqua"}]
-execute if score #shuffle_side mtg.match matches 1 run team join mt_east @s
-execute if score #shuffle_side mtg.match matches 1 run tellraw @s ["",{"translate":"minetide.text.96ed78e49a96","fallback":"你已加入东翼。","color":"gold"}]
-execute at @s run function mtgame:marker/select
-scoreboard players add #shuffle_side mtg.match 1
-execute if score #shuffle_side mtg.match matches 2 run scoreboard players set #shuffle_side mtg.match 0
+execute if score #active mt.maps matches 2 run return run function mtgame:maps/shaft/lobby/shuffle_assign
+return run function mtgame:maps/classic/lobby/shuffle_assign
