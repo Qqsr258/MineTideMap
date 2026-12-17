@@ -45,6 +45,7 @@ execute if block 50 141 31 minecraft:spruce_wall_sign[facing=west] run setblock 
 kill @e[tag=mtg.panel,x=50,y=139,z=14,dx=4,dy=7,dz=20]
 kill @e[tag=mtmaps.panel]
 fill 51 140 14 51 144 34 minecraft:dark_oak_planks
-execute if data block 46 140 34 Book.components."minecraft:written_book_content"{author:"MineTide"} run data modify block 46 140 34 Book.components."minecraft:written_book_content".pages[1].raw set value "[\"\",{\"translate\":\"minetide.text.8557747fc1f7\",\"fallback\":\"选队与开局\",\"color\":\"dark_red\",\"bold\":true},\"\\n\\n\",{\"translate\":\"minetide.shaft.variant.text.0f0a7d8c4dcd\",\"fallback\":\"踩青砖加入青队，橙砖加入橙队，绿砖自动分队。每队最多四人。所有玩家都可在东墙调整规则并开局。\",\"color\":\"black\"}]"
+kill @e[tag=mtwall.v5]
+kill 00d4714c-be53-57e3-81ba-26178cc3dc3a
 function mtgame:lobby/wall/ensure
 scoreboard players set #panels mtg.match 5

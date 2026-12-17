@@ -6,5 +6,5 @@ execute if score #service mtn.wind_used matches ..0 run function mtnpc:wind/serv
 execute if data storage mtnpc:wind flying[0] run function mtnpc:wind/read
 execute unless data storage mtnpc:wind flying[0] if entity @a[scores={mtn.wind_used=1..}] run function mtnpc:wind/read
 data modify storage mtnpc:wind flying set value []
-execute as @e[type=minecraft:wind_charge,x=0,y=64,z=0,dx=127,dy=47,dz=127] run function mtnpc:wind/track
+execute as @e[type=minecraft:wind_charge,x=-32,y=32,z=-32,dx=191,dy=94,dz=191] run function mtnpc:wind/track
 scoreboard players reset @a[scores={mtn.wind_used=1..}] mtn.wind_used

@@ -4,4 +4,4 @@ execute if score #active mt.wave matches 1 run return run function mttide:world/
 execute if score #cool mt.wave matches 1.. run scoreboard players remove #cool mt.wave 1
 scoreboard players add #housekeep mt.wave 1
 execute if score #housekeep mt.wave matches 100.. run function mttide:world/sweep
-execute if score #site mtg.sys matches 1 if entity @a[x=0,y=64,z=0,dx=127,dy=47,dz=127,gamemode=!spectator] run function mttide:world/countdown
+execute if score #site mtg.sys matches 1 if entity @a[x=-32,y=32,z=-32,dx=191,dy=94,dz=191,gamemode=!spectator] run function mttide:world/countdown

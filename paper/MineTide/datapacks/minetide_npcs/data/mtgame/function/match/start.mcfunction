@@ -1,4 +1,6 @@
 execute unless score #phase mtg.match matches 0 run return 0
+execute as @a[tag=mtg.editor,tag=!mtg.play] run function mtgame:editor/leave
+tag @a[tag=mtg.editor] remove mtg.editor
 function mtgame:match/roster
 execute unless score #north mtg.match matches 1..4 run return run tellraw @a[tag=mtg.member] {"translate":"minetide.text.7ede186ce807","fallback":"正式局需要两队各有 1 至 4 名玩家。","color":"yellow"}
 execute unless score #east mtg.match matches 1..4 run return run tellraw @a[tag=mtg.member] {"translate":"minetide.text.7ede186ce807","fallback":"正式局需要两队各有 1 至 4 名玩家。","color":"yellow"}

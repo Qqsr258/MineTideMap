@@ -1,0 +1,6 @@
+execute unless function mtgate:work/eligible run return 0
+execute if score @s mtn.recall matches 1.. run return 0
+execute if score #cryolab_g3 mtg.beat = #clock mtg.sys run return 0
+execute unless loaded 99 71 35 run return 0
+execute unless loaded 99 74 38 run return 0
+return run function mtgate:maps/cryolab/ctrl/g3/flip

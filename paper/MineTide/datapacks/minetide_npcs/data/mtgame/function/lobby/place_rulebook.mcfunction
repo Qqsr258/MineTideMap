@@ -1,2 +1,2 @@
-execute if score #active mt.maps matches 2 run return run function mtgame:maps/shaft/lobby/place_rulebook
-return run function mtgame:maps/classic/lobby/place_rulebook
+setblock 46 140 34 minecraft:chiseled_tuff_bricks
+setblock 46 141 34 minecraft:polished_blackstone_button[face=floor,facing=north]

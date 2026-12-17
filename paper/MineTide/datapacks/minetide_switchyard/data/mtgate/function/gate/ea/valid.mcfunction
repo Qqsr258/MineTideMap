@@ -1,2 +1,5 @@
 execute if score #active mt.maps matches 2 run return run function mtgate:maps/shaft/gate/ea/valid
+execute if score #active mt.maps matches 3 run return run function mtgate:maps/reactor/gate/ea/valid
+execute if score #active mt.maps matches 4 run return run function mtgate:maps/cryolab/gate/ea/valid
+execute if score #active mt.maps matches 5 run return run function mtgate:maps/collider/gate/ea/valid
 return run function mtgate:maps/classic/gate/ea/valid

@@ -17,8 +17,7 @@ function mtroller:load
 function mtgate:match/reset
 function mtgate:service
 function mtnpc:stations
-execute if loaded 46 140 34 run function mtgame:lobby/place_rulebook
-execute if score #active mt.maps matches 1 run fill 22 112 107 27 112 107 minecraft:air
+execute unless score #active mt.maps matches 2 run fill 22 112 107 27 112 107 minecraft:air
 execute if score #active mt.maps matches 2 run setblock 22 112 107 minecraft:blue_ice
 execute if score #active mt.maps matches 2 run setblock 23 112 107 minecraft:packed_ice
 execute if score #active mt.maps matches 2 run setblock 24 112 107 minecraft:clay
@@ -27,6 +26,9 @@ execute if score #active mt.maps matches 2 run setblock 26 112 107 minecraft:cra
 execute if score #active mt.maps matches 2 run setblock 27 112 107 minecraft:deepslate[axis=y]
 execute if score #active mt.maps matches 1 run function mtengine:restore_1
 execute if score #active mt.maps matches 2 run function mtengine:restore_2
-kill @e[type=minecraft:item,x=0,y=32,z=0,dx=127,dy=79,dz=127]
-kill @e[type=minecraft:experience_orb,x=0,y=32,z=0,dx=127,dy=79,dz=127]
+execute if score #active mt.maps matches 3 run function mtengine:restore_3
+execute if score #active mt.maps matches 4 run function mtengine:restore_4
+execute if score #active mt.maps matches 5 run function mtengine:restore_5
+kill @e[type=minecraft:item,x=-32,y=32,z=-32,dx=191,dy=94,dz=191]
+kill @e[type=minecraft:experience_orb,x=-32,y=32,z=-32,dx=191,dy=94,dz=191]
 execute if score #cancel mt.maps matches 1 run function mtengine:finish_cancel

@@ -11,20 +11,23 @@ schedule clear mtgame:ore/restore_pending
 schedule clear mtnpc:screen/radar/refresh
 execute if score #active mt.maps matches 2 run function mtguard:reset
 function mtnpc:watch/reset
-kill @e[tag=mtn.station,x=0,y=32,z=0,dx=127,dy=79,dz=127]
-kill @e[tag=mtn.screen,x=0,y=32,z=0,dx=127,dy=79,dz=127]
-kill @e[tag=mtn.shelf,x=0,y=32,z=0,dx=127,dy=79,dz=127]
-kill @e[tag=mtn.wave_pin,x=0,y=32,z=0,dx=127,dy=79,dz=127]
-kill @e[tag=mtn.wind_ear,x=0,y=32,z=0,dx=127,dy=79,dz=127]
-kill @e[tag=mtn.watch,x=0,y=32,z=0,dx=127,dy=79,dz=127]
-kill @e[tag=mtgate.panel,x=0,y=32,z=0,dx=127,dy=79,dz=127]
-kill @e[tag=mtgate.shaft_label,x=0,y=32,z=0,dx=127,dy=79,dz=127]
-kill @e[tag=mtroller.panel.0,x=0,y=32,z=0,dx=127,dy=79,dz=127]
-kill @e[tag=mtroller.panel.1,x=0,y=32,z=0,dx=127,dy=79,dz=127]
-kill @e[tag=mtguard.guard,x=0,y=32,z=0,dx=127,dy=79,dz=127]
-kill @e[tag=mtguard.shot,x=0,y=32,z=0,dx=127,dy=79,dz=127]
-kill @e[tag=mtn.visual.north,x=0,y=32,z=0,dx=127,dy=79,dz=127]
-kill @e[tag=mtn.visual.east,x=0,y=32,z=0,dx=127,dy=79,dz=127]
-kill @e[tag=mtn.forge_fx,x=0,y=32,z=0,dx=127,dy=79,dz=127]
+kill @e[tag=mtn.station,x=-32,y=32,z=-32,dx=191,dy=94,dz=191]
+kill @e[tag=mtn.screen,x=-32,y=32,z=-32,dx=191,dy=94,dz=191]
+kill @e[tag=mtn.shelf,x=-32,y=32,z=-32,dx=191,dy=94,dz=191]
+kill @e[tag=mtn.wave_pin,x=-32,y=32,z=-32,dx=191,dy=94,dz=191]
+kill @e[tag=mtn.wind_ear,x=-32,y=32,z=-32,dx=191,dy=94,dz=191]
+kill @e[tag=mtn.watch,x=-32,y=32,z=-32,dx=191,dy=94,dz=191]
+kill @e[tag=mtgate.panel,x=-32,y=32,z=-32,dx=191,dy=94,dz=191]
+kill @e[tag=mtgate.shaft_label,x=-32,y=32,z=-32,dx=191,dy=94,dz=191]
+kill @e[tag=mtroller.panel.0,x=-32,y=32,z=-32,dx=191,dy=94,dz=191]
+kill @e[tag=mtroller.panel.1,x=-32,y=32,z=-32,dx=191,dy=94,dz=191]
+kill @e[tag=mtguard.guard,x=-32,y=32,z=-32,dx=191,dy=94,dz=191]
+kill @e[tag=mtguard.shot,x=-32,y=32,z=-32,dx=191,dy=94,dz=191]
+kill @e[tag=mtn.visual.north,x=-32,y=32,z=-32,dx=191,dy=94,dz=191]
+kill @e[tag=mtn.visual.east,x=-32,y=32,z=-32,dx=191,dy=94,dz=191]
+kill @e[tag=mtn.forge_fx,x=-32,y=32,z=-32,dx=191,dy=94,dz=191]
 execute if score #active mt.maps matches 1 run function mtengine:remove_1
 execute if score #active mt.maps matches 2 run function mtengine:remove_2
+execute if score #active mt.maps matches 3 run function mtengine:remove_3
+execute if score #active mt.maps matches 4 run function mtengine:remove_4
+execute if score #active mt.maps matches 5 run function mtengine:remove_5

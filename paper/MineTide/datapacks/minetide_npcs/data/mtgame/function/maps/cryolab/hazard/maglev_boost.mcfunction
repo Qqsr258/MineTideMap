@@ -1,0 +1,2 @@
+execute in minecraft:overworld as @a[tag=mtg.play,gamemode=!spectator,x=0,y=62,z=12,dx=127,dy=23,dz=103] at @s if block ~ ~-1 ~ minecraft:blue_ice run effect give @s minecraft:speed 2 1 true
+execute in minecraft:overworld as @a[tag=mtg.play,gamemode=!spectator,x=0,y=62,z=12,dx=127,dy=23,dz=103] at @s if block ~ ~-1 ~ minecraft:blue_ice run particle minecraft:electric_spark ~ ~0.2 ~ 0.3 0.1 0.3 0.02 6 force

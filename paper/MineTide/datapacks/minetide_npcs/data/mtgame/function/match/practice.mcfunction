@@ -1,4 +1,6 @@
 execute unless score #phase mtg.match matches 0 run return 0
+execute as @a[tag=mtg.editor,tag=!mtg.play] run function mtgame:editor/leave
+tag @a[tag=mtg.editor] remove mtg.editor
 function mtgame:match/roster
 execute unless score #total mtg.match matches 1 run return run tellraw @a[tag=mtg.member] {"translate":"minetide.text.ae00d9e6e9f4","fallback":"单人测试需要恰好一名参赛者。","color":"yellow"}
 scoreboard players set #practice mtg.match 1

@@ -10,6 +10,6 @@ execute if score #phase mtg.match matches 1..2 if score #practice mtg.match matc
 execute if entity @s[tag=mtg.play,team=mt_north] run tellraw @s ["",{"translate":"minetide.text.e88eaa71bb11","fallback":"你的队伍　青队","color":"aqua"}]
 execute if entity @s[tag=mtg.play,team=mt_east] run tellraw @s ["",{"translate":"minetide.text.4d732effa551","fallback":"你的队伍　橙队","color":"gold"}]
 execute if entity @s[tag=mtg.watch] run tellraw @s ["",{"translate":"minetide.text.3d001ae0488d","fallback":"你的身份　观众","color":"aqua"}]
-tellraw @s ["",{"translate":"minetide.text.38bf395e0b8c","fallback":"[玩法手册] ","color":"aqua","clickEvent":{"action":"run_command","value":"/trigger mt.menu set 7"}},{"translate":"minetide.text.a648a05479e3","fallback":"[游戏设置] ","color":"yellow","clickEvent":{"action":"run_command","value":"/trigger mt.menu set 8"}}]
+tellraw @s ["",{"text":"[新手教学] ","color":"aqua","clickEvent":{"action":"run_command","value":"/trigger mt.menu set 7"}},{"text":"[预览/编辑] ","color":"green","clickEvent":{"action":"run_command","value":"/trigger mt.menu set 17"}},{"translate":"minetide.text.a648a05479e3","fallback":"[游戏设置] ","color":"yellow","clickEvent":{"action":"run_command","value":"/trigger mt.menu set 8"}}]
 execute if score #phase mtg.match matches 1..2 run tellraw @s ["",{"translate":"minetide.text.ab1121fd20f7","fallback":"[结束并重置本局] ","color":"red","clickEvent":{"action":"run_command","value":"/trigger mt.menu set 13"}}]
-execute if score #phase mtg.match matches 0 if entity @s[tag=mtg.was_creative] run tellraw @s ["",{"translate":"minetide.text.b1077a9395e6","fallback":"[返回创造编辑] ","color":"gray","clickEvent":{"action":"run_command","value":"/trigger mt.menu set 15"}}]
+execute if entity @s[tag=mtg.editor] run function mtgame:editor/toolbar
