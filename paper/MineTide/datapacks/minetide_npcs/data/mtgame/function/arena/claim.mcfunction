@@ -1,3 +1,6 @@
+scoreboard players set #wide mt.maps 0
+execute if score #active mt.maps matches 3 run scoreboard players set #wide mt.maps 1
+execute if score #next mt.maps matches 3 run scoreboard players set #wide mt.maps 1
 execute store success score #c0_0 mtg.tickets run forceload add 0 0
 execute store success score #c16_0 mtg.tickets run forceload add 16 0
 execute store success score #c32_0 mtg.tickets run forceload add 32 0
@@ -62,4 +65,40 @@ execute store success score #c64_112 mtg.tickets run forceload add 64 112
 execute store success score #c80_112 mtg.tickets run forceload add 80 112
 execute store success score #c96_112 mtg.tickets run forceload add 96 112
 execute store success score #c112_112 mtg.tickets run forceload add 112 112
+execute if score #wide mt.maps matches 1 store success score #c0_128 mtg.tickets run forceload add 0 128
+execute if score #wide mt.maps matches 1 store success score #c0_144 mtg.tickets run forceload add 0 144
+execute if score #wide mt.maps matches 1 store success score #c16_128 mtg.tickets run forceload add 16 128
+execute if score #wide mt.maps matches 1 store success score #c16_144 mtg.tickets run forceload add 16 144
+execute if score #wide mt.maps matches 1 store success score #c32_128 mtg.tickets run forceload add 32 128
+execute if score #wide mt.maps matches 1 store success score #c32_144 mtg.tickets run forceload add 32 144
+execute if score #wide mt.maps matches 1 store success score #c48_128 mtg.tickets run forceload add 48 128
+execute if score #wide mt.maps matches 1 store success score #c48_144 mtg.tickets run forceload add 48 144
+execute if score #wide mt.maps matches 1 store success score #c64_128 mtg.tickets run forceload add 64 128
+execute if score #wide mt.maps matches 1 store success score #c64_144 mtg.tickets run forceload add 64 144
+execute if score #wide mt.maps matches 1 store success score #c80_128 mtg.tickets run forceload add 80 128
+execute if score #wide mt.maps matches 1 store success score #c80_144 mtg.tickets run forceload add 80 144
+execute if score #wide mt.maps matches 1 store success score #c96_128 mtg.tickets run forceload add 96 128
+execute if score #wide mt.maps matches 1 store success score #c96_144 mtg.tickets run forceload add 96 144
+execute if score #wide mt.maps matches 1 store success score #c112_128 mtg.tickets run forceload add 112 128
+execute if score #wide mt.maps matches 1 store success score #c112_144 mtg.tickets run forceload add 112 144
+execute if score #wide mt.maps matches 1 store success score #c128_0 mtg.tickets run forceload add 128 0
+execute if score #wide mt.maps matches 1 store success score #c128_16 mtg.tickets run forceload add 128 16
+execute if score #wide mt.maps matches 1 store success score #c128_32 mtg.tickets run forceload add 128 32
+execute if score #wide mt.maps matches 1 store success score #c128_48 mtg.tickets run forceload add 128 48
+execute if score #wide mt.maps matches 1 store success score #c128_64 mtg.tickets run forceload add 128 64
+execute if score #wide mt.maps matches 1 store success score #c128_80 mtg.tickets run forceload add 128 80
+execute if score #wide mt.maps matches 1 store success score #c128_96 mtg.tickets run forceload add 128 96
+execute if score #wide mt.maps matches 1 store success score #c128_112 mtg.tickets run forceload add 128 112
+execute if score #wide mt.maps matches 1 store success score #c128_128 mtg.tickets run forceload add 128 128
+execute if score #wide mt.maps matches 1 store success score #c128_144 mtg.tickets run forceload add 128 144
+execute if score #wide mt.maps matches 1 store success score #c144_0 mtg.tickets run forceload add 144 0
+execute if score #wide mt.maps matches 1 store success score #c144_16 mtg.tickets run forceload add 144 16
+execute if score #wide mt.maps matches 1 store success score #c144_32 mtg.tickets run forceload add 144 32
+execute if score #wide mt.maps matches 1 store success score #c144_48 mtg.tickets run forceload add 144 48
+execute if score #wide mt.maps matches 1 store success score #c144_64 mtg.tickets run forceload add 144 64
+execute if score #wide mt.maps matches 1 store success score #c144_80 mtg.tickets run forceload add 144 80
+execute if score #wide mt.maps matches 1 store success score #c144_96 mtg.tickets run forceload add 144 96
+execute if score #wide mt.maps matches 1 store success score #c144_112 mtg.tickets run forceload add 144 112
+execute if score #wide mt.maps matches 1 store success score #c144_128 mtg.tickets run forceload add 144 128
+execute if score #wide mt.maps matches 1 store success score #c144_144 mtg.tickets run forceload add 144 144
 scoreboard players set #held mtg.match 1

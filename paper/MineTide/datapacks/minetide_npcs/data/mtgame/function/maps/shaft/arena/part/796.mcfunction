@@ -80,9 +80,9 @@ execute store result score #writes mtg.match run fill 38 80 63 43 80 63 minecraf
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run fill 44 80 63 47 80 63 minecraft:blue_ice
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 38 80 48 39 81 48 minecraft:air
+execute store result score #writes mtg.match run fill 38 80 48 39 80 48 minecraft:air
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 41 80 48 43 81 48 minecraft:air
+execute store result score #writes mtg.match run fill 41 80 48 43 80 48 minecraft:air
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run fill 37 80 56 37 81 57 minecraft:blue_ice
 scoreboard players operation #changed mtg.match += #writes mtg.match

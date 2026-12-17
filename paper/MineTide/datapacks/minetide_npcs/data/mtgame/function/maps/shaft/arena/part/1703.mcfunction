@@ -1,12 +1,8 @@
-execute store result score #writes mtg.match run execute unless block 45 82 109 minecraft:glow_lichen[waterlogged=false,up=true,west=false,east=false,south=false,down=false,north=true] run setblock 45 82 109 minecraft:glow_lichen[waterlogged=false,up=true,west=false,east=false,south=false,down=false,north=true]
-scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run fill 32 82 108 34 82 110 minecraft:deepslate[axis=y]
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run execute unless block 37 82 110 minecraft:glow_lichen[waterlogged=false,up=false,west=false,east=false,south=false,down=false,north=true] run setblock 37 82 110 minecraft:glow_lichen[waterlogged=false,up=false,west=false,east=false,south=false,down=false,north=true]
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run execute unless block 47 82 110 minecraft:glow_lichen[waterlogged=false,up=false,west=false,east=false,south=false,down=false,north=true] run setblock 47 82 110 minecraft:glow_lichen[waterlogged=false,up=false,west=false,east=false,south=false,down=false,north=true]
-scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run execute unless block 49 82 96 minecraft:deepslate[axis=y] run setblock 49 82 96 minecraft:deepslate[axis=y]
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run fill 61 82 96 63 82 96 minecraft:spruce_log[axis=x]
 scoreboard players operation #changed mtg.match += #writes mtg.match

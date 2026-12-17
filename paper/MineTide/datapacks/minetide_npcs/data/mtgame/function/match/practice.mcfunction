@@ -1,3 +1,4 @@
+execute if score #lock mt.edit matches 1 run return run tellraw @s {"translate":"minetide.ui.editing","fallback":"Map editing in progress","color":"yellow"}
 execute unless score #phase mtg.match matches 0 run return 0
 function mtgame:match/roster
 execute unless score #total mtg.match matches 1 run return run tellraw @a[tag=mtg.member] {"translate":"minetide.text.ae00d9e6e9f4","fallback":"单人测试需要恰好一名参赛者。","color":"yellow"}

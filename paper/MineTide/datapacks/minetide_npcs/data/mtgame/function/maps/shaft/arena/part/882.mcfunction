@@ -22,8 +22,6 @@ execute store result score #writes mtg.match run fill 69 83 95 73 83 95 minecraf
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run fill 75 83 95 77 83 95 minecraft:air
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run execute unless block 78 83 95 minecraft:blue_ice run setblock 78 83 95 minecraft:blue_ice
-scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run execute unless block 79 83 95 minecraft:tuff run setblock 79 83 95 minecraft:tuff
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run fill 82 83 80 83 83 80 minecraft:tuff

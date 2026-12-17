@@ -8,11 +8,16 @@ kill @e[type=minecraft:trident,x=0,y=32,z=0,dx=127,dy=79,dz=127]
 kill @e[type=minecraft:potion,x=0,y=32,z=0,dx=127,dy=79,dz=127]
 kill @e[type=minecraft:area_effect_cloud,x=0,y=32,z=0,dx=127,dy=79,dz=127]
 kill @e[type=minecraft:firework_rocket,x=0,y=32,z=0,dx=127,dy=79,dz=127]
-execute as @a[tag=mtg.kitted] at @s run function mtgame:kit/leave
+function mtgame:match/return_pending
 scoreboard players add #round mtg.match 1
-execute as @a[tag=mtg.member] run function mtgame:lobby/return
-function mtnpc:market/start_round
-function mtnpc:market/end_round
+scoreboard players set #north mtn.iron 0
+scoreboard players set #north mtn.gold 0
+scoreboard players set #north mtn.diamond 0
+scoreboard players set #north mtn.emerald 0
+scoreboard players set #east mtn.iron 0
+scoreboard players set #east mtn.gold 0
+scoreboard players set #east mtn.diamond 0
+scoreboard players set #east mtn.emerald 0
 scoreboard players set #elapsed mtg.match 0
 scoreboard players set #practice mtg.match 0
 scoreboard players set #phase mtg.match 0

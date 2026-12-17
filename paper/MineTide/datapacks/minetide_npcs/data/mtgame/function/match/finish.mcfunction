@@ -1,9 +1,4 @@
+execute unless score #phase mtg.match matches 1 run return 0
 function mtgame:rank/finish
+function mtgame:match/start_reset
 scoreboard players set #phase mtg.match 2
-scoreboard players set #result mtg.match 200
-function mtgame:match/clear_round
-function mtgame:clock/hide
-execute as @a[tag=mtg.member] run function mtgame:vitals/restore
-function mttide:admin/reset
-tellraw @a[tag=mtg.member] {"translate":"minetide.text.3d975ae4d914","fallback":"10 秒后自动还原矿井并返回大厅。","color":"yellow"}
-execute if score #practice mtg.match matches 1 run tellraw @a[tag=mtg.member] {"translate":"minetide.text.fcbc60b22f72","fallback":"输入 /trigger mt.exit 可立即退出测试。","color":"yellow"}

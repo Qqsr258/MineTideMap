@@ -1,3 +1,4 @@
+execute if score #active mt.maps matches 3 run return 0
 schedule function mtnpc:screen/radar/refresh 5t replace
 tag @e[type=minecraft:text_display,tag=mtn.wave_pin] add mtn.pin_old
 data modify storage mtnpc:radar cells set value {}

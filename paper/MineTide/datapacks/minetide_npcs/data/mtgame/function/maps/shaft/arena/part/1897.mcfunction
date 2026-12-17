@@ -64,11 +64,11 @@ execute store result score #writes mtg.match run setblock 38 80 121 minecraft:sp
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run setblock 48 80 121 air
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run setblock 48 80 121 minecraft:spruce_wall_sign[waterlogged=false,facing=north]{id:"minecraft:sign",front_text:{has_glowing_text:1b,color:"white",messages:['"赛况屏幕"','"中央潮口 · 环线"','"队库及目标"','"怪潮实时位置"']},keepPacked:0b,is_waxed:1b,back_text:{has_glowing_text:1b,color:"white",messages:['""','""','""','""']}}
+execute store result score #writes mtg.match run setblock 48 80 121 minecraft:spruce_wall_sign[waterlogged=false,facing=north]{id:"minecraft:sign",front_text:{has_glowing_text:1b,color:"white",messages:['{"translate":"minetide.ui.board","fallback":"Match Board"}','{"translate":"minetide.ui.routes","fallback":"Two Routes"}','{"translate":"minetide.ui.stock","fallback":"Stock & Goal"}','{"translate":"minetide.ui.waves","fallback":"Live Wave Map"}']},keepPacked:0b,is_waxed:1b,back_text:{has_glowing_text:1b,color:"white",messages:['""','""','""','""']}}
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run setblock 82 80 121 air
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run setblock 82 80 121 minecraft:spruce_wall_sign[waterlogged=false,facing=north]{id:"minecraft:sign",front_text:{has_glowing_text:1b,color:"white",messages:['"赛况屏幕"','"中央潮口 · 环线"','"队库及目标"','"怪潮实时位置"']},keepPacked:0b,is_waxed:1b,back_text:{has_glowing_text:1b,color:"white",messages:['""','""','""','""']}}
+execute store result score #writes mtg.match run setblock 82 80 121 minecraft:spruce_wall_sign[waterlogged=false,facing=north]{id:"minecraft:sign",front_text:{has_glowing_text:1b,color:"white",messages:['{"translate":"minetide.ui.board","fallback":"Match Board"}','{"translate":"minetide.ui.routes","fallback":"Two Routes"}','{"translate":"minetide.ui.stock","fallback":"Stock & Goal"}','{"translate":"minetide.ui.waves","fallback":"Live Wave Map"}']},keepPacked:0b,is_waxed:1b,back_text:{has_glowing_text:1b,color:"white",messages:['""','""','""','""']}}
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run setblock 92 80 121 air
 scoreboard players operation #changed mtg.match += #writes mtg.match

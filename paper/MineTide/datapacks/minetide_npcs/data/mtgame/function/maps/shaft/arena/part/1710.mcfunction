@@ -1,4 +1,6 @@
-execute store result score #writes mtg.match run fill 37 83 107 44 83 107 minecraft:spruce_log[axis=x]
+execute store result score #writes mtg.match run execute unless block 37 83 107 minecraft:spruce_log[axis=x] run setblock 37 83 107 minecraft:spruce_log[axis=x]
+scoreboard players operation #changed mtg.match += #writes mtg.match
+execute store result score #writes mtg.match run execute unless block 44 83 107 minecraft:spruce_log[axis=x] run setblock 44 83 107 minecraft:spruce_log[axis=x]
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run fill 41 83 108 42 83 108 minecraft:deepslate[axis=y]
 scoreboard players operation #changed mtg.match += #writes mtg.match
@@ -16,7 +18,7 @@ execute store result score #writes mtg.match run fill 59 83 96 60 83 96 minecraf
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run fill 53 83 97 60 83 97 minecraft:deepslate[axis=y]
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 49 83 96 49 83 98 minecraft:deepslate[axis=y]
+execute store result score #writes mtg.match run fill 49 83 97 49 83 98 minecraft:deepslate[axis=y]
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run execute unless block 53 83 98 minecraft:deepslate[axis=y] run setblock 53 83 98 minecraft:deepslate[axis=y]
 scoreboard players operation #changed mtg.match += #writes mtg.match
@@ -112,7 +114,9 @@ execute store result score #writes mtg.match run fill 84 83 106 86 83 106 minecr
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run execute unless block 84 83 107 minecraft:deepslate[axis=y] run setblock 84 83 107 minecraft:deepslate[axis=y]
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 83 83 108 90 83 108 minecraft:spruce_log[axis=x]
+execute store result score #writes mtg.match run execute unless block 83 83 108 minecraft:spruce_log[axis=x] run setblock 83 83 108 minecraft:spruce_log[axis=x]
+scoreboard players operation #changed mtg.match += #writes mtg.match
+execute store result score #writes mtg.match run execute unless block 90 83 108 minecraft:spruce_log[axis=x] run setblock 90 83 108 minecraft:spruce_log[axis=x]
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run execute unless block 85 83 109 minecraft:deepslate[axis=y] run setblock 85 83 109 minecraft:deepslate[axis=y]
 scoreboard players operation #changed mtg.match += #writes mtg.match

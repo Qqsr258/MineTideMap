@@ -36,8 +36,6 @@ execute store result score #writes mtg.match run fill 23 79 42 23 79 44 minecraf
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run execute unless block 24 79 47 minecraft:deepslate[axis=y] run setblock 24 79 47 minecraft:deepslate[axis=y]
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run execute unless block 39 79 47 minecraft:glow_lichen[waterlogged=false,up=false,west=false,east=false,south=false,down=false,north=true] run setblock 39 79 47 minecraft:glow_lichen[waterlogged=false,up=false,west=false,east=false,south=false,down=false,north=true]
-scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run fill 53 79 47 54 79 47 minecraft:deepslate[axis=y]
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run execute unless block 56 79 47 minecraft:deepslate[axis=y] run setblock 56 79 47 minecraft:deepslate[axis=y]

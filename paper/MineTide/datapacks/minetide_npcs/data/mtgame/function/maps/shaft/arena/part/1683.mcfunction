@@ -1,5 +1,3 @@
-execute store result score #writes mtg.match run execute unless block 46 79 109 minecraft:glow_lichen[waterlogged=false,up=false,west=false,east=false,south=false,down=false,north=true] run setblock 46 79 109 minecraft:glow_lichen[waterlogged=false,up=false,west=false,east=false,south=false,down=false,north=true]
-scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run execute unless block 47 79 110 minecraft:glow_lichen[waterlogged=false,up=false,west=false,east=false,south=false,down=false,north=true] run setblock 47 79 110 minecraft:glow_lichen[waterlogged=false,up=false,west=false,east=false,south=false,down=false,north=true]
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run execute unless block 54 79 96 minecraft:deepslate[axis=y] run setblock 54 79 96 minecraft:deepslate[axis=y]
@@ -71,8 +69,6 @@ scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run execute unless block 89 79 100 minecraft:glow_lichen[waterlogged=false,up=false,west=false,east=true,south=false,down=false,north=false] run setblock 89 79 100 minecraft:glow_lichen[waterlogged=false,up=false,west=false,east=true,south=false,down=false,north=false]
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run execute unless block 81 79 104 minecraft:deepslate[axis=z] run setblock 81 79 104 minecraft:deepslate[axis=z]
-scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run execute unless block 83 79 104 minecraft:deepslate[axis=z] run setblock 83 79 104 minecraft:deepslate[axis=z]
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run execute unless block 89 79 104 minecraft:glow_lichen[waterlogged=false,up=false,west=false,east=true,south=false,down=false,north=false] run setblock 89 79 104 minecraft:glow_lichen[waterlogged=false,up=false,west=false,east=true,south=false,down=false,north=false]
 scoreboard players operation #changed mtg.match += #writes mtg.match

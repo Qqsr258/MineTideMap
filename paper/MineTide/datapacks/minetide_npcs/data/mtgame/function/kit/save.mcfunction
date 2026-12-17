@@ -1,5 +1,4 @@
 $data modify storage mtgame:personal p$(id) set value {}
-$data modify storage mtgame:personal p$(id).items set from entity @s Inventory
 $execute store result storage mtgame:personal p$(id).levels int 1 run experience query @s levels
 $execute store result storage mtgame:personal p$(id).points int 1 run experience query @s points
 $execute if data storage mtnpc:orders entries.p$(id) run data modify storage mtgame:personal p$(id).order set from storage mtnpc:orders entries.p$(id)

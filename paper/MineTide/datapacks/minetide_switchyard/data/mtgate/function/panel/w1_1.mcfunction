@@ -1,3 +1,4 @@
+execute if score #active mt.maps matches 3 run return run function mtgate:maps/fungus/panel/w1_1
 execute unless score #active mt.maps matches 2 run return run advancement revoke @s only mtgate:touch/w1_1
 advancement revoke @s only mtgate:touch/w1_1
 execute if score #phase mtg.match = #phase mtg.match unless score #phase mtg.match matches 1 run return 0
@@ -21,7 +22,7 @@ execute if score @s mtg.work matches 1.. run function mtgate:work/cancel
 execute if score @s mtr.hand matches 1.. run function mtroller:hand/cancel
 execute if items entity @s weapon.mainhand minecraft:echo_shard[minecraft:custom_data~{mtgate:"switchyard_pull"}] at @s run return run function mtgate:shaft/w1/use_lever
 scoreboard players set @s mtg.panel 1
-scoreboard players operation @s mtg.rev = #w1 mtg.rev
+scoreboard players operation @s mtg.rev = #pairw14 mtg.rev
 scoreboard players operation @s mtg.beat = #clock mtg.sys
 scoreboard players set @s mtg.work 50
 execute if entity @s[tag=mtg.asym] run scoreboard players set @s mtg.work 25

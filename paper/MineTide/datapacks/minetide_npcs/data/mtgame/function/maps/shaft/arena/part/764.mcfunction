@@ -84,8 +84,6 @@ execute store result score #writes mtg.match run fill 64 79 65 65 79 66 minecraf
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run fill 69 79 65 70 79 66 minecraft:tuff
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run execute unless block 71 79 66 minecraft:deepslate_emerald_ore run setblock 71 79 66 minecraft:deepslate_emerald_ore
-scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run fill 72 79 66 79 79 66 minecraft:air
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run fill 64 79 67 66 79 67 minecraft:tuff

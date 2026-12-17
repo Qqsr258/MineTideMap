@@ -18,7 +18,7 @@ team modify mt_wave_path collisionRule never
 team modify mt_wave_path nametagVisibility never
 function mttide:shaft/dual/flowload
 function mttide:shaft/dual/upgrade
-execute unless score #walkver mt.dseg matches 106 if score #active mt.wave matches 1 as @e[tag=mt_tide] at @s run function mttide:shaft/rejoin
-scoreboard players set #walkver mt.dseg 106
+execute unless score #walkver mt.dseg matches 108 if score #active mt.wave matches 1 as @e[tag=mt_tide] at @s run function mttide:shaft/dual/migrate
+scoreboard players set #walkver mt.dseg 108
 execute store result score #walkers mt.dseg if entity @e[tag=mt_tide,tag=mt.walk]
 execute store result score #returns mt.dseg if entity @e[tag=mt_tide,tag=mt.dual_return]

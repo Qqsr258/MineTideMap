@@ -1,3 +1,4 @@
+execute if score #active mt.maps matches 3 run return run function mtgate:maps/fungus/panel/e2_11
 execute unless score #active mt.maps matches 2 run return run advancement revoke @s only mtgate:touch/e2_11
 advancement revoke @s only mtgate:touch/e2_11
 execute if score #phase mtg.match = #phase mtg.match unless score #phase mtg.match matches 1 run return 0

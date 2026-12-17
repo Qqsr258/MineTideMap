@@ -22,7 +22,7 @@ execute store result score #writes mtg.match run execute unless block 21 81 77 m
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run fill 26 81 76 28 81 77 minecraft:deepslate[axis=y]
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 28 81 78 28 81 79 minecraft:deepslate[axis=y]
+execute store result score #writes mtg.match run execute unless block 28 81 78 minecraft:deepslate[axis=y] run setblock 28 81 78 minecraft:deepslate[axis=y]
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run fill 26 81 75 27 83 75 minecraft:deepslate[axis=y]
 scoreboard players operation #changed mtg.match += #writes mtg.match
@@ -121,8 +121,6 @@ scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run fill 96 81 78 97 82 79 minecraft:deepslate[axis=y]
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run execute unless block 24 81 80 minecraft:soul_lantern[waterlogged=false,hanging=true] run setblock 24 81 80 minecraft:soul_lantern[waterlogged=false,hanging=true]
-scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run execute unless block 28 81 80 minecraft:glow_lichen[waterlogged=false,up=false,west=false,east=false,south=false,down=false,north=true] run setblock 28 81 80 minecraft:glow_lichen[waterlogged=false,up=false,west=false,east=false,south=false,down=false,north=true]
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run fill 29 81 80 29 81 81 minecraft:spruce_stairs[waterlogged=false,half=bottom,facing=east,shape=straight]
 scoreboard players operation #changed mtg.match += #writes mtg.match

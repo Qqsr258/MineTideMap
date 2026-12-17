@@ -58,8 +58,6 @@ execute store result score #writes mtg.match run execute unless block 36 78 109 
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run fill 42 78 96 42 78 109 minecraft:rail[waterlogged=false,shape=north_south]
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run execute unless block 45 78 109 minecraft:rail[waterlogged=false,shape=north_south] run setblock 45 78 109 minecraft:rail[waterlogged=false,shape=north_south]
-scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run execute unless block 36 78 111 minecraft:spruce_fence[waterlogged=false,west=true,east=false,south=false,north=false] run setblock 36 78 111 minecraft:spruce_fence[waterlogged=false,west=true,east=false,south=false,north=false]
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run fill 37 78 96 37 79 96 minecraft:oak_log[axis=y]
@@ -75,10 +73,6 @@ scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run fill 47 78 103 47 79 103 minecraft:glow_lichen[waterlogged=false,up=false,west=false,east=false,south=true,down=false,north=false]
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run fill 34 78 104 34 79 104 minecraft:oak_log[axis=y]
-scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 37 78 107 37 79 107 minecraft:oak_log[axis=y]
-scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 44 78 107 44 79 107 minecraft:oak_log[axis=y]
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run fill 38 78 108 38 79 108 minecraft:glow_lichen[waterlogged=false,up=false,west=true,east=false,south=false,down=false,north=false]
 scoreboard players operation #changed mtg.match += #writes mtg.match

@@ -68,7 +68,7 @@ execute store result score #writes mtg.match run fill 48 85 48 63 85 50 minecraf
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run fill 50 85 51 63 85 55 minecraft:air
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 48 85 51 49 85 63 minecraft:spruce_planks
+execute store result score #writes mtg.match run fill 48 85 51 48 85 63 minecraft:spruce_planks
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run fill 50 85 57 63 85 63 minecraft:air
 scoreboard players operation #changed mtg.match += #writes mtg.match

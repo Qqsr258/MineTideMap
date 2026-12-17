@@ -32,7 +32,7 @@ execute store result score #writes mtg.match run fill 102 88 75 103 88 75 minecr
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run execute unless block 99 88 79 minecraft:glow_lichen[waterlogged=false,up=false,west=false,east=false,south=true,down=false,north=false] run setblock 99 88 79 minecraft:glow_lichen[waterlogged=false,up=false,west=false,east=false,south=true,down=false,north=false]
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 103 88 78 103 88 79 minecraft:copper_grate[waterlogged=false]
+execute store result score #writes mtg.match run execute unless block 103 88 79 minecraft:copper_grate[waterlogged=false] run setblock 103 88 79 minecraft:copper_grate[waterlogged=false]
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run fill 105 88 73 107 89 73 minecraft:deepslate[axis=y]
 scoreboard players operation #changed mtg.match += #writes mtg.match

@@ -1,3 +1,4 @@
+tag @s remove mtg.watching_round
 execute at @s run function mtgame:marker/release
 tag @s remove mtg.play
 tag @s remove mtg.watch

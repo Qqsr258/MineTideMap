@@ -20,10 +20,6 @@ execute store result score #writes mtg.match run fill 44 80 96 44 82 96 minecraf
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run fill 32 80 96 34 82 97 minecraft:deepslate[axis=y]
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 37 80 107 37 82 107 minecraft:oak_log[axis=y]
-scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 44 80 107 44 82 107 minecraft:oak_log[axis=y]
-scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run fill 33 80 111 34 82 111 minecraft:deepslate[axis=y]
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run fill 35 80 111 35 82 111 minecraft:oak_log[axis=y]

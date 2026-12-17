@@ -25,3 +25,4 @@ function mtgame:clock/start
 title @a[tag=mtg.member] reset
 title @a[tag=mtg.member] title {"translate":"minetide.text.d295872179b1","fallback":"矿井开工","color":"gold"}
 execute if score #practice mtg.match matches 1 run tellraw @a[tag=mtg.member] {"translate":"minetide.text.7597be960176","fallback":"单人测试中。输入 /trigger mt.exit 可退出测试并重置地图。","color":"yellow"}
+execute if score #practice mtg.match matches 0 run tellraw @a[tag=mtg.member,tag=mtg.play] {"translate":"minetide.surrender.hint","fallback":"输入 /surrender 或丢弃第 9 格队伍染料可发起投降投票。","color":"gray"}

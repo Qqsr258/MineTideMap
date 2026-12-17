@@ -80,8 +80,6 @@ execute store result score #writes mtg.match run execute unless block 45 86 75 m
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run fill 41 86 79 42 86 79 minecraft:glow_lichen[waterlogged=false,up=false,west=false,east=false,south=true,down=false,north=false]
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run execute unless block 43 86 79 minecraft:glow_lichen[waterlogged=false,up=false,west=false,east=false,south=true,down=true,north=false] run setblock 43 86 79 minecraft:glow_lichen[waterlogged=false,up=false,west=false,east=false,south=true,down=true,north=false]
-scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run fill 43 86 69 43 87 69 minecraft:deepslate[axis=y]
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run fill 42 86 70 42 87 71 minecraft:deepslate[axis=y]

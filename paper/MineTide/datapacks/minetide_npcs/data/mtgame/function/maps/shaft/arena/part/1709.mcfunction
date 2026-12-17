@@ -1,5 +1,3 @@
-execute store result score #writes mtg.match run execute unless block 49 83 95 minecraft:deepslate[axis=y] run setblock 49 83 95 minecraft:deepslate[axis=y]
-scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run execute unless block 53 83 95 minecraft:deepslate[axis=y] run setblock 53 83 95 minecraft:deepslate[axis=y]
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run execute unless block 64 83 80 minecraft:deepslate[axis=y] run setblock 64 83 80 minecraft:deepslate[axis=y]

@@ -1,4 +1,8 @@
-execute positioned 61.5 81 50.5 unless entity @s[distance=..1.66] run return run function mttide:shaft/rejoin
-tp @s 61.50000000 81.00000000 50.50000000 -90 0
+execute positioned 34.5 86 79.5 unless entity @s[distance=..0.96] run return run function mttide:shaft/rejoin
+tp @s 34.5 86 79.5 -90 0
+tag @s remove mt.walk4
+tag @s add mt.walk1
+scoreboard players set @s mt.dcode 1
+scoreboard players set @s mt.dgate 0
 scoreboard players set @s mt.dseg 36
-scoreboard players set @s mt.dleft 6
+scoreboard players set @s mt.dleft 48

@@ -1,3 +1,4 @@
+execute if entity @s[tag=mtedit.editor] run return run scoreboard players set @s mt.edit 2
 execute if entity @s[tag=mtg.member] run return run function mtgame:lobby/menu
 tag @s add mtg.member
 tag @s add minetide_arrived

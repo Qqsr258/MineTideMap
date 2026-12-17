@@ -2,7 +2,9 @@ execute store result score #writes mtg.match run fill 36 85 95 45 85 95 minecraf
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run fill 46 85 82 47 85 95 minecraft:spruce_planks
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 48 85 80 63 85 80 minecraft:spruce_planks
+execute store result score #writes mtg.match run execute unless block 48 85 80 minecraft:spruce_planks run setblock 48 85 80 minecraft:spruce_planks
+scoreboard players operation #changed mtg.match += #writes mtg.match
+execute store result score #writes mtg.match run fill 50 85 80 63 85 80 minecraft:spruce_planks
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run fill 50 85 81 58 85 81 minecraft:blue_ice
 scoreboard players operation #changed mtg.match += #writes mtg.match
@@ -34,13 +36,15 @@ execute store result score #writes mtg.match run execute unless block 60 85 89 m
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run execute unless block 63 85 89 minecraft:tuff run setblock 63 85 89 minecraft:tuff
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 48 85 81 49 85 90 minecraft:spruce_planks
+execute store result score #writes mtg.match run fill 48 85 81 48 85 90 minecraft:spruce_planks
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run fill 53 85 90 55 85 90 minecraft:tuff
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run fill 59 85 90 60 85 90 minecraft:stone
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 48 85 91 52 85 91 minecraft:spruce_planks
+execute store result score #writes mtg.match run execute unless block 48 85 91 minecraft:spruce_planks run setblock 48 85 91 minecraft:spruce_planks
+scoreboard players operation #changed mtg.match += #writes mtg.match
+execute store result score #writes mtg.match run fill 50 85 91 52 85 91 minecraft:spruce_planks
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run fill 54 85 91 63 85 91 minecraft:tuff
 scoreboard players operation #changed mtg.match += #writes mtg.match
@@ -54,7 +58,9 @@ execute store result score #writes mtg.match run execute unless block 57 85 93 m
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run execute unless block 58 85 93 minecraft:tuff run setblock 58 85 93 minecraft:tuff
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 48 85 92 49 85 95 minecraft:spruce_planks
+execute store result score #writes mtg.match run fill 48 85 92 48 85 94 minecraft:spruce_planks
+scoreboard players operation #changed mtg.match += #writes mtg.match
+execute store result score #writes mtg.match run fill 48 85 95 49 85 95 minecraft:spruce_planks
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run fill 50 85 94 52 85 95 minecraft:air
 scoreboard players operation #changed mtg.match += #writes mtg.match
@@ -68,7 +74,9 @@ execute store result score #writes mtg.match run fill 58 85 85 63 86 85 minecraf
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run fill 61 85 90 63 86 90 minecraft:tuff
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 64 85 80 79 85 80 minecraft:spruce_planks
+execute store result score #writes mtg.match run fill 64 85 80 77 85 80 minecraft:spruce_planks
+scoreboard players operation #changed mtg.match += #writes mtg.match
+execute store result score #writes mtg.match run execute unless block 79 85 80 minecraft:spruce_planks run setblock 79 85 80 minecraft:spruce_planks
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run fill 64 85 81 71 85 81 minecraft:blue_ice
 scoreboard players operation #changed mtg.match += #writes mtg.match
@@ -106,6 +114,6 @@ execute store result score #writes mtg.match run fill 64 85 89 69 85 89 minecraf
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run fill 72 85 90 76 85 90 minecraft:tuff
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 78 85 81 79 85 90 minecraft:spruce_planks
+execute store result score #writes mtg.match run fill 79 85 81 79 85 90 minecraft:spruce_planks
 scoreboard players operation #changed mtg.match += #writes mtg.match
 scoreboard players add #part mtg.match 1

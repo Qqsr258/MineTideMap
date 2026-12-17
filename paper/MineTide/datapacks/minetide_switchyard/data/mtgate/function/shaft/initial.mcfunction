@@ -1,5 +1,5 @@
 scoreboard players reset #link mt.gate
-scoreboard players set #dual_schema mt.gate 1
+scoreboard players set #dual_schema mt.gate 2
 scoreboard players set #open_mask mt.gate 0
 scoreboard players add #gate_epoch mt.gate 1
 scoreboard players set #w1 mt.gate 0
@@ -10,12 +10,10 @@ scoreboard players set #w3 mt.gate 0
 scoreboard players set #e3 mt.gate 0
 scoreboard players set #w4 mt.gate 0
 scoreboard players set #e4 mt.gate 0
-scoreboard players set #w1 mtg.rev 0
-scoreboard players set #e1 mtg.rev 0
+scoreboard players set #pairw14 mtg.rev 0
+scoreboard players set #paire14 mtg.rev 0
 scoreboard players set #pair2 mtg.rev 0
 scoreboard players set #pair3 mtg.rev 0
-scoreboard players set #w4 mtg.rev 0
-scoreboard players set #e4 mtg.rev 0
 execute if loaded 39 78 90 if loaded 42 81 90 run function mtgate:shaft/w1/closed
 execute if loaded 85 78 93 if loaded 88 81 93 run function mtgate:shaft/e1/closed
 execute if loaded 54 78 100 if loaded 54 81 103 run function mtgate:shaft/w2/closed

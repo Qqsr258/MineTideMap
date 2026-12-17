@@ -50,8 +50,6 @@ execute store result score #writes mtg.match run fill 41 88 71 42 88 73 minecraf
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run fill 43 88 71 43 88 73 minecraft:blue_ice
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run execute unless block 45 88 73 minecraft:deepslate_iron_ore run setblock 45 88 73 minecraft:deepslate_iron_ore
-scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run fill 46 88 72 47 88 73 minecraft:air
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run fill 32 88 73 32 88 74 minecraft:stone

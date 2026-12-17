@@ -3,11 +3,6 @@ execute if score #rich1 mt.ore matches -1 in minecraft:overworld positioned 47 8
 execute if score #rich1 mt.ore matches -1 if score #rich1 mt.ore.idle matches ..1799 run scoreboard players add #rich1 mt.ore.idle 1
 execute if score #rich1 mt.ore matches -1 if score #rich1 mt.ore.idle matches 1800.. in minecraft:overworld positioned 47 80 61 if loaded ~ ~ ~ if block ~ ~ ~ #mtgame:mineable store result score #rich1 mt.ore run function mtgame:ore/choose/rich
 execute if score #rich1 mt.ore matches -5..-2 in minecraft:overworld positioned 47 80 61 if loaded ~ ~ ~ run function mtgame:ore/place {node:"#rich1"}
-execute if score #rich2 mt.ore matches 0.. run function mtgame:ore/advance {node:"#rich2",zone:"rich"}
-execute if score #rich2 mt.ore matches -1 in minecraft:overworld positioned 48 79 54 if loaded ~ ~ ~ if block ~ ~ ~ minecraft:air run scoreboard players set #rich2 mt.ore 0
-execute if score #rich2 mt.ore matches -1 if score #rich2 mt.ore.idle matches ..1799 run scoreboard players add #rich2 mt.ore.idle 1
-execute if score #rich2 mt.ore matches -1 if score #rich2 mt.ore.idle matches 1800.. in minecraft:overworld positioned 48 79 54 if loaded ~ ~ ~ if block ~ ~ ~ #mtgame:mineable store result score #rich2 mt.ore run function mtgame:ore/choose/rich
-execute if score #rich2 mt.ore matches -5..-2 in minecraft:overworld positioned 48 79 54 if loaded ~ ~ ~ run function mtgame:ore/place {node:"#rich2"}
 execute if score #rich3 mt.ore matches 0.. run function mtgame:ore/advance {node:"#rich3",zone:"rich"}
 execute if score #rich3 mt.ore matches -1 in minecraft:overworld positioned 48 79 67 if loaded ~ ~ ~ if block ~ ~ ~ minecraft:air run scoreboard players set #rich3 mt.ore 0
 execute if score #rich3 mt.ore matches -1 if score #rich3 mt.ore.idle matches ..1799 run scoreboard players add #rich3 mt.ore.idle 1
@@ -18,16 +13,6 @@ execute if score #rich4 mt.ore matches -1 in minecraft:overworld positioned 51 8
 execute if score #rich4 mt.ore matches -1 if score #rich4 mt.ore.idle matches ..1799 run scoreboard players add #rich4 mt.ore.idle 1
 execute if score #rich4 mt.ore matches -1 if score #rich4 mt.ore.idle matches 1800.. in minecraft:overworld positioned 51 83 48 if loaded ~ ~ ~ if block ~ ~ ~ #mtgame:mineable store result score #rich4 mt.ore run function mtgame:ore/choose/rich
 execute if score #rich4 mt.ore matches -5..-2 in minecraft:overworld positioned 51 83 48 if loaded ~ ~ ~ run function mtgame:ore/place {node:"#rich4"}
-execute if score #rich5 mt.ore matches 0.. run function mtgame:ore/advance {node:"#rich5",zone:"rich"}
-execute if score #rich5 mt.ore matches -1 in minecraft:overworld positioned 52 80 76 if loaded ~ ~ ~ if block ~ ~ ~ minecraft:air run scoreboard players set #rich5 mt.ore 0
-execute if score #rich5 mt.ore matches -1 if score #rich5 mt.ore.idle matches ..1799 run scoreboard players add #rich5 mt.ore.idle 1
-execute if score #rich5 mt.ore matches -1 if score #rich5 mt.ore.idle matches 1800.. in minecraft:overworld positioned 52 80 76 if loaded ~ ~ ~ if block ~ ~ ~ #mtgame:mineable store result score #rich5 mt.ore run function mtgame:ore/choose/rich
-execute if score #rich5 mt.ore matches -5..-2 in minecraft:overworld positioned 52 80 76 if loaded ~ ~ ~ run function mtgame:ore/place {node:"#rich5"}
-execute if score #rich6 mt.ore matches 0.. run function mtgame:ore/advance {node:"#rich6",zone:"rich"}
-execute if score #rich6 mt.ore matches -1 in minecraft:overworld positioned 57 79 65 if loaded ~ ~ ~ if block ~ ~ ~ minecraft:air run scoreboard players set #rich6 mt.ore 0
-execute if score #rich6 mt.ore matches -1 if score #rich6 mt.ore.idle matches ..1799 run scoreboard players add #rich6 mt.ore.idle 1
-execute if score #rich6 mt.ore matches -1 if score #rich6 mt.ore.idle matches 1800.. in minecraft:overworld positioned 57 79 65 if loaded ~ ~ ~ if block ~ ~ ~ #mtgame:mineable store result score #rich6 mt.ore run function mtgame:ore/choose/rich
-execute if score #rich6 mt.ore matches -5..-2 in minecraft:overworld positioned 57 79 65 if loaded ~ ~ ~ run function mtgame:ore/place {node:"#rich6"}
 execute if score #rich7 mt.ore matches 0.. run function mtgame:ore/advance {node:"#rich7",zone:"rich"}
 execute if score #rich7 mt.ore matches -1 in minecraft:overworld positioned 57 79 76 if loaded ~ ~ ~ if block ~ ~ ~ minecraft:air run scoreboard players set #rich7 mt.ore 0
 execute if score #rich7 mt.ore matches -1 if score #rich7 mt.ore.idle matches ..1799 run scoreboard players add #rich7 mt.ore.idle 1
@@ -43,11 +28,6 @@ execute if score #rich9 mt.ore matches -1 in minecraft:overworld positioned 60 7
 execute if score #rich9 mt.ore matches -1 if score #rich9 mt.ore.idle matches ..1799 run scoreboard players add #rich9 mt.ore.idle 1
 execute if score #rich9 mt.ore matches -1 if score #rich9 mt.ore.idle matches 1800.. in minecraft:overworld positioned 60 79 58 if loaded ~ ~ ~ if block ~ ~ ~ #mtgame:mineable store result score #rich9 mt.ore run function mtgame:ore/choose/rich
 execute if score #rich9 mt.ore matches -5..-2 in minecraft:overworld positioned 60 79 58 if loaded ~ ~ ~ run function mtgame:ore/place {node:"#rich9"}
-execute if score #rich10 mt.ore matches 0.. run function mtgame:ore/advance {node:"#rich10",zone:"rich"}
-execute if score #rich10 mt.ore matches -1 in minecraft:overworld positioned 65 81 47 if loaded ~ ~ ~ if block ~ ~ ~ minecraft:air run scoreboard players set #rich10 mt.ore 0
-execute if score #rich10 mt.ore matches -1 if score #rich10 mt.ore.idle matches ..1799 run scoreboard players add #rich10 mt.ore.idle 1
-execute if score #rich10 mt.ore matches -1 if score #rich10 mt.ore.idle matches 1800.. in minecraft:overworld positioned 65 81 47 if loaded ~ ~ ~ if block ~ ~ ~ #mtgame:mineable store result score #rich10 mt.ore run function mtgame:ore/choose/rich
-execute if score #rich10 mt.ore matches -5..-2 in minecraft:overworld positioned 65 81 47 if loaded ~ ~ ~ run function mtgame:ore/place {node:"#rich10"}
 execute if score #rich11 mt.ore matches 0.. run function mtgame:ore/advance {node:"#rich11",zone:"rich"}
 execute if score #rich11 mt.ore matches -1 in minecraft:overworld positioned 67 79 71 if loaded ~ ~ ~ if block ~ ~ ~ minecraft:air run scoreboard players set #rich11 mt.ore 0
 execute if score #rich11 mt.ore matches -1 if score #rich11 mt.ore.idle matches ..1799 run scoreboard players add #rich11 mt.ore.idle 1
@@ -58,11 +38,6 @@ execute if score #rich12 mt.ore matches -1 in minecraft:overworld positioned 68 
 execute if score #rich12 mt.ore matches -1 if score #rich12 mt.ore.idle matches ..1799 run scoreboard players add #rich12 mt.ore.idle 1
 execute if score #rich12 mt.ore matches -1 if score #rich12 mt.ore.idle matches 1800.. in minecraft:overworld positioned 68 80 78 if loaded ~ ~ ~ if block ~ ~ ~ #mtgame:mineable store result score #rich12 mt.ore run function mtgame:ore/choose/rich
 execute if score #rich12 mt.ore matches -5..-2 in minecraft:overworld positioned 68 80 78 if loaded ~ ~ ~ run function mtgame:ore/place {node:"#rich12"}
-execute if score #rich13 mt.ore matches 0.. run function mtgame:ore/advance {node:"#rich13",zone:"rich"}
-execute if score #rich13 mt.ore matches -1 in minecraft:overworld positioned 71 79 66 if loaded ~ ~ ~ if block ~ ~ ~ minecraft:air run scoreboard players set #rich13 mt.ore 0
-execute if score #rich13 mt.ore matches -1 if score #rich13 mt.ore.idle matches ..1799 run scoreboard players add #rich13 mt.ore.idle 1
-execute if score #rich13 mt.ore matches -1 if score #rich13 mt.ore.idle matches 1800.. in minecraft:overworld positioned 71 79 66 if loaded ~ ~ ~ if block ~ ~ ~ #mtgame:mineable store result score #rich13 mt.ore run function mtgame:ore/choose/rich
-execute if score #rich13 mt.ore matches -5..-2 in minecraft:overworld positioned 71 79 66 if loaded ~ ~ ~ run function mtgame:ore/place {node:"#rich13"}
 execute if score #rich14 mt.ore matches 0.. run function mtgame:ore/advance {node:"#rich14",zone:"rich"}
 execute if score #rich14 mt.ore matches -1 in minecraft:overworld positioned 72 79 59 if loaded ~ ~ ~ if block ~ ~ ~ minecraft:air run scoreboard players set #rich14 mt.ore 0
 execute if score #rich14 mt.ore matches -1 if score #rich14 mt.ore.idle matches ..1799 run scoreboard players add #rich14 mt.ore.idle 1
@@ -73,16 +48,6 @@ execute if score #rich15 mt.ore matches -1 in minecraft:overworld positioned 75 
 execute if score #rich15 mt.ore matches -1 if score #rich15 mt.ore.idle matches ..1799 run scoreboard players add #rich15 mt.ore.idle 1
 execute if score #rich15 mt.ore matches -1 if score #rich15 mt.ore.idle matches 1800.. in minecraft:overworld positioned 75 81 48 if loaded ~ ~ ~ if block ~ ~ ~ #mtgame:mineable store result score #rich15 mt.ore run function mtgame:ore/choose/rich
 execute if score #rich15 mt.ore matches -5..-2 in minecraft:overworld positioned 75 81 48 if loaded ~ ~ ~ run function mtgame:ore/place {node:"#rich15"}
-execute if score #rich16 mt.ore matches 0.. run function mtgame:ore/advance {node:"#rich16",zone:"rich"}
-execute if score #rich16 mt.ore matches -1 in minecraft:overworld positioned 75 80 76 if loaded ~ ~ ~ if block ~ ~ ~ minecraft:air run scoreboard players set #rich16 mt.ore 0
-execute if score #rich16 mt.ore matches -1 if score #rich16 mt.ore.idle matches ..1799 run scoreboard players add #rich16 mt.ore.idle 1
-execute if score #rich16 mt.ore matches -1 if score #rich16 mt.ore.idle matches 1800.. in minecraft:overworld positioned 75 80 76 if loaded ~ ~ ~ if block ~ ~ ~ #mtgame:mineable store result score #rich16 mt.ore run function mtgame:ore/choose/rich
-execute if score #rich16 mt.ore matches -5..-2 in minecraft:overworld positioned 75 80 76 if loaded ~ ~ ~ run function mtgame:ore/place {node:"#rich16"}
-execute if score #rich17 mt.ore matches 0.. run function mtgame:ore/advance {node:"#rich17",zone:"rich"}
-execute if score #rich17 mt.ore matches -1 in minecraft:overworld positioned 78 78 59 if loaded ~ ~ ~ if block ~ ~ ~ minecraft:air run scoreboard players set #rich17 mt.ore 0
-execute if score #rich17 mt.ore matches -1 if score #rich17 mt.ore.idle matches ..1799 run scoreboard players add #rich17 mt.ore.idle 1
-execute if score #rich17 mt.ore matches -1 if score #rich17 mt.ore.idle matches 1800.. in minecraft:overworld positioned 78 78 59 if loaded ~ ~ ~ if block ~ ~ ~ #mtgame:mineable store result score #rich17 mt.ore run function mtgame:ore/choose/rich
-execute if score #rich17 mt.ore matches -5..-2 in minecraft:overworld positioned 78 78 59 if loaded ~ ~ ~ run function mtgame:ore/place {node:"#rich17"}
 execute if score #rich18 mt.ore matches 0.. run function mtgame:ore/advance {node:"#rich18",zone:"rich"}
 execute if score #rich18 mt.ore matches -1 in minecraft:overworld positioned 79 80 65 if loaded ~ ~ ~ if block ~ ~ ~ minecraft:air run scoreboard players set #rich18 mt.ore 0
 execute if score #rich18 mt.ore matches -1 if score #rich18 mt.ore.idle matches ..1799 run scoreboard players add #rich18 mt.ore.idle 1
@@ -113,11 +78,6 @@ execute if score #side4 mt.ore matches -1 in minecraft:overworld positioned 40 8
 execute if score #side4 mt.ore matches -1 if score #side4 mt.ore.idle matches ..1799 run scoreboard players add #side4 mt.ore.idle 1
 execute if score #side4 mt.ore matches -1 if score #side4 mt.ore.idle matches 1800.. in minecraft:overworld positioned 40 87 52 if loaded ~ ~ ~ if block ~ ~ ~ #mtgame:mineable store result score #side4 mt.ore run function mtgame:ore/choose/side
 execute if score #side4 mt.ore matches -5..-2 in minecraft:overworld positioned 40 87 52 if loaded ~ ~ ~ run function mtgame:ore/place {node:"#side4"}
-execute if score #side5 mt.ore matches 0.. run function mtgame:ore/advance {node:"#side5",zone:"side"}
-execute if score #side5 mt.ore matches -1 in minecraft:overworld positioned 45 88 73 if loaded ~ ~ ~ if block ~ ~ ~ minecraft:air run scoreboard players set #side5 mt.ore 0
-execute if score #side5 mt.ore matches -1 if score #side5 mt.ore.idle matches ..1799 run scoreboard players add #side5 mt.ore.idle 1
-execute if score #side5 mt.ore matches -1 if score #side5 mt.ore.idle matches 1800.. in minecraft:overworld positioned 45 88 73 if loaded ~ ~ ~ if block ~ ~ ~ #mtgame:mineable store result score #side5 mt.ore run function mtgame:ore/choose/side
-execute if score #side5 mt.ore matches -5..-2 in minecraft:overworld positioned 45 88 73 if loaded ~ ~ ~ run function mtgame:ore/place {node:"#side5"}
 execute if score #side6 mt.ore matches 0.. run function mtgame:ore/advance {node:"#side6",zone:"side"}
 execute if score #side6 mt.ore matches -1 in minecraft:overworld positioned 45 87 99 if loaded ~ ~ ~ if block ~ ~ ~ minecraft:air run scoreboard players set #side6 mt.ore 0
 execute if score #side6 mt.ore matches -1 if score #side6 mt.ore.idle matches ..1799 run scoreboard players add #side6 mt.ore.idle 1
@@ -144,15 +104,15 @@ execute if score #side10 mt.ore matches -1 if score #side10 mt.ore.idle matches 
 execute if score #side10 mt.ore matches -1 if score #side10 mt.ore.idle matches 1800.. in minecraft:overworld positioned 55 89 47 if loaded ~ ~ ~ if block ~ ~ ~ #mtgame:mineable store result score #side10 mt.ore run function mtgame:ore/choose/side
 execute if score #side10 mt.ore matches -5..-2 in minecraft:overworld positioned 55 89 47 if loaded ~ ~ ~ run function mtgame:ore/place {node:"#side10"}
 execute if score #side11 mt.ore matches 0.. run function mtgame:ore/advance {node:"#side11",zone:"side"}
-execute if score #side11 mt.ore matches -1 in minecraft:overworld positioned 60 87 46 if loaded ~ ~ ~ if block ~ ~ ~ minecraft:air run scoreboard players set #side11 mt.ore 0
+execute if score #side11 mt.ore matches -1 in minecraft:overworld positioned 61 89 47 if loaded ~ ~ ~ if block ~ ~ ~ minecraft:air run scoreboard players set #side11 mt.ore 0
 execute if score #side11 mt.ore matches -1 if score #side11 mt.ore.idle matches ..1799 run scoreboard players add #side11 mt.ore.idle 1
-execute if score #side11 mt.ore matches -1 if score #side11 mt.ore.idle matches 1800.. in minecraft:overworld positioned 60 87 46 if loaded ~ ~ ~ if block ~ ~ ~ #mtgame:mineable store result score #side11 mt.ore run function mtgame:ore/choose/side
-execute if score #side11 mt.ore matches -5..-2 in minecraft:overworld positioned 60 87 46 if loaded ~ ~ ~ run function mtgame:ore/place {node:"#side11"}
+execute if score #side11 mt.ore matches -1 if score #side11 mt.ore.idle matches 1800.. in minecraft:overworld positioned 61 89 47 if loaded ~ ~ ~ if block ~ ~ ~ #mtgame:mineable store result score #side11 mt.ore run function mtgame:ore/choose/side
+execute if score #side11 mt.ore matches -5..-2 in minecraft:overworld positioned 61 89 47 if loaded ~ ~ ~ run function mtgame:ore/place {node:"#side11"}
 execute if score #side12 mt.ore matches 0.. run function mtgame:ore/advance {node:"#side12",zone:"side"}
-execute if score #side12 mt.ore matches -1 in minecraft:overworld positioned 73 88 46 if loaded ~ ~ ~ if block ~ ~ ~ minecraft:air run scoreboard players set #side12 mt.ore 0
+execute if score #side12 mt.ore matches -1 in minecraft:overworld positioned 71 87 46 if loaded ~ ~ ~ if block ~ ~ ~ minecraft:air run scoreboard players set #side12 mt.ore 0
 execute if score #side12 mt.ore matches -1 if score #side12 mt.ore.idle matches ..1799 run scoreboard players add #side12 mt.ore.idle 1
-execute if score #side12 mt.ore matches -1 if score #side12 mt.ore.idle matches 1800.. in minecraft:overworld positioned 73 88 46 if loaded ~ ~ ~ if block ~ ~ ~ #mtgame:mineable store result score #side12 mt.ore run function mtgame:ore/choose/side
-execute if score #side12 mt.ore matches -5..-2 in minecraft:overworld positioned 73 88 46 if loaded ~ ~ ~ run function mtgame:ore/place {node:"#side12"}
+execute if score #side12 mt.ore matches -1 if score #side12 mt.ore.idle matches 1800.. in minecraft:overworld positioned 71 87 46 if loaded ~ ~ ~ if block ~ ~ ~ #mtgame:mineable store result score #side12 mt.ore run function mtgame:ore/choose/side
+execute if score #side12 mt.ore matches -5..-2 in minecraft:overworld positioned 71 87 46 if loaded ~ ~ ~ run function mtgame:ore/place {node:"#side12"}
 execute if score #side13 mt.ore matches 0.. run function mtgame:ore/advance {node:"#side13",zone:"side"}
 execute if score #side13 mt.ore matches -1 in minecraft:overworld positioned 75 88 90 if loaded ~ ~ ~ if block ~ ~ ~ minecraft:air run scoreboard players set #side13 mt.ore 0
 execute if score #side13 mt.ore matches -1 if score #side13 mt.ore.idle matches ..1799 run scoreboard players add #side13 mt.ore.idle 1
@@ -178,11 +138,6 @@ execute if score #side17 mt.ore matches -1 in minecraft:overworld positioned 82 
 execute if score #side17 mt.ore matches -1 if score #side17 mt.ore.idle matches ..1799 run scoreboard players add #side17 mt.ore.idle 1
 execute if score #side17 mt.ore matches -1 if score #side17 mt.ore.idle matches 1800.. in minecraft:overworld positioned 82 79 104 if loaded ~ ~ ~ if block ~ ~ ~ #mtgame:mineable store result score #side17 mt.ore run function mtgame:ore/choose/side
 execute if score #side17 mt.ore matches -5..-2 in minecraft:overworld positioned 82 79 104 if loaded ~ ~ ~ run function mtgame:ore/place {node:"#side17"}
-execute if score #side18 mt.ore matches 0.. run function mtgame:ore/advance {node:"#side18",zone:"side"}
-execute if score #side18 mt.ore matches -1 in minecraft:overworld positioned 83 89 70 if loaded ~ ~ ~ if block ~ ~ ~ minecraft:air run scoreboard players set #side18 mt.ore 0
-execute if score #side18 mt.ore matches -1 if score #side18 mt.ore.idle matches ..1799 run scoreboard players add #side18 mt.ore.idle 1
-execute if score #side18 mt.ore matches -1 if score #side18 mt.ore.idle matches 1800.. in minecraft:overworld positioned 83 89 70 if loaded ~ ~ ~ if block ~ ~ ~ #mtgame:mineable store result score #side18 mt.ore run function mtgame:ore/choose/side
-execute if score #side18 mt.ore matches -5..-2 in minecraft:overworld positioned 83 89 70 if loaded ~ ~ ~ run function mtgame:ore/place {node:"#side18"}
 execute if score #side19 mt.ore matches 0.. run function mtgame:ore/advance {node:"#side19",zone:"side"}
 execute if score #side19 mt.ore matches -1 in minecraft:overworld positioned 86 87 52 if loaded ~ ~ ~ if block ~ ~ ~ minecraft:air run scoreboard players set #side19 mt.ore 0
 execute if score #side19 mt.ore matches -1 if score #side19 mt.ore.idle matches ..1799 run scoreboard players add #side19 mt.ore.idle 1

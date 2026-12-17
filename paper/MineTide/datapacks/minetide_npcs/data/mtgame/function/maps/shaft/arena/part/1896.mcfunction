@@ -14,25 +14,9 @@ execute store result score #writes mtg.match run setblock 88 79 48 air
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run setblock 88 79 48 minecraft:barrel[open=false,facing=up]{id:"minecraft:barrel",Items:[],keepPacked:0b,lock:{items:"minecraft:barrier",count:0}}
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run setblock 84 81 48 air
-scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run setblock 84 81 48 minecraft:yellow_wall_banner[facing=south]{id:"minecraft:banner",keepPacked:0b}
-scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run setblock 85 81 48 air
-scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run setblock 85 81 48 minecraft:white_wall_banner[facing=south]{id:"minecraft:banner",keepPacked:0b}
-scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run setblock 87 81 48 air
-scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run setblock 87 81 48 minecraft:white_wall_banner[facing=south]{id:"minecraft:banner",keepPacked:0b}
-scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run setblock 88 81 48 air
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run setblock 88 81 48 minecraft:yellow_wall_banner[facing=south]{id:"minecraft:banner",keepPacked:0b}
-scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run setblock 89 81 48 air
-scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run setblock 89 81 48 minecraft:orange_wall_banner[facing=south]{id:"minecraft:banner",keepPacked:0b}
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run setblock 84 82 48 air
 scoreboard players operation #changed mtg.match += #writes mtg.match

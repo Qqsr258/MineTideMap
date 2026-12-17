@@ -22,8 +22,6 @@ execute store result score #writes mtg.match run fill 63 84 51 63 84 53 minecraf
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run fill 48 84 53 48 84 55 minecraft:deepslate[axis=y]
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run execute unless block 49 84 56 minecraft:soul_lantern[waterlogged=false,hanging=true] run setblock 49 84 56 minecraft:soul_lantern[waterlogged=false,hanging=true]
-scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run fill 58 84 56 58 86 56 minecraft:chain[waterlogged=false,axis=y]
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run fill 76 84 48 79 84 48 minecraft:deepslate[axis=y]

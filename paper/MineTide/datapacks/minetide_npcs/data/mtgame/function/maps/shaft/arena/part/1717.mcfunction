@@ -2,8 +2,6 @@ execute store result score #writes mtg.match run execute unless block 53 84 94 m
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run fill 59 84 93 62 84 94 minecraft:deepslate[axis=y]
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 49 84 94 49 84 95 minecraft:deepslate[axis=y]
-scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run fill 59 84 95 61 84 95 minecraft:deepslate[axis=y]
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run execute unless block 64 84 80 minecraft:glow_lichen[waterlogged=false,up=false,west=false,east=true,south=false,down=true,north=false] run setblock 64 84 80 minecraft:glow_lichen[waterlogged=false,up=false,west=false,east=true,south=false,down=true,north=false]
@@ -32,13 +30,9 @@ execute store result score #writes mtg.match run fill 77 84 91 78 84 91 minecraf
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run fill 75 84 93 77 84 93 minecraft:spruce_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run execute unless block 78 84 94 minecraft:deepslate[axis=y] run setblock 78 84 94 minecraft:deepslate[axis=y]
-scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run fill 66 84 94 67 84 95 minecraft:deepslate[axis=y]
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run fill 74 84 94 74 84 95 minecraft:deepslate[axis=y]
-scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run execute unless block 77 84 95 minecraft:glow_lichen[waterlogged=false,up=false,west=false,east=true,south=false,down=false,north=false] run setblock 77 84 95 minecraft:glow_lichen[waterlogged=false,up=false,west=false,east=true,south=false,down=false,north=false]
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run execute unless block 81 84 80 minecraft:waxed_exposed_copper_grate[waterlogged=false] run setblock 81 84 80 minecraft:waxed_exposed_copper_grate[waterlogged=false]
 scoreboard players operation #changed mtg.match += #writes mtg.match

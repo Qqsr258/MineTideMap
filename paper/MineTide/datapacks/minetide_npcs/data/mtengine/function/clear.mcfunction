@@ -11,20 +11,24 @@ schedule clear mtgame:ore/restore_pending
 schedule clear mtnpc:screen/radar/refresh
 execute if score #active mt.maps matches 2 run function mtguard:reset
 function mtnpc:watch/reset
-kill @e[tag=mtn.station,x=0,y=32,z=0,dx=127,dy=79,dz=127]
-kill @e[tag=mtn.screen,x=0,y=32,z=0,dx=127,dy=79,dz=127]
-kill @e[tag=mtn.shelf,x=0,y=32,z=0,dx=127,dy=79,dz=127]
-kill @e[tag=mtn.wave_pin,x=0,y=32,z=0,dx=127,dy=79,dz=127]
-kill @e[tag=mtn.wind_ear,x=0,y=32,z=0,dx=127,dy=79,dz=127]
-kill @e[tag=mtn.watch,x=0,y=32,z=0,dx=127,dy=79,dz=127]
-kill @e[tag=mtgate.panel,x=0,y=32,z=0,dx=127,dy=79,dz=127]
-kill @e[tag=mtgate.shaft_label,x=0,y=32,z=0,dx=127,dy=79,dz=127]
-kill @e[tag=mtroller.panel.0,x=0,y=32,z=0,dx=127,dy=79,dz=127]
-kill @e[tag=mtroller.panel.1,x=0,y=32,z=0,dx=127,dy=79,dz=127]
-kill @e[tag=mtguard.guard,x=0,y=32,z=0,dx=127,dy=79,dz=127]
-kill @e[tag=mtguard.shot,x=0,y=32,z=0,dx=127,dy=79,dz=127]
-kill @e[tag=mtn.visual.north,x=0,y=32,z=0,dx=127,dy=79,dz=127]
-kill @e[tag=mtn.visual.east,x=0,y=32,z=0,dx=127,dy=79,dz=127]
-kill @e[tag=mtn.forge_fx,x=0,y=32,z=0,dx=127,dy=79,dz=127]
+kill @e[type=!minecraft:villager,tag=mtn.station,x=0,y=32,z=0,dx=159,dy=95,dz=159]
+kill @e[tag=mtn.screen,x=0,y=32,z=0,dx=159,dy=95,dz=159]
+kill @e[tag=mtn.shelf,x=0,y=32,z=0,dx=159,dy=95,dz=159]
+kill @e[tag=mtn.wave_pin,x=0,y=32,z=0,dx=159,dy=95,dz=159]
+kill @e[tag=mtn.wind_ear,x=0,y=32,z=0,dx=159,dy=95,dz=159]
+kill @e[tag=mtn.watch,x=0,y=32,z=0,dx=159,dy=95,dz=159]
+kill @e[tag=mtgate.panel,x=0,y=32,z=0,dx=159,dy=95,dz=159]
+kill @e[tag=mtgate.shaft_label,x=0,y=32,z=0,dx=159,dy=95,dz=159]
+kill @e[tag=mtroller.panel.0,x=0,y=32,z=0,dx=159,dy=95,dz=159]
+kill @e[tag=mtroller.panel.1,x=0,y=32,z=0,dx=159,dy=95,dz=159]
+kill @e[tag=mtguard.guard,x=0,y=32,z=0,dx=159,dy=95,dz=159]
+kill @e[tag=mtguard.shot,x=0,y=32,z=0,dx=159,dy=95,dz=159]
+kill @e[tag=mtn.visual.north,x=0,y=32,z=0,dx=159,dy=95,dz=159]
+kill @e[tag=mtn.visual.east,x=0,y=32,z=0,dx=159,dy=95,dz=159]
+kill @e[tag=mtn.forge_fx,x=0,y=32,z=0,dx=159,dy=95,dz=159]
 execute if score #active mt.maps matches 1 run function mtengine:remove_1
 execute if score #active mt.maps matches 2 run function mtengine:remove_2
+scoreboard players set #rim mt.maps 0
+execute if score #active mt.maps matches 3 run scoreboard players set #rim mt.maps 1
+kill @e[tag=mtf.cart]
+kill @e[tag=mtf.display]

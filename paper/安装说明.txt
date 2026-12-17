@@ -1,4 +1,4 @@
-怪潮矿井 MineTide | Paper v1.1.1（Minecraft 1.21.4）移植说明
+怪潮矿井 MineTide | Paper 主分支（Minecraft 1.21.4）移植说明
 
 安装位置
 本包按服务器根目录排列。把它用于独立的小游戏实例，MineTide 需要作为主世界运行。游戏会分队、传送玩家，并使用服务器的记分板。若要与生存服共用入口，可把此实例接在现有代理后面。
@@ -18,6 +18,10 @@
 中英文资源包
 plugins/MineTideShop/resources.zip 是给玩家分发的中英文资源包。默认由商店插件提供下载，使用游戏端口加一的 TCP 端口。例如游戏端口为 25565 时，请让玩家能访问同一域名的 25566。也可以把该 ZIP 放在自己的静态文件服务器，在 plugins/MineTideShop/config.yml 的 language-pack.public-url 中填写可直接下载的 HTTP(S) 地址，重启后生效。
 若 server.properties 已配置 resource-pack，商店插件会让该配置接管分发。要同时保留服务器原有资源，请把两者合并后更新下载地址和 SHA-1。玩家进服接受资源包后，界面会跟随客户端语言。
+
+三张地图
+请完整保留 MineTide/minetide-templates/ 下的 classic.nbt、frozen.nbt、fungus.nbt。大厅可选经典矿井、冰冻矿井、巨蕈深窟或随机地图。建议给 Java 堆分配 4 GiB（-Xmx4G），开局倒计时为 5 秒。插件使用 Paper 1.21.4 的区块和光照接口，实测构建为 232。
+使用 /mtedit 编辑前备份模板。/mtedit done 会覆盖当前地图的模板。升级旧服时请先另存自定义模板和战绩。
 
 首次验收
 • 控制台运行 plugins，确认 MineTideShop 和 MineTideSpeedStick 已启用。运行 minecraft:datapack list enabled，确认有 file/minetide_arrival、file/minetide_switchyard、file/minetide_npcs、file/minetide_maps。

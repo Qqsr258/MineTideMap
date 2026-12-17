@@ -20,7 +20,9 @@ execute store result score #writes mtg.match run fill 104 85 78 105 85 78 minecr
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run fill 106 85 77 106 85 78 minecraft:tuff
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 96 85 77 103 85 79 minecraft:spruce_planks
+execute store result score #writes mtg.match run fill 96 85 77 103 85 78 minecraft:spruce_planks
+scoreboard players operation #changed mtg.match += #writes mtg.match
+execute store result score #writes mtg.match run fill 97 85 79 103 85 79 minecraft:spruce_planks
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run fill 104 85 79 106 85 79 minecraft:tuff
 scoreboard players operation #changed mtg.match += #writes mtg.match

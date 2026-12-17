@@ -1,3 +1,4 @@
+execute if score #active mt.maps matches 3 run return 0
 execute unless score #phase mtg.match matches 1 run return run function mtnpc:wind/sleep
 execute unless data storage mtnpc:wind flying[0] unless function mtnpc:wind/needed run return run function mtnpc:wind/sleep
 scoreboard players set #awake mtn.wind_used 1

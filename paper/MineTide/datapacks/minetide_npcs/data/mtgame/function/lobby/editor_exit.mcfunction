@@ -1,2 +1,3 @@
-execute if score #active mt.maps matches 2 run return run function mtgame:maps/shaft/lobby/editor_exit
-return run function mtgame:maps/classic/lobby/editor_exit
+execute if score #active mt.maps matches 3 run return run function mtgame:maps/fungus/lobby/editor_exit
+execute unless entity @s[tag=mtg.member,tag=mtg.was_creative] run return 0
+scoreboard players set @s mt.edit 1

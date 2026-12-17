@@ -1,4 +1,6 @@
-execute store result score #writes mtg.match run fill 65 85 51 79 85 53 minecraft:spruce_planks
+execute store result score #writes mtg.match run fill 65 85 51 77 85 53 minecraft:spruce_planks
+scoreboard players operation #changed mtg.match += #writes mtg.match
+execute store result score #writes mtg.match run fill 79 85 51 79 85 53 minecraft:spruce_planks
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run fill 64 85 54 77 85 60 minecraft:air
 scoreboard players operation #changed mtg.match += #writes mtg.match
@@ -18,7 +20,7 @@ execute store result score #writes mtg.match run fill 68 85 62 70 85 62 minecraf
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run fill 71 85 62 77 85 63 minecraft:air
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 78 85 54 79 85 63 minecraft:spruce_planks
+execute store result score #writes mtg.match run fill 79 85 54 79 85 63 minecraft:spruce_planks
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run fill 65 85 62 65 86 62 minecraft:blue_ice
 scoreboard players operation #changed mtg.match += #writes mtg.match

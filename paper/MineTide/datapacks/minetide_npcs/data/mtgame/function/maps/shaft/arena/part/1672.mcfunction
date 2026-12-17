@@ -114,7 +114,7 @@ execute store result score #writes mtg.match run execute unless block 25 78 76 m
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run fill 25 78 77 26 78 77 minecraft:deepslate[axis=y]
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 25 78 78 25 78 79 minecraft:deepslate[axis=y]
+execute store result score #writes mtg.match run execute unless block 25 78 78 minecraft:deepslate[axis=y] run setblock 25 78 78 minecraft:deepslate[axis=y]
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run fill 32 78 65 33 78 65 minecraft:deepslate[axis=y]
 scoreboard players operation #changed mtg.match += #writes mtg.match

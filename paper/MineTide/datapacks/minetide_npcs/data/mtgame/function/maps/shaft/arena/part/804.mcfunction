@@ -102,6 +102,6 @@ execute store result score #writes mtg.match run execute unless block 100 80 78 
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run fill 97 80 79 99 80 79 minecraft:tuff
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 100 80 79 102 80 79 minecraft:blue_ice
+execute store result score #writes mtg.match run execute unless block 102 80 79 minecraft:blue_ice run setblock 102 80 79 minecraft:blue_ice
 scoreboard players operation #changed mtg.match += #writes mtg.match
 scoreboard players add #part mtg.match 1

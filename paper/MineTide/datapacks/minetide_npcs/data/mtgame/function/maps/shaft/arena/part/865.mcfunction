@@ -40,23 +40,23 @@ execute store result score #writes mtg.match run fill 39 82 99 40 82 99 minecraf
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run fill 42 82 99 43 82 99 minecraft:air
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 44 82 97 44 82 99 minecraft:blue_ice
+execute store result score #writes mtg.match run fill 44 82 97 44 82 98 minecraft:blue_ice
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run execute unless block 37 82 100 minecraft:tuff run setblock 37 82 100 minecraft:tuff
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run fill 38 82 100 43 82 100 minecraft:air
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 44 82 100 46 82 100 minecraft:blue_ice
+execute store result score #writes mtg.match run fill 45 82 100 46 82 100 minecraft:blue_ice
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run execute unless block 37 82 101 minecraft:cracked_stone_bricks run setblock 37 82 101 minecraft:cracked_stone_bricks
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run fill 38 82 101 42 82 101 minecraft:air
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 44 82 101 45 82 101 minecraft:tuff
+execute store result score #writes mtg.match run execute unless block 45 82 101 minecraft:tuff run setblock 45 82 101 minecraft:tuff
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run fill 38 82 102 43 82 102 minecraft:air
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 44 82 102 46 82 102 minecraft:tuff
+execute store result score #writes mtg.match run fill 45 82 102 46 82 102 minecraft:tuff
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run fill 37 82 102 37 82 103 minecraft:blue_ice
 scoreboard players operation #changed mtg.match += #writes mtg.match
@@ -98,7 +98,7 @@ execute store result score #writes mtg.match run execute unless block 37 82 109 
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run execute unless block 38 82 109 minecraft:air run setblock 38 82 109 minecraft:air
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 41 82 109 44 82 109 minecraft:air
+execute store result score #writes mtg.match run fill 41 82 109 43 82 109 minecraft:air
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run fill 35 82 110 36 82 110 minecraft:air
 scoreboard players operation #changed mtg.match += #writes mtg.match
@@ -114,6 +114,8 @@ execute store result score #writes mtg.match run fill 50 82 96 52 82 97 minecraf
 scoreboard players operation #changed mtg.match += #writes mtg.match
 execute store result score #writes mtg.match run execute unless block 57 82 97 minecraft:tuff run setblock 57 82 97 minecraft:tuff
 scoreboard players operation #changed mtg.match += #writes mtg.match
-execute store result score #writes mtg.match run fill 48 82 97 49 82 98 minecraft:tuff
+execute store result score #writes mtg.match run execute unless block 48 82 97 minecraft:tuff run setblock 48 82 97 minecraft:tuff
+scoreboard players operation #changed mtg.match += #writes mtg.match
+execute store result score #writes mtg.match run fill 48 82 98 49 82 98 minecraft:tuff
 scoreboard players operation #changed mtg.match += #writes mtg.match
 scoreboard players add #part mtg.match 1

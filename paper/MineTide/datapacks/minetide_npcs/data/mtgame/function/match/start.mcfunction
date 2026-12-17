@@ -1,3 +1,4 @@
+execute if score #lock mt.edit matches 1 run return run tellraw @s {"translate":"minetide.ui.editing","fallback":"Map editing in progress","color":"yellow"}
 execute unless score #phase mtg.match matches 0 run return 0
 function mtgame:match/roster
 execute unless score #north mtg.match matches 1..4 run return run tellraw @a[tag=mtg.member] {"translate":"minetide.text.7ede186ce807","fallback":"正式局需要两队各有 1 至 4 名玩家。","color":"yellow"}
