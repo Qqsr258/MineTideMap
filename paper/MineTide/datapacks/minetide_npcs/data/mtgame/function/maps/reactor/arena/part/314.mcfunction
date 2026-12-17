@@ -1,38 +1,38 @@
-setblock 49 78 49 minecraft:waxed_oxidized_cut_copper
-fill 78 78 49 78 79 50 minecraft:chiseled_tuff_bricks
-setblock 80 78 49 minecraft:cracked_deepslate_bricks
-fill 81 78 49 81 78 50 minecraft:chiseled_tuff_bricks
-fill 83 78 49 83 79 49 minecraft:cracked_deepslate_bricks
-fill 84 78 49 84 78 50 minecraft:chiseled_tuff_bricks
-setblock 14 78 50 minecraft:tuff
-setblock 16 78 50 minecraft:cracked_deepslate_bricks
-setblock 17 78 50 minecraft:deepslate_bricks
-setblock 18 78 50 minecraft:cobbled_deepslate
-setblock 19 78 50 minecraft:smooth_basalt
-fill 49 78 50 49 78 51 minecraft:air
-setblock 50 78 50 minecraft:deepslate_bricks
-setblock 51 78 50 minecraft:air
-setblock 76 78 50 minecraft:air
-setblock 77 78 50 minecraft:smooth_basalt
-setblock 79 78 50 minecraft:cracked_deepslate_bricks
-fill 80 78 50 80 79 51 minecraft:chiseled_tuff_bricks
-fill 82 78 50 82 79 50 minecraft:cracked_deepslate_bricks
-fill 83 78 50 83 78 51 minecraft:chiseled_tuff_bricks
-setblock 50 78 51 minecraft:air
-setblock 51 78 51 minecraft:ochre_froglight
-setblock 76 78 51 minecraft:ochre_froglight
-fill 77 78 51 77 78 53 minecraft:air
-setblock 78 78 51 minecraft:cracked_deepslate_bricks
-fill 79 78 51 79 79 51 minecraft:chiseled_tuff_bricks
-fill 81 78 51 81 79 51 minecraft:cracked_deepslate_bricks
-setblock 82 78 51 minecraft:chiseled_tuff_bricks
-fill 84 78 51 85 78 51 minecraft:cracked_deepslate_bricks
-fill 51 78 52 51 78 70 minecraft:air
-fill 73 78 52 74 78 53 minecraft:air
-setblock 75 78 52 minecraft:waxed_oxidized_cut_copper
-fill 76 78 52 76 78 53 minecraft:air
-setblock 75 78 53 minecraft:air
-fill 53 78 57 56 79 59 minecraft:air
-setblock 57 78 57 minecraft:chain
-fill 63 78 57 65 78 59 minecraft:air
-fill 57 78 58 57 79 59 minecraft:air
+fill 104 77 104 104 82 104 minecraft:deepslate_bricks
+fill 105 77 104 106 82 118 minecraft:air
+fill 107 77 104 107 82 104 minecraft:deepslate_bricks
+fill 108 77 104 114 82 105 minecraft:air
+fill 115 77 104 115 82 104 minecraft:deepslate_bricks
+fill 116 77 104 117 82 118 minecraft:air
+fill 118 77 104 118 82 104 minecraft:deepslate_bricks
+fill 119 77 104 119 77 107 minecraft:polished_deepslate
+fill 104 77 105 104 82 117 minecraft:air
+fill 107 77 105 107 82 117 minecraft:air
+fill 115 77 105 115 82 117 minecraft:air
+fill 118 77 105 118 82 117 minecraft:air
+fill 89 77 106 89 77 108 minecraft:cobbled_deepslate
+fill 95 77 106 95 79 106 minecraft:air
+fill 108 77 106 112 82 106 minecraft:air
+setblock 113 77 106 minecraft:tuff_brick_slab[type=top,waterlogged=false]
+fill 114 77 106 114 81 118 minecraft:air
+fill 101 77 107 101 79 107 minecraft:smooth_basalt
+fill 108 77 107 110 81 118 minecraft:air
+setblock 111 77 107 minecraft:anvil[facing=south]
+fill 112 77 107 113 81 118 minecraft:air
+fill 102 77 108 103 79 112 minecraft:air
+fill 111 77 108 111 81 118 minecraft:air
+fill 119 77 108 119 80 114 minecraft:black_concrete
+fill 87 77 109 87 82 109 minecraft:tuff_bricks
+setblock 88 77 109 minecraft:cobbled_deepslate
+fill 87 77 111 88 77 111 minecraft:cobbled_deepslate
+fill 88 77 112 88 78 112 minecraft:smooth_basalt
+fill 89 77 112 89 77 113 minecraft:tuff
+fill 87 77 113 87 82 113 minecraft:tuff_bricks
+setblock 88 77 113 minecraft:blackstone
+fill 103 77 113 103 77 119 minecraft:polished_deepslate
+fill 101 77 114 101 80 114 minecraft:cracked_deepslate_bricks
+fill 90 77 115 90 80 115 minecraft:cracked_deepslate_bricks
+fill 91 77 115 91 79 115 minecraft:deepslate_bricks
+fill 92 77 115 92 79 115 minecraft:cobbled_deepslate
+fill 93 77 115 93 79 115 minecraft:smooth_basalt
+fill 94 77 115 95 77 115 minecraft:cobbled_deepslate

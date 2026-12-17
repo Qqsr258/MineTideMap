@@ -1,5 +1,5 @@
 fill 89 67 31 92 67 41 minecraft:tuff_bricks
-fill 96 67 31 96 67 74 minecraft:tuff_bricks
+fill 95 67 31 97 67 74 minecraft:tuff_bricks
 fill 100 67 31 100 67 74 minecraft:tuff_bricks
 fill 37 67 32 37 67 34 minecraft:tuff_bricks
 fill 76 67 32 76 67 33 minecraft:tuff_bricks

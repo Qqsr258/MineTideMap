@@ -209,6 +209,7 @@ def main() -> None:
             for (gx, gy, gz), gblk in r_vox.items():
                 gbid = base_id(gblk)
                 assert gbid != "minecraft:redstone_lamp", f"reactor v4 contains forbidden redstone_lamp at ({gx},{gy},{gz})"
+                assert gbid != "minecraft:red_concrete", f"reactor v4 contains placeholder red_concrete at ({gx},{gy},{gz})"
                 if gbid.endswith("_stairs"):
                     stair_count += 1
                 elif gbid.endswith("_slab"):

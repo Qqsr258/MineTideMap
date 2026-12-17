@@ -21,9 +21,9 @@ fill 69 67 30 71 67 34 minecraft:tuff_bricks
 setblock 72 67 30 minecraft:verdant_froglight
 fill 73 67 30 91 67 30 minecraft:tuff_bricks
 setblock 92 67 30 minecraft:ochre_froglight
-fill 93 67 30 95 67 71 minecraft:tuff_bricks
-setblock 96 67 30 minecraft:ochre_froglight
-fill 97 67 30 99 67 71 minecraft:tuff_bricks
+fill 93 67 30 94 67 71 minecraft:tuff_bricks
+fill 95 67 30 97 67 30 minecraft:ochre_froglight
+fill 98 67 30 99 67 71 minecraft:tuff_bricks
 setblock 100 67 30 minecraft:ochre_froglight
 fill 101 67 30 103 67 89 minecraft:tuff_bricks
 setblock 37 67 31 minecraft:verdant_froglight

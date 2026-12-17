@@ -1,38 +1,38 @@
-setblock 96 72 92 minecraft:cracked_deepslate_bricks
-fill 30 72 93 30 73 93 minecraft:tuff
-fill 37 72 93 37 74 93 minecraft:cracked_deepslate_bricks
-fill 38 72 93 38 74 93 minecraft:deepslate_bricks
-fill 39 72 93 39 74 93 minecraft:cobbled_deepslate
-fill 40 72 93 40 74 93 minecraft:smooth_basalt
-fill 46 72 93 46 73 93 minecraft:tuff
-fill 48 72 93 48 73 98 minecraft:air
-fill 57 72 93 59 76 93 minecraft:air
-fill 64 72 93 68 72 93 minecraft:air
-fill 72 72 93 72 73 93 minecraft:smooth_basalt
-setblock 78 72 93 minecraft:tuff
-setblock 96 72 93 minecraft:deepslate_bricks
-fill 101 72 93 101 73 93 minecraft:cracked_deepslate_bricks
-fill 102 72 93 102 73 93 minecraft:deepslate_bricks
-fill 103 72 93 103 73 93 minecraft:cobbled_deepslate
-fill 104 72 93 104 73 93 minecraft:smooth_basalt
-fill 110 72 93 110 73 93 minecraft:tuff
-setblock 114 72 93 minecraft:smooth_basalt
-fill 26 72 94 26 74 94 minecraft:cracked_deepslate_bricks
-fill 27 72 94 37 72 98 minecraft:air
-setblock 38 72 94 minecraft:deepslate_brick_stairs[facing=south,half=top,waterlogged=false]
-fill 40 72 94 41 73 98 minecraft:air
-setblock 42 72 94 minecraft:deepslate_brick_stairs[facing=south,half=top,waterlogged=false]
-fill 43 72 94 45 73 98 minecraft:air
-setblock 46 72 94 minecraft:deepslate_brick_stairs[facing=south,half=top,waterlogged=false]
-fill 47 72 94 47 73 98 minecraft:air
-fill 54 72 94 54 73 94 minecraft:air
-setblock 55 72 94 minecraft:deepslate_brick_stairs[facing=north,half=top,waterlogged=false]
-fill 56 72 94 56 73 98 minecraft:air
-setblock 63 72 94 minecraft:deepslate_brick_stairs[facing=north,half=top,waterlogged=false]
-fill 64 72 94 66 73 94 minecraft:air
-setblock 67 72 94 minecraft:deepslate_brick_stairs[facing=north,half=top,waterlogged=false]
-fill 68 72 94 68 73 94 minecraft:air
-fill 83 72 94 83 73 94 minecraft:tuff
-fill 38 72 95 38 72 98 minecraft:air
-fill 42 72 95 42 72 98 minecraft:air
-fill 46 72 95 46 72 98 minecraft:air
+fill 19 72 56 19 82 56 minecraft:tuff_bricks
+setblock 20 72 56 minecraft:cobbled_deepslate
+fill 21 72 56 22 72 56 minecraft:blackstone
+fill 25 72 56 25 82 56 minecraft:tuff_bricks
+fill 28 72 56 28 73 56 minecraft:cracked_deepslate_bricks
+fill 31 72 56 31 72 57 minecraft:deepslate_bricks
+fill 35 72 56 35 72 57 minecraft:deepslate_bricks
+fill 39 72 56 39 72 58 minecraft:deepslate_bricks
+fill 43 72 56 43 72 57 minecraft:deepslate_bricks
+fill 80 72 56 80 72 57 minecraft:deepslate_bricks
+fill 84 72 56 84 72 57 minecraft:deepslate_bricks
+fill 93 72 56 93 74 56 minecraft:deepslate_bricks
+fill 20 72 57 21 72 57 minecraft:smooth_basalt
+setblock 22 72 57 minecraft:tuff
+fill 23 72 57 24 72 57 minecraft:cobbled_deepslate
+fill 93 72 57 93 72 58 minecraft:cobbled_deepslate
+fill 31 72 58 31 73 58 minecraft:tuff
+fill 38 72 58 38 73 58 minecraft:cracked_deepslate_bricks
+fill 40 72 58 40 73 58 minecraft:cobbled_deepslate
+fill 42 72 58 42 73 58 minecraft:smooth_basalt
+fill 87 72 58 87 74 58 minecraft:deepslate_bricks
+fill 88 72 58 88 74 58 minecraft:cobbled_deepslate
+fill 89 72 58 89 74 58 minecraft:smooth_basalt
+setblock 42 72 59 minecraft:blackstone
+fill 59 72 59 59 78 59 minecraft:air
+setblock 85 72 59 minecraft:cobbled_deepslate
+fill 60 72 60 61 74 61 minecraft:cracked_deepslate_bricks
+fill 66 72 60 67 74 61 minecraft:cracked_deepslate_bricks
+fill 41 72 61 42 72 61 minecraft:blackstone
+fill 40 72 62 41 72 62 minecraft:smooth_basalt
+setblock 42 72 62 minecraft:tuff
+fill 54 72 62 54 79 62 minecraft:air
+fill 85 72 62 86 72 62 minecraft:smooth_basalt
+fill 40 72 63 41 72 63 minecraft:blackstone
+fill 85 72 63 86 72 63 minecraft:blackstone
+setblock 40 72 64 minecraft:smooth_basalt
+setblock 41 72 64 minecraft:tuff
+fill 42 72 64 42 75 64 minecraft:cracked_deepslate_bricks

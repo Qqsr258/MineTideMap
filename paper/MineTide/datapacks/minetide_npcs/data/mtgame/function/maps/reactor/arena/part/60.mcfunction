@@ -1,3 +1,15 @@
+setblock 63 67 81 minecraft:ochre_froglight
+fill 64 67 81 64 67 85 minecraft:deepslate_bricks
+setblock 67 67 81 minecraft:ochre_froglight
+fill 68 67 81 68 67 85 minecraft:deepslate_bricks
+fill 77 67 81 78 67 89 minecraft:tuff_bricks
+setblock 79 67 81 minecraft:ochre_froglight
+fill 51 67 82 51 67 119 minecraft:tuff_bricks
+fill 59 67 82 59 67 85 minecraft:deepslate_bricks
+fill 63 67 82 63 67 85 minecraft:deepslate_bricks
+fill 67 67 82 67 67 85 minecraft:deepslate_bricks
+fill 76 67 82 76 67 119 minecraft:tuff_bricks
+fill 79 67 82 79 67 84 minecraft:tuff_bricks
 setblock 111 67 82 minecraft:ochre_froglight
 setblock 37 67 83 minecraft:verdant_froglight
 fill 49 67 83 49 67 95 minecraft:tuff_bricks
@@ -24,15 +36,3 @@ fill 48 67 86 48 67 119 minecraft:tuff_bricks
 fill 59 67 86 68 67 91 minecraft:tuff_bricks
 fill 79 67 86 79 67 88 minecraft:tuff_bricks
 setblock 111 67 86 minecraft:ochre_froglight
-setblock 50 67 87 minecraft:ochre_froglight
-fill 111 67 87 111 67 119 minecraft:tuff_bricks
-fill 50 67 88 50 67 90 minecraft:tuff_bricks
-setblock 79 67 89 minecraft:ochre_froglight
-fill 69 67 90 69 67 119 minecraft:tuff_bricks
-setblock 70 67 90 minecraft:ochre_froglight
-fill 71 67 90 71 67 119 minecraft:tuff_bricks
-setblock 74 67 90 minecraft:ochre_froglight
-fill 75 67 90 75 67 119 minecraft:tuff_bricks
-fill 77 67 90 77 67 119 minecraft:tuff_bricks
-setblock 78 67 90 minecraft:ochre_froglight
-fill 79 67 90 79 67 119 minecraft:tuff_bricks

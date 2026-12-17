@@ -70,7 +70,10 @@ BASALT_PILLAR = "minecraft:basalt[axis=y]"
 BLACKSTONE = "minecraft:blackstone"
 BLACKSTONE_POL = "minecraft:polished_blackstone"
 BLACKSTONE_BRICK = "minecraft:polished_blackstone_bricks"
+GILDED_BLACK = "minecraft:gilded_blackstone"
+CRYING_OBS = "minecraft:crying_obsidian"
 BLACKSTONE_SLAB = "minecraft:blackstone_slab[type=bottom,waterlogged=false]"
+POL_BLACK_SLAB = "minecraft:polished_blackstone_slab[type=bottom,waterlogged=false]"
 DEEP_SLAB_BOT = "minecraft:cobbled_deepslate_slab[type=bottom,waterlogged=false]"
 CU_OX = "minecraft:waxed_oxidized_cut_copper"
 CU_CUT = "minecraft:waxed_cut_copper"
@@ -347,41 +350,114 @@ def _sculpt_sym_rock_breach(
                         g.set(tx, ty, tz, blk)
 
 
-def _place_sym_parkour_island(
+_MIRROR_FACING = {"north": "south", "south": "north", "east": "west", "west": "east"}
+
+
+def _mirror_block(blk: str) -> str:
+    if "facing=" not in blk:
+        return blk
+    prefix, rest = blk.split("facing=", 1)
+    f_val, tail = rest.split(",", 1) if "," in rest else rest.split("]", 1)
+    sep = "," if "," in rest else "]"
+    return f"{prefix}facing={_MIRROR_FACING.get(f_val, f_val)}{sep}{tail}"
+
+
+def _place_sym_voxels(
     g: VoxelGrid,
-    cx_i: int,
-    cz_i: int,
-    rx: int = 1,
-    rz: int = 1,
+    voxels: list[tuple[int, int, int, str]],
 ) -> set[tuple[int, int]]:
     """
-    Places a symmetric pair of shattered volcanic parkour islands on `Y_RIDGE = 69` with:
-      - Solid `blackstone` / `smooth_basalt` center core (`Y=69`, feet `70.0`)
-      - Smooth `blackstone_slab[type=bottom]` & `polished_blackstone_stairs` beveled rims (`69.5 -> 70.0`)
-        so climbing out of a trench never hits a clumsy 1-block vertical cliff!
-    Returns all `(x, z)` footprint cells occupied by both symmetric islands.
+    Places an asymmetric hand-sculpted volcanic rock formation and its exact 180-degree
+    symmetric twin (auto-mirroring stair facings), returning all `(x, z)` footprint cells.
     """
     used: set[tuple[int, int]] = set()
-    for px, pz in ((cx_i, cz_i), sym_xz(cx_i, cz_i)):
-        for dx in range(-rx, rx + 1):
-            for dz in range(-rz, rz + 1):
-                x, z = px + dx, pz + dz
-                used.add((x, z))
-                on_x_edge = abs(dx) == rx and rx >= 1
-                on_z_edge = abs(dz) == rz and rz >= 1
-                if on_x_edge and on_z_edge:
-                    # Corner bevel: 0.5m bottom slab!
-                    g.set(x, Y_RIDGE, z, BLACKSTONE_SLAB if (x + z) % 2 == 0 else DEEP_SLAB_BOT)
-                elif on_z_edge:
-                    # Smooth stair sloping up toward island center!
-                    face = "south" if dz < 0 else "north"
-                    g.set(x, Y_RIDGE, z, _stair("polished_blackstone", face))
-                elif on_x_edge:
-                    face = "east" if dx < 0 else "west"
-                    g.set(x, Y_RIDGE, z, _stair("polished_blackstone", face))
-                else:
-                    g.set(x, Y_RIDGE, z, BASALT if (x + z) % 2 == 0 else BLACKSTONE)
+    for vx, vy, vz, blk in voxels:
+        g.set(vx, vy, vz, blk)
+        used.add((vx, vz))
+        sx, sz = sym_xz(vx, vz)
+        g.set(sx, vy, sz, _mirror_block(blk))
+        used.add((sx, sz))
     return used
+
+
+def _build_sym_abyssal_tide_rift(g: VoxelGrid) -> None:
+    """
+    Replaces the placeholder flat 5x5 red_concrete carpet at (97,30) & (30,97) with an
+    authentic Collapsed Abyssal Mine-Tide Rift Gate:
+      - Scorched volcanic threshold (`polished_blackstone_bricks` + `crying_obsidian` + under-glass glow)
+        keeping `portal_0` (30,69,97)/(97,69,30) and `portal_1` (96,69,31)/(31,69,96) 100% flat & walkable.
+      - Jagged `crying_obsidian` & `basalt` breached portal arch framing a `3x4` `iron_bars` grate (`X=99`/`X=28`)
+        with a dark 3-block-deep magma-lit abyssal tunnel throat (`X=100..102` / `X=25..27`) behind the bars!
+    """
+    # Scorched threshold floor inside NE chamber (X=93..98, Z=27..33) & SW mirror (X=29..34, Z=94..100)
+    floor_voxels: list[tuple[int, int, int, str]] = []
+    for x in range(93, 99):
+        for z in range(27, 34):
+            h = (x * 11 + z * 19) % 9
+            blk = BLACKSTONE_BRICK if h < 4 else (DARK_TILE_CRACKED if h < 7 else BLACKSTONE)
+            floor_voxels.append((x, Y_LOW, z, blk))
+    # Subtle glowing rift cracks & crying-obsidian scars on floor (100% solid full blocks!)
+    for fx, fz, fblk in (
+        (95, 29, CRYING_OBS),
+        (97, 32, CRYING_OBS),
+        (96, 28, BASALT),
+        (98, 29, CRYING_OBS),
+        (98, 31, CRYING_OBS),
+        (95, 30, GLASS_ORANGE),
+        (97, 30, GLASS_ORANGE),
+    ):
+        floor_voxels.append((fx, Y_LOW, fz, fblk))
+    _place_sym_voxels(g, floor_voxels)
+    for lx, lz in ((95, 30), (97, 30)):
+        g.set(lx, Y_LOW - 1, lz, LIGHT_WARM)
+        sx, sz = sym_xz(lx, lz)
+        g.set(sx, Y_LOW - 1, sz, LIGHT_WARM)
+
+    # Sculpt jagged Rift Arch frame at X=98..99 & dark barred Abyssal Throat at X=99..102 (Z=28..32, Y=68..73)
+    rift_voxels: list[tuple[int, int, int, str]] = []
+    for x in range(99, 104):
+        for z in range(27, 34):
+            for y in range(Y_LOW, Y_LOW + 7):
+                rift_voxels.append((x, y, z, BLACKSTONE if (x + y + z) % 2 == 0 else BASALT))
+
+    # Hollow 3-wide x 4-tall deep rift throat behind bars (X=100..102, Z=29..31, Y=69..72)
+    for x in range(100, 103):
+        for z in range(29, 32):
+            rift_voxels.append((x, Y_LOW, z, MAGMA if (x == 102 or (x == 101 and z == 30)) else BLACKSTONE))
+            for y in range(Y_LOW + 1, Y_LOW + 5):
+                rift_voxels.append((x, y, z, AIR))
+    # Broken ceiling teeth & hanging chains inside throat for eerie depth
+    rift_voxels.extend([
+        (100, Y_LOW + 4, 29, _stair("polished_blackstone", "north").replace("half=bottom", "half=top")),
+        (100, Y_LOW + 4, 31, _stair("polished_blackstone", "south").replace("half=bottom", "half=top")),
+        (101, Y_LOW + 4, 30, CHAIN),
+        (102, Y_LOW + 3, 29, CRYING_OBS),
+        (102, Y_LOW + 4, 31, CRYING_OBS),
+    ])
+    # Heavy Iron-Bar Blast Grate across X=99, Z=29..31, Y=69..72 + Crying-Obsidian / Oxidized-Copper Rift Frame at X=98..99
+    for z in range(29, 32):
+        for y in range(Y_LOW + 1, Y_LOW + 5):
+            rift_voxels.append((99, y, z, BARS))
+    for y in range(Y_LOW + 1, Y_LOW + 5):
+        rift_voxels.append((99, y, 28, CRYING_OBS if y in (Y_LOW + 2, Y_LOW + 3) else BASALT_PILLAR))
+        rift_voxels.append((99, y, 32, CRYING_OBS if y in (Y_LOW + 1, Y_LOW + 3) else BASALT_PILLAR))
+    rift_voxels.extend([
+        (98, Y_LOW + 1, 27, BASALT_PILLAR),
+        (98, Y_LOW + 2, 27, CRYING_OBS),
+        (98, Y_LOW + 1, 33, CRYING_OBS),
+        (98, Y_LOW + 2, 33, BASALT_PILLAR),
+        (98, Y_LOW + 5, 29, DARK_CRACKED),
+        (98, Y_LOW + 5, 30, CU_OX),
+        (98, Y_LOW + 5, 31, DARK_CRACKED),
+        (98, Y_LOW + 4, 28, CHAIN),
+        (98, Y_LOW + 4, 32, CHAIN),
+    ])
+    _place_sym_voxels(g, rift_voxels)
+    # Guarantee clear headroom at portal spawn/exit cells (96..97, 69..72, 30..31) & mirror
+    for px, pz in ((96, 30), (97, 30), (96, 31), (97, 31)):
+        g.fill(px, Y_LOW + 1, pz, px, Y_LOW + 4, pz, AIR)
+        sx, sz = sym_xz(px, pz)
+        g.fill(sx, Y_LOW + 1, sz, sx, Y_LOW + 4, sz, AIR)
 
 
 def _compress_xz_runs(cells: set[tuple[int, int]]) -> list[tuple[int, int, int]]:
@@ -478,10 +554,11 @@ def build_reactor_arena() -> tuple[VoxelGrid, MapSpec]:
     g.fill(62, 77, 62, 65, 77, 65, DARK_TILE)
 
     # =========================================================================
-    # 4. SHATTERED SLAG-ISLAND PARKOUR ARCHIPELAGO (ZERO DRY WALK-IN HIGHWAYS!)
+    # 4. ORGANIC VOLCANIC PIT: SPARSE SCATTERED SLABS IN EMPTY ZONES
+    #    + 5 DISTINCT ASYMMETRIC ORE ROCK CLUSTERS AROUND RICH ORES!
     # =========================================================================
     # Every cell in R=5.2..20.2 starts as Y_LOW=68 (`polished_blackstone` -> turns `magma_block` in surge!).
-    # Discrete beveled slag islands (2..3 block gaps between ALL islands & outer rim!) force genuine parkour!
+    # Non-ore open zones contain ZERO bulky islands — ONLY sparse 1..2-cell `0.5m` bottom-slab crust flakes!
     trench_cells: set[tuple[int, int]] = {
         (x, z)
         for x in range(43, 85)
@@ -491,31 +568,25 @@ def build_reactor_arena() -> tuple[VoxelGrid, MapSpec]:
     }
 
     island_footprints: set[tuple[int, int]] = set()
-    # Outer Ring Parkour Stepping Islands (`3x3` beveled islands with >=2-block trench gaps everywhere!)
-    outer_islands_half = [
-        (49, 57, 1, 1),  # West-North-West stepping stone (+ mirror 78, 70)
-        (49, 65, 1, 1),  # West stepping stone (+ mirror 78, 62)
-        (51, 72, 1, 1),  # West-South-West stepping stone (+ mirror 76, 55)
-        (71, 49, 1, 1),  # North-North-East stepping stone (+ mirror 56, 78)
-    ]
-    # Inner Rich-Ore Parkour Islands (`3x3` beveled islands separated by >=2-block magma gaps from outer ring & core!)
-    inner_islands_half = [
-        (55, 61, 1, 1),  # Inner West-North island (+ mirror 72, 66)
-        (56, 68, 1, 1),  # Inner West-South island (+ mirror 71, 59)
-        (64, 55, 1, 1),  # Inner North island (+ mirror 63, 72)
-    ]
-    for icx, icz, irx, irz in outer_islands_half + inner_islands_half:
-        used = _place_sym_parkour_island(g, icx, icz, irx, irz)
-        island_footprints |= used
-        trench_cells -= used
 
-    # Extra isolated 0.5m `blackstone_slab[type=bottom]` parkour stepping pads (>=2-block magma gaps everywhere!)
-    # Breaks long straight trench sightlines while giving crisp 2..3-block parkour rhythm & zero 1-block walls!
-    for sx_pad, sz_pad in ((60, 52), (60, 53), (58, 58), (52, 61)):
-        for px_p, pz_p in ((sx_pad, sz_pad), sym_xz(sx_pad, sz_pad)):
-            g.set(px_p, Y_RIDGE, pz_p, BLACKSTONE_SLAB)
-            island_footprints.add((px_p, pz_p))
-            trench_cells.discard((px_p, pz_p))
+    # Sparse scattered 0.5m bottom-slab crust flakes in non-ore open channels (>=2-block magma gaps everywhere!)
+    scattered_slabs_half: list[tuple[int, int, str]] = [
+        (48, 54, BLACKSTONE_SLAB),
+        (49, 54, DEEP_SLAB_BOT),
+        (51, 57, POL_BLACK_SLAB),
+        (59, 50, TUFF_SLAB_BOT),
+        (48, 62, DEEP_SLAB_BOT),
+        (48, 67, BLACKSTONE_SLAB),
+        (49, 68, POL_BLACK_SLAB),
+        (49, 73, DEEP_SLAB_BOT),
+        (69, 49, BLACKSTONE_SLAB),
+        (70, 49, TUFF_SLAB_BOT),
+        (74, 50, DEEP_SLAB_BOT),
+    ]
+    for sx_pad, sz_pad, s_blk in scattered_slabs_half:
+        used_s = _place_sym_voxels(g, [(sx_pad, Y_RIDGE, sz_pad, s_blk)])
+        island_footprints |= used_s
+        trench_cells -= used_s
 
     for (x, z) in trench_cells:
         r = math.hypot(x - 63.5, z - 63.5)
@@ -798,7 +869,6 @@ def build_reactor_arena() -> tuple[VoxelGrid, MapSpec]:
         (44, 42, 50, 42),
         (63, 33, 64, 37),
         (74, 42, 79, 42),
-        (88, 27, 88, 33),
     ):
         for bx1, bz1, bx2, bz2 in ((sx1, sz1, sx2, sz2), (*sym_xz(sx2, sz2), *sym_xz(sx1, sz1))):
             g.fill(bx1, Y_LOW + 1, bz1, bx2, Y_LOW + 1, bz2, BLACKSTONE_SLAB)
@@ -918,11 +988,9 @@ def build_reactor_arena() -> tuple[VoxelGrid, MapSpec]:
         g.fill(vx, vy + 1, vz, vx, 78, vz, AIR)
 
     # =========================================================================
-    # 9. MONSTER TIDE PORTALS
+    # 9. MONSTER TIDE PORTALS (COLLAPSED ABYSSAL RIFT ARCHES — ZERO RED CONCRETE!)
     # =========================================================================
-    for px, pz in ((30, 97), (97, 30)):
-        g.fill(px - 2, Y_LOW, pz - 2, px + 2, Y_LOW, pz + 2, "minecraft:red_concrete")
-        g.set(px, Y_LOW, pz, LIGHT_WARM)
+    _build_sym_abyssal_tide_rift(g)
 
     tide = TideSpec(
         portal_0=PortalSpec(spawn_pos=(30, Y_LOW + 1, 97), exit_pos=(97, Y_LOW + 1, 30)),
@@ -959,38 +1027,130 @@ def build_reactor_arena() -> tuple[VoxelGrid, MapSpec]:
     g.fill(70, Y_CAT, 73, 74, Y_CAT, 78, AIR)
     g.fill(70, Y_CAT + 1, 73, 74, 78, 78, AIR)
 
-    # A2. 10 Rich Emerald Ores on Discrete 1F Parkour Islands & Core Corner Crags (zero connected land-bridges!)
-    rich_1f_half = [
-        # 2 Core Corner Volcanic Crags (+ 2 symmetric = 4; player parks on `60,69,58` / `69,69,60` slab lip!)
-        (60, Y_LOW + 2, 59, (0, 0, -1), BASALT, BLACKSTONE, BLACKSTONE_SLAB),
-        (68, Y_LOW + 2, 60, (1, 0, 0),  BASALT, BLACKSTONE, BLACKSTONE_SLAB),
-        # 3 Inner Parkour Island Rich Veins (+ 3 symmetric = 6; isolated by >=2-block magma channels!)
-        (55, Y_LOW + 2, 61, (-1, 0, 0), BLACKSTONE, BASALT, BLACKSTONE_SLAB),
-        (56, Y_LOW + 2, 68, (-1, 0, 0), BASALT, COBBLED_DEEP, BLACKSTONE_SLAB),
-        (64, Y_LOW + 2, 55, (0, 0, -1), BLACKSTONE, BASALT, BLACKSTONE_SLAB),
-    ]
-    for ox, oy, oz, (edx, edy, edz), r1, r2, cslab in rich_1f_half:
-        Prefabs.breached_ore_vein(g, ox, oy, oz, (edx, edy, edz), "minecraft:deepslate_emerald_ore", r1, r2, cslab)
-        ores.append(OreNodeSpec("rich", (ox, oy, oz)))
-        trench_cells.discard((ox, oz))
-        for ddx in (-1, 0, 1):
-            for ddz in (-1, 0, 1):
-                if (ox + ddx, oz + ddz) in island_footprints or (abs(ddx) + abs(ddz) <= 1):
-                    trench_cells.discard((ox + ddx, oz + ddz))
-        sox, soz = sym_xz(ox, oz)
-        Prefabs.breached_ore_vein(g, sox, oy, soz, (-edx, edy, -edz), "minecraft:deepslate_emerald_ore", r1, r2, cslab)
-        ores.append(OreNodeSpec("rich", (sox, oy, soz)))
-        trench_cells.discard((sox, soz))
-        for ddx in (-1, 0, 1):
-            for ddz in (-1, 0, 1):
-                if (sox + ddx, soz + ddz) in island_footprints or (abs(ddx) + abs(ddz) <= 1):
-                    trench_cells.discard((sox + ddx, soz + ddz))
+    # A2. 10 Rich Emerald Ores Embedded Inside 5 Distinct, Full-Bodied Asymmetric Volcanic Outcrops (+ 180° Twins)!
+    #     Every outcrop has a unique geological silhouette (slumped core buttress, fallen horizontal basalt trunk,
+    #     crescent cooling-slag reef, split twin-tooth fissure crag, and fan-shaped tuff blowout mound), mixing
+    #     varied elevations (`oy=69` sunken seam vs `oy=70` crag seam) and broad beveled `Y=69` rock skirts!
+    ORE_EMERALD = "minecraft:deepslate_emerald_ore"
 
-    # Add smooth 0.5m `blackstone_slab[type=bottom]` parkour landing lips in front of the 4 core corner ores
-    for lx_c, lz_c in ((60, 58), (69, 60)):
-        for px_c, pz_c in ((lx_c, lz_c), sym_xz(lx_c, lz_c)):
-            g.set(px_c, Y_RIDGE, pz_c, BLACKSTONE_SLAB)
-            trench_cells.discard((px_c, pz_c))
+    # Outcrop 1: Slumped Core Buttress spilling NW off Central Pillar (60,60) — Ore at (59, 70, 59) exposed West (-X)
+    outcrop_1 = [
+        # Y=69 broad irregular talus base & mining step at (58, 69, 59)
+        (59, 69, 59, BASALT), (60, 69, 59, BLACKSTONE), (59, 69, 60, COBBLED_DEEP),
+        (59, 69, 58, BASALT), (60, 69, 58, GILDED_BLACK), (58, 69, 59, BLACKSTONE),
+        (57, 69, 59, _stair("polished_blackstone", "east")),
+        (58, 69, 60, _stair("cobbled_deepslate", "east")),
+        (58, 69, 58, DEEP_SLAB_BOT),
+        (59, 69, 57, _stair("polished_blackstone", "south")),
+        (60, 69, 57, BLACKSTONE_SLAB),
+        (59, 69, 61, _stair("cobbled_deepslate", "north")),
+        # Y=70..71 slumped rock shoulder fused against pillar corner (60,60)
+        (60, 70, 59, BASALT), (59, 70, 60, BLACKSTONE), (59, 70, 58, COBBLED_DEEP),
+        (59, 71, 59, BLACKSTONE_SLAB),
+        (59, 70, 59, ORE_EMERALD),
+        (58, 70, 59, AIR), (58, 71, 59, AIR),
+    ]
+
+    # Outcrop 2: Fallen Horizontal Basalt Log East of Core (68..71, 59..62) — Sunken Ore at (69, 69, 60) exposed North (-Z)
+    outcrop_2 = [
+        (69, 68, 60, BASALT), (69, 68, 59, BLACKSTONE_POL),
+        # Y=69 fallen trunk & rubble apron (leaving (69, 69, 59) open mining notch!)
+        (68, 69, 60, "minecraft:basalt[axis=x]"), (70, 69, 60, "minecraft:basalt[axis=x]"),
+        (68, 69, 61, BLACKSTONE), (69, 69, 61, BASALT), (70, 69, 61, COBBLED_DEEP),
+        (68, 69, 59, DEEP_SLAB_BOT),
+        (70, 69, 59, _stair("cobbled_deepslate", "south")),
+        (71, 69, 60, _stair("polished_blackstone", "west")),
+        (71, 69, 61, BLACKSTONE_SLAB),
+        (69, 69, 62, _stair("polished_blackstone", "north")),
+        (70, 69, 62, TUFF_SLAB_BOT),
+        # Y=70 low broken trunk crust (keeps eye-level sightlines wide open!)
+        (68, 70, 60, POL_BLACK_SLAB),
+        (69, 70, 61, BLACKSTONE_SLAB),
+        (69, 70, 60, DEEP_SLAB_BOT),
+        (69, 69, 60, ORE_EMERALD),
+        (69, 69, 59, AIR), (69, 70, 59, AIR),
+    ]
+
+    # Outcrop 3: Crescent Cooling-Slag Reef West-North (52..55, 60..64) — Ore at (54, 70, 62) exposed West (-X)
+    outcrop_3 = [
+        # Y=69 broad C-shaped volcanic reef & sheltered West mining step (53, 69, 62)
+        (53, 69, 62, BLACKSTONE), (54, 69, 62, BASALT), (55, 69, 62, BLACKSTONE),
+        (54, 69, 61, COBBLED_DEEP), (55, 69, 61, BASALT), (54, 69, 60, TUFF_RAW),
+        (54, 69, 63, BLACKSTONE), (55, 69, 63, COBBLED_DEEP), (55, 69, 64, DEEP_SLAB_BOT),
+        (52, 69, 62, _stair("polished_blackstone", "east")),
+        (52, 69, 61, BLACKSTONE_SLAB),
+        (53, 69, 61, _stair("cobbled_deepslate", "south")),
+        (53, 69, 60, TUFF_SLAB_BOT),
+        (55, 69, 60, _stair("polished_blackstone", "south")),
+        (53, 69, 63, DEEP_SLAB_BOT),
+        (54, 69, 64, _stair("cobbled_deepslate", "north")),
+        # Y=70..71 low crescent ridge backing the emerald vein
+        (55, 70, 62, BASALT), (54, 70, 61, BLACKSTONE), (54, 70, 63, COBBLED_DEEP),
+        (55, 70, 61, BLACKSTONE_SLAB),
+        (54, 71, 62, DEEP_SLAB_BOT),
+        (54, 70, 62, ORE_EMERALD),
+        (53, 70, 62, AIR), (53, 71, 62, AIR),
+    ]
+
+    # Outcrop 4: Split Twin-Tooth Fissure Crag South-West (52..55, 70..73) — Sunken Ore at (54, 69, 71) exposed South (+Z)
+    # (Mirror is NE 72..75, 54..57 — completely disjoint from Outcrop 2 68..71, 59..62!)
+    outcrop_4 = [
+        (54, 68, 71, BASALT), (54, 68, 72, BLACKSTONE_POL),
+        # Y=69 diagonal twin-tooth base cradling South cleft (54, 69, 72)
+        (53, 69, 71, BLACKSTONE), (55, 69, 71, GILDED_BLACK), (54, 69, 70, BASALT),
+        (53, 69, 70, COBBLED_DEEP), (55, 69, 70, BASALT_PILLAR),
+        (52, 69, 71, _stair("polished_blackstone", "east")),
+        (52, 69, 70, DEEP_SLAB_BOT),
+        (53, 69, 72, _stair("cobbled_deepslate", "north")),
+        (55, 69, 72, BLACKSTONE_SLAB),
+        (53, 69, 73, TUFF_SLAB_BOT),
+        (55, 69, 73, DEEP_SLAB_BOT),
+        # Y=70 low twin teeth flanking the sunken saddle slab over (54,71)
+        (53, 70, 71, _stair("polished_blackstone", "east")),
+        (55, 70, 70, DEEP_SLAB_BOT),
+        (54, 70, 71, TUFF_SLAB_BOT),
+        (54, 69, 71, ORE_EMERALD),
+        (54, 69, 72, AIR), (54, 70, 72, AIR),
+    ]
+
+    # Outcrop 5: Fan-Shaped Tuff-Slag Blowout Mound North (62..67, 54..57) — Ore at (64, 70, 55) exposed North (-Z)
+    # (Keeps Z=52..53 100% open Y=68 magma trench so zero continuous dry bridge to Z=51 ramp!)
+    outcrop_5 = [
+        # Y=69 asymmetric volcanic fan base & North mining ledge (64, 69, 54)
+        (64, 69, 54, BLACKSTONE), (64, 69, 55, BASALT), (63, 69, 55, BASALT), (65, 69, 55, GILDED_BLACK),
+        (63, 69, 56, TUFF_RAW), (64, 69, 56, BLACKSTONE), (65, 69, 56, COBBLED_DEEP),
+        (63, 69, 54, _stair("polished_blackstone", "east")),
+        (65, 69, 54, _stair("cobbled_deepslate", "west")),
+        (62, 69, 55, DEEP_SLAB_BOT),
+        (62, 69, 56, BLACKSTONE_SLAB),
+        (66, 69, 55, _stair("polished_blackstone", "west")),
+        (66, 69, 56, _stair("cobbled_deepslate", "west")),
+        (67, 69, 56, TUFF_SLAB_BOT),
+        (64, 69, 57, _stair("polished_blackstone", "north")),
+        (65, 69, 57, DEEP_SLAB_BOT),
+        (63, 69, 57, BLACKSTONE_SLAB),
+        # Y=70..71 low blowout crest behind (64, 70, 55)
+        (63, 70, 55, BASALT), (65, 70, 55, BLACKSTONE), (64, 70, 56, "minecraft:basalt[axis=z]"),
+        (65, 70, 56, POL_BLACK_SLAB),
+        (64, 71, 55, BLACKSTONE_SLAB),
+        (64, 70, 55, ORE_EMERALD),
+        (64, 70, 54, AIR), (64, 71, 54, AIR),
+    ]
+
+    outcrop_specs = [
+        ((59, 70, 59), outcrop_1),
+        ((69, 69, 60), outcrop_2),
+        ((54, 70, 62), outcrop_3),
+        ((54, 69, 71), outcrop_4),
+        ((64, 70, 55), outcrop_5),
+    ]
+    for (ox, oy, oz), vox_list in outcrop_specs:
+        used_o = _place_sym_voxels(g, vox_list)
+        island_footprints |= used_o
+        trench_cells -= used_o
+        ores.append(OreNodeSpec("rich", (ox, oy, oz)))
+        sox, soz = sym_xz(ox, oz)
+        ores.append(OreNodeSpec("rich", (sox, oy, soz)))
 
     # Re-enforce Clear Glass Central Gauge Windows (`Y=69..76`)
     g.fill(62, 69, 61, 65, 76, 61, GLASS_CLEAR)

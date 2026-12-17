@@ -1,38 +1,38 @@
-setblock 45 78 84 minecraft:cracked_deepslate_bricks
-fill 46 78 84 46 78 85 minecraft:chiseled_tuff_bricks
-setblock 48 78 84 minecraft:cracked_deepslate_bricks
-fill 49 78 84 49 78 85 minecraft:chiseled_tuff_bricks
-setblock 64 78 84 minecraft:waxed_oxidized_cut_copper
-setblock 74 78 84 minecraft:cracked_deepslate_bricks
-setblock 75 78 84 minecraft:deepslate_bricks
-setblock 76 78 84 minecraft:cobbled_deepslate
-setblock 77 78 84 minecraft:smooth_basalt
-fill 82 78 84 83 78 84 minecraft:chiseled_tuff_bricks
-setblock 84 78 84 minecraft:cracked_deepslate_bricks
-fill 85 78 84 86 78 84 minecraft:chiseled_tuff_bricks
-setblock 87 78 84 minecraft:cracked_deepslate_bricks
-fill 88 78 84 89 78 84 minecraft:chiseled_tuff_bricks
-setblock 90 78 84 minecraft:cracked_deepslate_bricks
-fill 91 78 84 92 78 84 minecraft:chiseled_tuff_bricks
-setblock 93 78 84 minecraft:cracked_deepslate_bricks
-setblock 108 78 84 minecraft:cobbled_deepslate
-fill 109 78 84 109 78 85 minecraft:chiseled_tuff_bricks
-setblock 110 78 84 minecraft:ochre_froglight
-setblock 111 78 84 minecraft:cracked_deepslate_bricks
-fill 112 78 84 112 78 85 minecraft:chiseled_tuff_bricks
-setblock 42 78 85 minecraft:deepslate_bricks
-setblock 44 78 85 minecraft:cracked_deepslate_bricks
-fill 45 78 85 45 78 86 minecraft:chiseled_tuff_bricks
-setblock 47 78 85 minecraft:cracked_deepslate_bricks
-fill 48 78 85 48 78 86 minecraft:chiseled_tuff_bricks
-setblock 50 78 85 minecraft:smooth_basalt
-setblock 53 78 85 minecraft:deepslate_bricks
-setblock 56 78 85 minecraft:tuff
-setblock 63 78 85 minecraft:cracked_deepslate_bricks
-setblock 64 78 85 minecraft:deepslate_bricks
-setblock 65 78 85 minecraft:cobbled_deepslate
-fill 75 78 85 76 78 85 minecraft:chiseled_tuff_bricks
-setblock 77 78 85 minecraft:cracked_deepslate_bricks
-fill 78 78 85 79 78 85 minecraft:chiseled_tuff_bricks
-setblock 80 78 85 minecraft:cracked_deepslate_bricks
-fill 81 78 85 82 78 85 minecraft:chiseled_tuff_bricks
+fill 37 78 36 37 78 37 minecraft:chiseled_tuff_bricks
+fill 49 78 36 50 78 36 minecraft:chiseled_tuff_bricks
+setblock 51 78 36 minecraft:verdant_froglight
+fill 52 78 36 53 78 36 minecraft:chiseled_tuff_bricks
+setblock 54 78 36 minecraft:cracked_deepslate_bricks
+setblock 55 78 36 minecraft:verdant_froglight
+setblock 56 78 36 minecraft:chiseled_tuff_bricks
+setblock 57 78 36 minecraft:cracked_deepslate_bricks
+fill 58 78 36 58 78 37 minecraft:chiseled_tuff_bricks
+setblock 59 78 36 minecraft:verdant_froglight
+setblock 60 78 36 minecraft:cracked_deepslate_bricks
+fill 61 78 36 62 78 36 minecraft:chiseled_tuff_bricks
+setblock 63 78 36 minecraft:verdant_froglight
+fill 64 78 36 64 78 37 minecraft:chiseled_tuff_bricks
+setblock 67 78 36 minecraft:tuff
+fill 68 78 36 68 78 37 minecraft:cracked_deepslate_bricks
+setblock 69 78 36 minecraft:verdant_froglight
+setblock 70 78 36 minecraft:cracked_deepslate_bricks
+fill 73 78 36 74 78 36 minecraft:cracked_deepslate_bricks
+setblock 75 78 36 minecraft:deepslate_bricks
+setblock 76 78 36 minecraft:cobbled_deepslate
+setblock 77 78 36 minecraft:smooth_basalt
+fill 15 78 37 16 78 37 minecraft:chiseled_tuff_bricks
+setblock 17 78 37 minecraft:verdant_froglight
+fill 18 78 37 19 78 37 minecraft:chiseled_tuff_bricks
+setblock 20 78 37 minecraft:cracked_deepslate_bricks
+setblock 21 78 37 minecraft:verdant_froglight
+setblock 22 78 37 minecraft:chiseled_tuff_bricks
+setblock 23 78 37 minecraft:cracked_deepslate_bricks
+fill 24 78 37 24 78 38 minecraft:chiseled_tuff_bricks
+setblock 25 78 37 minecraft:verdant_froglight
+setblock 26 78 37 minecraft:cracked_deepslate_bricks
+fill 27 78 37 28 78 37 minecraft:chiseled_tuff_bricks
+setblock 29 78 37 minecraft:verdant_froglight
+fill 30 78 37 31 78 37 minecraft:chiseled_tuff_bricks
+setblock 32 78 37 minecraft:cracked_deepslate_bricks
+fill 33 78 37 34 78 37 minecraft:chiseled_tuff_bricks
+setblock 35 78 37 minecraft:cracked_deepslate_bricks

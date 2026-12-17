@@ -1,38 +1,38 @@
-setblock 107 68 89 minecraft:cobbled_deepslate
-setblock 108 68 89 minecraft:smooth_basalt
-fill 109 68 89 112 68 89 minecraft:polished_deepslate
-fill 114 68 89 114 68 91 minecraft:smooth_basalt
-setblock 48 68 90 minecraft:polished_deepslate
-setblock 50 68 90 minecraft:blackstone
-setblock 51 68 90 minecraft:cobbled_deepslate
-setblock 52 68 90 minecraft:smooth_basalt
-fill 54 68 90 57 68 90 minecraft:polished_deepslate
-setblock 58 68 90 minecraft:cracked_deepslate_tiles
-setblock 59 68 90 minecraft:cobbled_deepslate
-setblock 60 68 90 minecraft:smooth_basalt
-fill 61 68 90 64 68 90 minecraft:polished_deepslate
-setblock 65 68 90 minecraft:blackstone
-setblock 66 68 90 minecraft:cobbled_deepslate
-setblock 67 68 90 minecraft:smooth_basalt
-fill 68 68 90 69 68 90 minecraft:polished_deepslate
-setblock 70 68 90 minecraft:orange_stained_glass
-fill 71 68 90 72 68 90 minecraft:polished_deepslate
-setblock 73 68 90 minecraft:cracked_deepslate_tiles
-setblock 74 68 90 minecraft:orange_stained_glass
-setblock 75 68 90 minecraft:smooth_basalt
-fill 76 68 90 77 68 90 minecraft:polished_deepslate
-setblock 78 68 90 minecraft:orange_stained_glass
-setblock 79 68 90 minecraft:polished_deepslate
-setblock 80 68 90 minecraft:blackstone
-setblock 81 68 90 minecraft:cobbled_deepslate
-setblock 82 68 90 minecraft:smooth_basalt
-fill 83 68 90 84 68 90 minecraft:polished_deepslate
-setblock 85 68 90 minecraft:orange_stained_glass
-fill 86 68 90 87 68 90 minecraft:polished_deepslate
-setblock 88 68 90 minecraft:cracked_deepslate_tiles
-setblock 89 68 90 minecraft:orange_stained_glass
-setblock 90 68 90 minecraft:smooth_basalt
-fill 91 68 90 92 68 90 minecraft:polished_deepslate
-setblock 97 68 90 minecraft:smooth_basalt
-setblock 98 68 90 minecraft:orange_stained_glass
-fill 99 68 90 101 68 90 minecraft:polished_deepslate
+fill 99 68 87 99 69 87 minecraft:smooth_basalt
+fill 100 68 87 100 69 87 minecraft:tuff
+fill 101 68 87 101 70 87 minecraft:cracked_deepslate_bricks
+setblock 102 68 87 minecraft:deepslate_bricks
+fill 103 68 87 103 68 88 minecraft:cobbled_deepslate
+fill 104 68 87 104 68 88 minecraft:smooth_basalt
+setblock 105 68 87 minecraft:tuff
+fill 106 68 87 107 69 87 minecraft:cracked_deepslate_bricks
+fill 109 68 87 112 68 87 minecraft:polished_deepslate
+setblock 113 68 87 minecraft:blackstone
+fill 35 68 88 35 70 88 minecraft:smooth_basalt
+fill 36 68 88 37 68 88 minecraft:cracked_deepslate_bricks
+fill 38 68 88 38 69 88 minecraft:deepslate_bricks
+fill 41 68 88 41 69 88 minecraft:tuff
+fill 42 68 88 42 70 88 minecraft:cracked_deepslate_bricks
+setblock 43 68 88 minecraft:deepslate_bricks
+setblock 44 68 88 minecraft:cobbled_deepslate
+setblock 45 68 88 minecraft:smooth_basalt
+setblock 46 68 88 minecraft:tuff
+fill 47 68 88 47 69 91 minecraft:cracked_deepslate_bricks
+setblock 48 68 88 minecraft:polished_deepslate
+setblock 50 68 88 minecraft:cracked_deepslate_tiles
+setblock 51 68 88 minecraft:cobbled_deepslate
+setblock 52 68 88 minecraft:smooth_basalt
+fill 53 68 88 53 68 91 minecraft:polished_deepslate
+fill 68 68 88 68 68 89 minecraft:cracked_deepslate_bricks
+fill 69 68 88 71 68 88 minecraft:polished_deepslate
+setblock 72 68 88 minecraft:blackstone
+setblock 73 68 88 minecraft:cobbled_deepslate
+setblock 74 68 88 minecraft:smooth_basalt
+fill 75 68 88 79 68 88 minecraft:polished_deepslate
+setblock 80 68 88 minecraft:cracked_deepslate_tiles
+setblock 81 68 88 minecraft:cobbled_deepslate
+setblock 82 68 88 minecraft:smooth_basalt
+fill 83 68 88 86 68 88 minecraft:polished_deepslate
+setblock 87 68 88 minecraft:blackstone
+setblock 88 68 88 minecraft:cobbled_deepslate
+fill 90 68 88 90 70 88 minecraft:cracked_deepslate_bricks

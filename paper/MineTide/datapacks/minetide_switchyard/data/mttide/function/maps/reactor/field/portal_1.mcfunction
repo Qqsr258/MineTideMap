@@ -1,4 +1,4 @@
-scoreboard players set #dest mt.field 6
+scoreboard players set #dest mt.field 7
 scoreboard players set #gx mt.field 31
 scoreboard players set #gy mt.field 69
 scoreboard players set #gz mt.field 96

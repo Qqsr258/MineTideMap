@@ -11,21 +11,21 @@ execute if score #rich5 mt.ore matches -6 in minecraft:overworld positioned 56 7
 execute if score #rich5 mt.ore matches -6 run scoreboard players add #pending mt.ore 1
 execute if score #rich6 mt.ore matches -6 in minecraft:overworld positioned 71 75 72 if loaded ~ ~ ~ run function mtgame:ore/restore_node {node:"#rich6",base:"emerald"}
 execute if score #rich6 mt.ore matches -6 run scoreboard players add #pending mt.ore 1
-execute if score #rich7 mt.ore matches -6 in minecraft:overworld positioned 60 70 59 if loaded ~ ~ ~ run function mtgame:ore/restore_node {node:"#rich7",base:"emerald"}
+execute if score #rich7 mt.ore matches -6 in minecraft:overworld positioned 59 70 59 if loaded ~ ~ ~ run function mtgame:ore/restore_node {node:"#rich7",base:"emerald"}
 execute if score #rich7 mt.ore matches -6 run scoreboard players add #pending mt.ore 1
-execute if score #rich8 mt.ore matches -6 in minecraft:overworld positioned 67 70 68 if loaded ~ ~ ~ run function mtgame:ore/restore_node {node:"#rich8",base:"emerald"}
+execute if score #rich8 mt.ore matches -6 in minecraft:overworld positioned 68 70 68 if loaded ~ ~ ~ run function mtgame:ore/restore_node {node:"#rich8",base:"emerald"}
 execute if score #rich8 mt.ore matches -6 run scoreboard players add #pending mt.ore 1
-execute if score #rich9 mt.ore matches -6 in minecraft:overworld positioned 68 70 60 if loaded ~ ~ ~ run function mtgame:ore/restore_node {node:"#rich9",base:"emerald"}
+execute if score #rich9 mt.ore matches -6 in minecraft:overworld positioned 69 69 60 if loaded ~ ~ ~ run function mtgame:ore/restore_node {node:"#rich9",base:"emerald"}
 execute if score #rich9 mt.ore matches -6 run scoreboard players add #pending mt.ore 1
-execute if score #rich10 mt.ore matches -6 in minecraft:overworld positioned 59 70 67 if loaded ~ ~ ~ run function mtgame:ore/restore_node {node:"#rich10",base:"emerald"}
+execute if score #rich10 mt.ore matches -6 in minecraft:overworld positioned 58 69 67 if loaded ~ ~ ~ run function mtgame:ore/restore_node {node:"#rich10",base:"emerald"}
 execute if score #rich10 mt.ore matches -6 run scoreboard players add #pending mt.ore 1
-execute if score #rich11 mt.ore matches -6 in minecraft:overworld positioned 55 70 61 if loaded ~ ~ ~ run function mtgame:ore/restore_node {node:"#rich11",base:"emerald"}
+execute if score #rich11 mt.ore matches -6 in minecraft:overworld positioned 54 70 62 if loaded ~ ~ ~ run function mtgame:ore/restore_node {node:"#rich11",base:"emerald"}
 execute if score #rich11 mt.ore matches -6 run scoreboard players add #pending mt.ore 1
-execute if score #rich12 mt.ore matches -6 in minecraft:overworld positioned 72 70 66 if loaded ~ ~ ~ run function mtgame:ore/restore_node {node:"#rich12",base:"emerald"}
+execute if score #rich12 mt.ore matches -6 in minecraft:overworld positioned 73 70 65 if loaded ~ ~ ~ run function mtgame:ore/restore_node {node:"#rich12",base:"emerald"}
 execute if score #rich12 mt.ore matches -6 run scoreboard players add #pending mt.ore 1
-execute if score #rich13 mt.ore matches -6 in minecraft:overworld positioned 56 70 68 if loaded ~ ~ ~ run function mtgame:ore/restore_node {node:"#rich13",base:"emerald"}
+execute if score #rich13 mt.ore matches -6 in minecraft:overworld positioned 54 69 71 if loaded ~ ~ ~ run function mtgame:ore/restore_node {node:"#rich13",base:"emerald"}
 execute if score #rich13 mt.ore matches -6 run scoreboard players add #pending mt.ore 1
-execute if score #rich14 mt.ore matches -6 in minecraft:overworld positioned 71 70 59 if loaded ~ ~ ~ run function mtgame:ore/restore_node {node:"#rich14",base:"emerald"}
+execute if score #rich14 mt.ore matches -6 in minecraft:overworld positioned 73 69 56 if loaded ~ ~ ~ run function mtgame:ore/restore_node {node:"#rich14",base:"emerald"}
 execute if score #rich14 mt.ore matches -6 run scoreboard players add #pending mt.ore 1
 execute if score #rich15 mt.ore matches -6 in minecraft:overworld positioned 64 70 55 if loaded ~ ~ ~ run function mtgame:ore/restore_node {node:"#rich15",base:"emerald"}
 execute if score #rich15 mt.ore matches -6 run scoreboard players add #pending mt.ore 1

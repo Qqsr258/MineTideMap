@@ -1,38 +1,38 @@
-fill 65 69 84 65 78 84 minecraft:air
-setblock 70 69 84 minecraft:tuff
-setblock 71 69 84 minecraft:cobbled_deepslate
-fill 72 69 84 72 69 86 minecraft:tuff_bricks
-setblock 83 69 84 minecraft:cobbled_deepslate
-fill 48 69 85 53 69 85 minecraft:blackstone_slab[type=bottom,waterlogged=false]
-setblock 56 69 85 minecraft:tuff
-fill 57 69 85 58 69 85 minecraft:cobbled_deepslate
-fill 59 69 85 62 69 88 minecraft:tuff_bricks
-fill 63 69 85 64 70 85 minecraft:smooth_basalt
-setblock 65 69 85 minecraft:tuff
-fill 66 69 85 68 69 86 minecraft:tuff_bricks
-setblock 69 69 85 minecraft:blackstone
-fill 70 69 85 71 69 85 minecraft:smooth_basalt
-fill 77 69 85 83 69 85 minecraft:blackstone_slab[type=bottom,waterlogged=false]
-fill 48 69 86 53 71 98 minecraft:air
-fill 56 69 86 58 69 88 minecraft:tuff_bricks
-fill 63 69 86 64 69 86 minecraft:blackstone
-setblock 65 69 86 minecraft:smooth_basalt
-fill 69 69 86 71 69 86 minecraft:tuff_bricks
-fill 76 69 86 76 69 87 minecraft:deepslate_bricks
-fill 77 69 86 82 70 92 minecraft:air
-fill 83 69 86 83 71 86 minecraft:cobbled_deepslate
-fill 108 69 86 108 69 87 minecraft:deepslate_bricks
-fill 114 69 86 114 71 86 minecraft:deepslate_bricks
-fill 54 69 87 54 72 87 minecraft:cracked_deepslate_bricks
-fill 63 69 87 67 69 88 minecraft:tuff_bricks
-fill 70 69 87 70 73 87 minecraft:cracked_deepslate_bricks
-fill 71 69 87 71 71 87 minecraft:deepslate_bricks
-fill 72 69 87 72 71 87 minecraft:cobbled_deepslate
-fill 73 69 87 73 71 87 minecraft:smooth_basalt
-setblock 83 69 87 minecraft:smooth_basalt
-fill 86 69 87 86 72 87 minecraft:cracked_deepslate_bricks
-fill 87 69 87 87 71 87 minecraft:deepslate_bricks
-fill 88 69 87 88 71 87 minecraft:cobbled_deepslate
-fill 89 69 87 89 71 87 minecraft:smooth_basalt
-fill 102 69 87 102 73 87 minecraft:cracked_deepslate_bricks
-fill 103 69 87 103 71 87 minecraft:deepslate_bricks
+setblock 86 69 69 minecraft:cracked_deepslate_bricks
+fill 92 69 69 92 73 69 minecraft:cracked_deepslate_bricks
+fill 93 69 69 93 71 69 minecraft:deepslate_bricks
+fill 94 69 69 94 71 69 minecraft:cobbled_deepslate
+fill 95 69 69 95 71 69 minecraft:smooth_basalt
+fill 34 69 70 34 71 70 minecraft:deepslate_bricks
+fill 35 69 70 42 70 74 minecraft:air
+fill 46 69 70 47 69 74 minecraft:blackstone_slab[type=bottom,waterlogged=false]
+setblock 52 69 70 minecraft:cobbled_deepslate_slab[type=bottom,waterlogged=false]
+setblock 53 69 70 minecraft:cobbled_deepslate
+setblock 54 69 70 minecraft:smooth_basalt
+setblock 55 69 70 minecraft:basalt[axis=y]
+setblock 62 69 70 minecraft:cobbled_deepslate_slab[type=bottom,waterlogged=false]
+setblock 63 69 70 minecraft:polished_blackstone_stairs[facing=south,half=bottom,waterlogged=false]
+setblock 64 69 70 minecraft:blackstone_slab[type=bottom,waterlogged=false]
+fill 65 69 70 65 79 70 minecraft:air
+setblock 67 69 70 minecraft:blackstone_slab[type=bottom,waterlogged=false]
+setblock 68 69 70 minecraft:polished_blackstone_stairs[facing=north,half=bottom,waterlogged=false]
+fill 69 69 70 69 72 84 minecraft:air
+setblock 76 69 70 minecraft:polished_blackstone_slab[type=bottom,waterlogged=false]
+fill 77 69 70 77 70 84 minecraft:air
+fill 85 69 70 86 69 74 minecraft:blackstone_slab[type=bottom,waterlogged=false]
+fill 87 69 70 98 70 74 minecraft:air
+fill 99 69 70 99 71 70 minecraft:cobbled_deepslate
+fill 102 69 70 102 82 70 minecraft:tuff_bricks
+fill 103 69 70 103 70 70 minecraft:smooth_basalt
+setblock 104 69 70 minecraft:tuff
+fill 105 69 70 106 69 70 minecraft:cobbled_deepslate
+setblock 107 69 70 minecraft:blackstone
+fill 108 69 70 119 82 70 minecraft:tuff_bricks
+fill 34 69 71 34 69 73 minecraft:cobbled_deepslate
+setblock 52 69 71 minecraft:polished_blackstone_stairs[facing=east,half=bottom,waterlogged=false]
+setblock 53 69 71 minecraft:blackstone
+setblock 54 69 71 minecraft:deepslate_emerald_ore
+setblock 55 69 71 minecraft:gilded_blackstone
+setblock 60 69 71 minecraft:tuff_brick_slab[type=bottom,waterlogged=false]
+setblock 61 69 71 minecraft:cobbled_deepslate_stairs[facing=east,half=bottom,waterlogged=false]
+setblock 62 69 71 minecraft:cobbled_deepslate
