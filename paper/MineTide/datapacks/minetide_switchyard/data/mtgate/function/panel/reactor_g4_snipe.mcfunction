@@ -7,8 +7,8 @@ execute if score #phase mtg.match matches 1 unless score @s mtg.round = #round m
 execute if score @s mtn.recall matches 1.. run return 0
 execute at @s unless dimension minecraft:overworld run return 0
 execute unless entity @s[type=minecraft:player,gamemode=!spectator,x=-32,y=32,z=-32,dx=191,dy=94,dz=191] run return 0
-execute positioned 70.5 74.5 46.5 unless entity @s[distance=..5.5] run return 0
-execute unless block 70 74 46 minecraft:lodestone run return 0
+execute positioned 46.5 74.5 71.5 unless entity @s[distance=..5.5] run return 0
+execute unless block 46 74 71 minecraft:lodestone run return 0
 execute if score @s mtg.work matches 1.. run function mtgate:work/cancel
 execute if items entity @s weapon.mainhand minecraft:echo_shard[minecraft:custom_data~{mtgate:"switchyard_pull"}] at @s run return run function mtgate:maps/reactor/ctrl/g4/use_lever
 scoreboard players set @s mtg.panel 12

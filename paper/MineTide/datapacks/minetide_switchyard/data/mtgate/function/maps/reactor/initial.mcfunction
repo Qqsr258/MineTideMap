@@ -16,8 +16,8 @@ scoreboard players add #open_mask mt.gate 8
 execute if loaded 97 75 100 run function mtgate:maps/reactor/ctrl/g3/open
 scoreboard players set #reactor_g4 mt.gate 0
 scoreboard players set #reactor_g4 mtg.rev 0
-execute if loaded 53 73 49 run function mtgate:maps/reactor/ctrl/g4/closed
+execute if loaded 38 73 62 run function mtgate:maps/reactor/ctrl/g4/closed
 scoreboard players set #reactor_g5 mt.gate 1
 scoreboard players set #reactor_g5 mtg.rev 0
 scoreboard players add #open_mask mt.gate 32
-execute if loaded 70 73 73 run function mtgate:maps/reactor/ctrl/g5/open
+execute if loaded 85 73 61 run function mtgate:maps/reactor/ctrl/g5/open

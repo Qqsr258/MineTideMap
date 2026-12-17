@@ -20,7 +20,7 @@ setblock 37 68 53 minecraft:blackstone
 setblock 38 68 53 minecraft:cobbled_deepslate
 setblock 39 68 53 minecraft:smooth_basalt
 fill 40 68 53 42 68 53 minecraft:polished_deepslate
-fill 43 68 53 45 68 69 minecraft:polished_blackstone
+fill 43 68 53 45 68 59 minecraft:polished_blackstone
 setblock 46 68 53 minecraft:cobbled_deepslate
 fill 47 68 53 50 68 69 minecraft:polished_blackstone
 fill 78 68 53 81 68 53 minecraft:polished_deepslate

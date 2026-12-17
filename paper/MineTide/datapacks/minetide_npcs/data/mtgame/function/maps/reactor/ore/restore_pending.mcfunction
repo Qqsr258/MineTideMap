@@ -1,15 +1,15 @@
 scoreboard players set #pending mt.ore 0
-execute if score #rich1 mt.ore matches -6 in minecraft:overworld positioned 54 75 55 if loaded ~ ~ ~ run function mtgame:ore/restore_node {node:"#rich1",base:"emerald"}
+execute if score #rich1 mt.ore matches -6 in minecraft:overworld positioned 37 75 62 if loaded ~ ~ ~ run function mtgame:ore/restore_node {node:"#rich1",base:"emerald"}
 execute if score #rich1 mt.ore matches -6 run scoreboard players add #pending mt.ore 1
-execute if score #rich2 mt.ore matches -6 in minecraft:overworld positioned 73 75 72 if loaded ~ ~ ~ run function mtgame:ore/restore_node {node:"#rich2",base:"emerald"}
+execute if score #rich2 mt.ore matches -6 in minecraft:overworld positioned 90 75 65 if loaded ~ ~ ~ run function mtgame:ore/restore_node {node:"#rich2",base:"emerald"}
 execute if score #rich2 mt.ore matches -6 run scoreboard players add #pending mt.ore 1
-execute if score #rich3 mt.ore matches -6 in minecraft:overworld positioned 55 74 55 if loaded ~ ~ ~ run function mtgame:ore/restore_node {node:"#rich3",base:"emerald"}
+execute if score #rich3 mt.ore matches -6 in minecraft:overworld positioned 37 74 64 if loaded ~ ~ ~ run function mtgame:ore/restore_node {node:"#rich3",base:"emerald"}
 execute if score #rich3 mt.ore matches -6 run scoreboard players add #pending mt.ore 1
-execute if score #rich4 mt.ore matches -6 in minecraft:overworld positioned 72 74 72 if loaded ~ ~ ~ run function mtgame:ore/restore_node {node:"#rich4",base:"emerald"}
+execute if score #rich4 mt.ore matches -6 in minecraft:overworld positioned 90 74 63 if loaded ~ ~ ~ run function mtgame:ore/restore_node {node:"#rich4",base:"emerald"}
 execute if score #rich4 mt.ore matches -6 run scoreboard players add #pending mt.ore 1
-execute if score #rich5 mt.ore matches -6 in minecraft:overworld positioned 56 75 55 if loaded ~ ~ ~ run function mtgame:ore/restore_node {node:"#rich5",base:"emerald"}
+execute if score #rich5 mt.ore matches -6 in minecraft:overworld positioned 37 75 66 if loaded ~ ~ ~ run function mtgame:ore/restore_node {node:"#rich5",base:"emerald"}
 execute if score #rich5 mt.ore matches -6 run scoreboard players add #pending mt.ore 1
-execute if score #rich6 mt.ore matches -6 in minecraft:overworld positioned 71 75 72 if loaded ~ ~ ~ run function mtgame:ore/restore_node {node:"#rich6",base:"emerald"}
+execute if score #rich6 mt.ore matches -6 in minecraft:overworld positioned 90 75 61 if loaded ~ ~ ~ run function mtgame:ore/restore_node {node:"#rich6",base:"emerald"}
 execute if score #rich6 mt.ore matches -6 run scoreboard players add #pending mt.ore 1
 execute if score #rich7 mt.ore matches -6 in minecraft:overworld positioned 59 70 59 if loaded ~ ~ ~ run function mtgame:ore/restore_node {node:"#rich7",base:"emerald"}
 execute if score #rich7 mt.ore matches -6 run scoreboard players add #pending mt.ore 1

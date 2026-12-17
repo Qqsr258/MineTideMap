@@ -1,3 +1,3 @@
-fill 70 73 73 74 73 78 minecraft:waxed_copper_grate
-setblock 75 75 81 minecraft:waxed_copper_bulb[lit=false,powered=false]
-setblock 57 75 81 minecraft:waxed_copper_bulb[lit=false,powered=false]
+fill 85 73 61 89 73 65 minecraft:waxed_copper_grate
+setblock 83 75 66 minecraft:waxed_copper_bulb[lit=false,powered=false]
+setblock 81 75 56 minecraft:waxed_copper_bulb[lit=false,powered=false]

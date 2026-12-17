@@ -1,38 +1,38 @@
-setblock 48 69 67 minecraft:blackstone_slab[type=bottom,waterlogged=false]
-setblock 56 69 67 minecraft:polished_blackstone_stairs[facing=east,half=bottom,waterlogged=false]
-setblock 57 69 67 minecraft:basalt[axis=x]
-setblock 58 69 67 minecraft:deepslate_emerald_ore
-setblock 59 69 67 minecraft:basalt[axis=x]
-fill 62 69 67 65 77 69 minecraft:air
-setblock 68 69 67 minecraft:cobbled_deepslate
-setblock 69 69 67 minecraft:cobbled_deepslate_stairs[facing=west,half=bottom,waterlogged=false]
-fill 70 69 67 70 79 67 minecraft:air
-setblock 72 69 67 minecraft:polished_blackstone_stairs[facing=north,half=bottom,waterlogged=false]
-setblock 73 69 67 minecraft:tuff
-setblock 74 69 67 minecraft:tuff_brick_slab[type=bottom,waterlogged=false]
-fill 75 69 67 75 72 81 minecraft:air
-fill 41 69 68 41 82 68 minecraft:tuff_bricks
-fill 48 69 68 48 72 78 minecraft:air
-setblock 49 69 68 minecraft:polished_blackstone_slab[type=bottom,waterlogged=false]
-fill 56 69 68 56 72 83 minecraft:air
-setblock 57 69 68 minecraft:cobbled_deepslate_stairs[facing=north,half=bottom,waterlogged=false]
-fill 58 69 68 58 78 77 minecraft:air
-setblock 59 69 68 minecraft:cobbled_deepslate_slab[type=bottom,waterlogged=false]
-fill 60 69 68 61 79 70 minecraft:air
-fill 66 69 68 66 72 84 minecraft:air
-setblock 67 69 68 minecraft:blackstone
-fill 68 69 68 68 69 69 minecraft:smooth_basalt
-setblock 69 69 68 minecraft:blackstone
-setblock 70 69 68 minecraft:polished_blackstone_stairs[facing=west,half=bottom,waterlogged=false]
-fill 72 69 68 74 72 81 minecraft:air
-fill 86 69 68 86 82 68 minecraft:tuff_bricks
-fill 37 69 69 37 70 69 minecraft:tuff
-fill 38 69 69 38 71 69 minecraft:cracked_deepslate_bricks
-setblock 42 69 69 minecraft:smooth_basalt
-fill 49 69 69 49 72 79 minecraft:air
-fill 57 69 69 57 78 77 minecraft:air
-fill 59 69 69 59 72 84 minecraft:air
-setblock 67 69 69 minecraft:gilded_blackstone
-setblock 69 69 69 minecraft:cobbled_deepslate_slab[type=bottom,waterlogged=false]
-fill 70 69 69 70 72 83 minecraft:air
-setblock 85 69 69 minecraft:blackstone
+setblock 54 69 62 minecraft:smooth_basalt
+setblock 55 69 62 minecraft:blackstone
+fill 59 69 62 60 77 65 minecraft:air
+fill 61 69 62 61 76 65 minecraft:glass
+fill 62 69 62 65 75 65 minecraft:magma_block
+fill 66 69 62 66 76 65 minecraft:glass
+fill 67 69 62 68 77 65 minecraft:air
+setblock 69 69 62 minecraft:polished_blackstone_stairs[facing=north,half=bottom,waterlogged=false]
+setblock 70 69 62 minecraft:tuff_brick_slab[type=bottom,waterlogged=false]
+fill 71 69 62 71 72 83 minecraft:air
+fill 36 69 63 36 69 66 minecraft:smooth_basalt
+fill 48 69 63 48 77 66 minecraft:air
+fill 52 69 63 52 78 69 minecraft:air
+setblock 53 69 63 minecraft:cobbled_deepslate_slab[type=bottom,waterlogged=false]
+setblock 54 69 63 minecraft:blackstone
+setblock 55 69 63 minecraft:cobbled_deepslate
+fill 69 69 63 70 78 66 minecraft:air
+setblock 72 69 63 minecraft:cobbled_deepslate_slab[type=bottom,waterlogged=false]
+setblock 73 69 63 minecraft:cobbled_deepslate_stairs[facing=south,half=bottom,waterlogged=false]
+fill 74 69 63 75 79 63 minecraft:air
+fill 90 69 63 90 69 65 minecraft:blackstone
+fill 53 69 64 53 79 69 minecraft:air
+setblock 54 69 64 minecraft:cobbled_deepslate_stairs[facing=north,half=bottom,waterlogged=false]
+setblock 55 69 64 minecraft:cobbled_deepslate_slab[type=bottom,waterlogged=false]
+setblock 72 69 64 minecraft:cobbled_deepslate
+setblock 73 69 64 minecraft:blackstone
+setblock 74 69 64 minecraft:cobbled_deepslate_slab[type=bottom,waterlogged=false]
+fill 75 69 64 75 79 64 minecraft:air
+fill 37 69 65 37 69 66 minecraft:cobbled_deepslate
+fill 54 69 65 56 79 65 minecraft:air
+setblock 57 69 65 minecraft:tuff_brick_slab[type=bottom,waterlogged=false]
+setblock 58 69 65 minecraft:polished_blackstone_stairs[facing=south,half=bottom,waterlogged=false]
+setblock 72 69 65 minecraft:blackstone
+setblock 73 69 65 minecraft:smooth_basalt
+setblock 74 69 65 minecraft:blackstone
+setblock 75 69 65 minecraft:polished_blackstone_stairs[facing=west,half=bottom,waterlogged=false]
+setblock 79 69 65 minecraft:cobbled_deepslate_slab[type=bottom,waterlogged=false]
+setblock 91 69 65 minecraft:gilded_blackstone

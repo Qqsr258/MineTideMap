@@ -201,8 +201,8 @@ def main() -> None:
             allowed_grate_boxes = [
                 (33, 74, 22, 36, 74, 25),    # g0 North Base Exit A Horizontal Drop Floor Gate
                 (91, 74, 102, 94, 74, 105),  # g2 East Base Exit A Horizontal Drop Floor Gate
-                (53, 73, 49, 57, 73, 54),    # g4 Central NW 2F Rich-Ore Trap Floor Gate
-                (70, 73, 73, 74, 73, 78),    # g5 Central SE 2F Rich-Ore Trap Floor Gate
+                (38, 73, 62, 42, 73, 66),    # g4 West Outward Wall-Chasm 2F Rich-Ore Trap Floor Gate
+                (85, 73, 61, 89, 73, 65),    # g5 East Outward Wall-Chasm 2F Rich-Ore Trap Floor Gate
             ]
             stair_count = 0
             slab_count = 0
@@ -224,14 +224,20 @@ def main() -> None:
                 f"reactor v4 insufficient smooth stairs/slabs (stairs={stair_count}, slabs={slab_count})!"
             )
 
-            # Prove ZERO side cheat ledges along g4 (X=52 & X=58, Z=49..54) and g5 (X=69 & X=75, Z=73..78)!
-            for sx_side, z_rng in ((52, range(49, 55)), (58, range(49, 55)), (69, range(73, 79)), (75, range(73, 79))):
-                for sz_side in z_rng:
+            # Prove ZERO side cheat ledges along Outward Chasm Traps g4 (Z=61 & Z=67, X=38..42) and g5 (Z=60 & Z=66, X=85..89)
+            # AND prove ZERO old inward floating stalactite blocks remain over the Central Pit (X=53..57, Z=49..56)!
+            for sz_side, x_rng in ((61, range(38, 43)), (67, range(38, 43)), (60, range(85, 90)), (66, range(85, 90))):
+                for sx_side in x_rng:
                     for sy_side in (73, 74, 75):
                         b_side = base_id(r_vox.get((sx_side, sy_side, sz_side), "minecraft:air"))
                         assert b_side == "minecraft:air", (
-                            f"2F Trap side cheat-ledge detected at ({sx_side},{sy_side},{sz_side}): {b_side}!"
+                            f"Outward 2F Trap side cheat-ledge detected at ({sx_side},{sy_side},{sz_side}): {b_side}!"
                         )
+            for ix_old in range(53, 58):
+                for iz_old in range(49, 57):
+                    assert base_id(r_vox.get((ix_old, 75, iz_old), "minecraft:air")) == "minecraft:air", (
+                        f"Old inward floating stalactite block remained at ({ix_old},75,{iz_old})!"
+                    )
 
             # Prove Central Pit requires genuine parkour: ZERO 4-connected dry walk on Y>=69 from outer rim (R>=18.5)
             # to inner rich-ore islands / core (R<=12.0) except along the two dedicated 2F N/S climb stairs (X=62..65)!

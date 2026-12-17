@@ -1,6 +1,6 @@
 execute unless dimension minecraft:overworld run return 0
-execute positioned 57.5 74.5 81.5 unless entity @s[distance=..5.5] run return run function mtgate:work/cancel
-execute unless block 57 74 81 minecraft:lodestone run return run function mtgate:work/cancel
+execute positioned 81.5 74.5 56.5 unless entity @s[distance=..5.5] run return run function mtgate:work/cancel
+execute unless block 81 74 56 minecraft:lodestone run return run function mtgate:work/cancel
 execute unless score @s mtg.rev = #reactor_g5 mtg.rev run return run function mtgate:work/cancel
 scoreboard players remove @s mtg.work 1
 execute if score @s mtg.work matches 1.. run function mtgate:work/progress

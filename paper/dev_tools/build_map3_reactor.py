@@ -662,37 +662,65 @@ def build_reactor_arena() -> tuple[VoxelGrid, MapSpec]:
             for ddz in (-1, 0, 1):
                 trench_cells.discard((ux + ddx, uz + ddz))
 
-    # --- SIDE-LEDGE-FREE, MUTUALLY-INTERLOCKED 2F RICH-ORE TRAP OVERHANGS (`g4` NW <-> `g5` SE) ---
-    # Solid approach stub stops at `Z=48` (NW) and `Z=79` (SE) — 7.0 blocks away from the `Z=55` / `Z=72` Rich Ores!
-    g.fill(53, Y_CAT, 47, 57, Y_CAT, 47, BLACKSTONE_BRICK)
-    g.fill(53, Y_CAT, 48, 57, Y_CAT, 48, CU_CUT)
-    g.fill(53, Y_CAT + 1, 47, 57, 78, 48, AIR)
-    g.fill(52, Y_LOW + 1, 49, 58, 78, 54, AIR)  # Pure open AIR on West X=52, East X=58, and under Z=49..54!
+    # --- OUTWARD WALL-CHASM 2F RICH-ORE TRAPS (`g4` WEST <-> `g5` EAST, ZERO INWARD FLOATING ROCKS!) ---
+    # Instead of jutting inward over the central pit toward a floating stalactite, the 2F traps open OUTWARD
+    # through ruptured 2F Ring outer walls (`X=43 -> 37` West, `X=84 -> 90` East) into deep tectonic wall chasms!
+    #   * Back Cliff Wall (`X=36..37` West / `X=90..91` East, `Y=68..79`): Massive floor-to-ceiling natural
+    #     volcanic rock face (`6.0` blocks back from the `X=43`/`X=84` sill > `4.5m` reach) embedding 3 Rich Ores!
+    #   * Zero Side Cheat-Ledges: `Z=61` & `Z=67` (West) and `Z=60` & `Z=66` (East) are sheer open chasm drops!
+    #   * 1F Magma Fissure Pool + Escape Archway (`X=44..47, Y=69..71, Z=62..66` under the 2F Catwalk): Dropped
+    #     miners plunge 5 blocks onto the `Y=68` magma trench floor and exit via the 1F under-catwalk arch (zero softlock!).
+    chasm_shell: list[tuple[int, int, int, str]] = []
+    for x in range(36, 44):
+        for z in range(60, 69):
+            for y in range(Y_LOW, 80):
+                h = (x * 17 + y * 29 + z * 13) % 12
+                rblk = (
+                    BASALT if h < 4 else
+                    (BLACKSTONE if h < 7 else
+                     (COBBLED_DEEP if h < 9 else
+                      (TUFF_RAW if h < 11 else GILDED_BLACK)))
+                )
+                chasm_shell.append((x, y, z, rblk))
+    _place_sym_voxels(g, chasm_shell)
 
-    g.fill(70, Y_CAT, 80, 74, Y_CAT, 80, BLACKSTONE_BRICK)
-    g.fill(70, Y_CAT, 79, 74, Y_CAT, 79, CU_CUT)
-    g.fill(70, Y_CAT + 1, 79, 74, 78, 80, AIR)
-    g.fill(69, Y_LOW + 1, 73, 75, 78, 78, AIR)  # Pure open AIR on West X=69, East X=75, and under Z=73..78!
+    # Hollow chasm interior (`X=38..43, Y=69..77, Z=61..67`) & 1F under-catwalk escape arch (`X=44..47, Y=69..71, Z=62..66`)
+    chasm_void: list[tuple[int, int, int, str]] = []
+    for x in range(38, 44):
+        for z in range(61, 68):
+            for y in range(Y_LOW + 1, 78):
+                chasm_void.append((x, y, z, AIR))
+    # Jagged volcanic ceiling ribs & chains inside chasm (`Y=77..78`) + fissure lighting
+    for z_c in (61, 64, 67):
+        chasm_void.append((38, 77, z_c, COBBLED_DEEP if z_c == 64 else CHAIN))
+        chasm_void.append((41, 77, z_c, DARK_CRACKED if z_c != 64 else LIGHT_WARM))
+    for lx_c, ly_c, lz_c in ((39, 78, 62), (39, 78, 66), (42, 78, 64), (39, 70, 60), (39, 70, 68)):
+        chasm_void.append((lx_c, ly_c, lz_c, LIGHT_WARM))
+    # 1F Escape Archway under the 2F Ring Catwalk (`Y=69..71` AIR, `Y=72` solid stone vault supporting `Y_CAT=73` deck!)
+    for x in range(44, 48):
+        for z in range(62, 67):
+            if x <= 46:
+                chasm_void.append((x, Y_CAT - 1, z, DARK_BRICK))
+            for y in range(Y_LOW + 1, Y_CAT - 1):
+                chasm_void.append((x, y, z, AIR))
+    # 1-block `CU_CUT` (`waxed_cut_copper`) approach sill at `X=43, Z=62..66, Y=73` (`6.0` blocks from `X=37` ores!)
+    for z in range(62, 67):
+        chasm_void.append((43, Y_CAT, z, CU_CUT))
+        for y in range(Y_CAT + 1, 78):
+            chasm_void.append((43, y, z, AIR))
+            chasm_void.append((44, y, z, AIR))
+    _place_sym_voxels(g, chasm_void)
 
-    # Guaranteed `Y_LOW=68` Magma Trench Pools directly underneath BOTH 5x6 Trap Floor-Gates!
-    for tx_p in range(52, 59):
-        for tz_p in range(48, 56):
+    # Guaranteed `Y_LOW=68` Meltdown Magma Fissure Pool underneath BOTH Outward Chasm Traps & 1F Escape Arches!
+    for tx_p in range(38, 48):
+        for tz_p in range(61, 68):
+            if tz_p in (61, 67) and tx_p >= 44:
+                continue
             g.set(tx_p, Y_LOW, tz_p, BLACKSTONE_POL)
             trench_cells.add((tx_p, tz_p))
             sx_p, sz_p = sym_xz(tx_p, tz_p)
             g.set(sx_p, Y_LOW, sz_p, BLACKSTONE_POL)
             trench_cells.add((sx_p, sz_p))
-
-    # Hanging Ruptured Volcanic Crags (`Y=74..79` at `Z=55..56` & `Z=71..72`; `Y=69..73` below is 100% open AIR!)
-    g.fill(53, 74, 55, 57, 79, 56, BASALT)
-    g.fill(54, 74, 56, 56, 78, 56, BLACKSTONE)
-    g.set(53, 74, 55, CHAIN)
-    g.set(57, 74, 55, CHAIN)
-
-    g.fill(70, 74, 71, 74, 79, 72, BASALT)
-    g.fill(71, 74, 71, 73, 78, 71, BLACKSTONE)
-    g.set(70, 74, 72, CHAIN)
-    g.set(74, 74, 72, CHAIN)
 
     # =========================================================================
     # 6. BASES (Y=76) -> VESTIBULE (Y=74) -> MUTUALLY-INTERLOCKED EXITS A & B!
@@ -878,7 +906,7 @@ def build_reactor_arena() -> tuple[VoxelGrid, MapSpec]:
 
     for sx1, sz1, sx2, sz2 in (
         (62, 44, 62, 46),
-        (44, 62, 46, 62),
+        (44, 58, 46, 58),
         (64, 34, 64, 41),
         (81, 45, 84, 45),
     ):
@@ -950,15 +978,15 @@ def build_reactor_arena() -> tuple[VoxelGrid, MapSpec]:
         mutual_interlock=True,
     )
 
-    # Pair 3 (Central 2F Rich-Ore Trap Bridges: `g4` NW <-> `g5` SE, `TN + TS == 1` — zero side ledges!)
-    # `g4` starts CLOSED (`waxed_copper_grate` solid bridge), `g5` starts OPEN (`air` dropped pit)!
-    # Materializing either bridge immediately drops the opposite bridge out from under whoever is mining there!
+    # Pair 3 (Outward Wall-Chasm 2F Rich-Ore Trap Bridges: `g4` West <-> `g5` East, `TN + TS == 1` — zero side ledges!)
+    # `g4` starts CLOSED (`waxed_copper_grate` solid bridge), `g5` starts OPEN (`air` dropped chasm)!
+    # Materializing either bridge immediately drops the opposite bridge out from under whoever is mining against the cliff!
     gate_tn = Prefabs.install_gate_portal(
         g, "g4", "TN", "shared", 4,
-        AABB(53, Y_CAT, 49, 57, Y_CAT, 54),
+        AABB(38, Y_CAT, 62, 42, Y_CAT, 66),
         [
-            ("near",  (52, Y_CAT + 1, 46), (52, Y_CAT + 2, 46), (52.5, Y_CAT + 2.5, 46.5)),
-            ("snipe", (70, Y_CAT + 1, 46), (70, Y_CAT + 2, 46), (70.5, Y_CAT + 2.5, 46.5)),
+            ("near",  (44, Y_CAT + 1, 61), (44, Y_CAT + 2, 61), (44.5, Y_CAT + 2.5, 61.5)),
+            ("snipe", (46, Y_CAT + 1, 71), (46, Y_CAT + 2, 71), (46.5, Y_CAT + 2.5, 71.5)),
         ],
         initial_open=False,
         closed_block=CU_GRATE,
@@ -968,10 +996,10 @@ def build_reactor_arena() -> tuple[VoxelGrid, MapSpec]:
     )
     gate_ts = Prefabs.install_gate_portal(
         g, "g5", "TS", "shared", 5,
-        AABB(70, Y_CAT, 73, 74, Y_CAT, 78),
+        AABB(85, Y_CAT, 61, 89, Y_CAT, 65),
         [
-            ("near",  (75, Y_CAT + 1, 81), (75, Y_CAT + 2, 81), (75.5, Y_CAT + 2.5, 81.5)),
-            ("snipe", (57, Y_CAT + 1, 81), (57, Y_CAT + 2, 81), (57.5, Y_CAT + 2.5, 81.5)),
+            ("near",  (83, Y_CAT + 1, 66), (83, Y_CAT + 2, 66), (83.5, Y_CAT + 2.5, 66.5)),
+            ("snipe", (81, Y_CAT + 1, 56), (81, Y_CAT + 2, 56), (81.5, Y_CAT + 2.5, 56.5)),
         ],
         initial_open=True,
         closed_block=CU_GRATE,
@@ -1002,12 +1030,12 @@ def build_reactor_arena() -> tuple[VoxelGrid, MapSpec]:
     # =========================================================================
     ores: list[OreNodeSpec] = []
 
-    # A1. 6 Rich Emerald Ores on the Side-Ledge-Free 2F Trap Overhangs (3 on NW `g4`, 3 on SE `g5`)!
-    # Closest permanent solid block is `Z=48` / `Z=79` (`7.0` blocks away > `4.5m` reach) — MUST stand on copper grate!
+    # A1. 6 Rich Emerald Ores Embedded Directly Into the Outer Back Cliff Walls of the Outward 2F Chasms (`X=37` & `X=90`)!
+    # Closest permanent solid block is the `X=43`/`X=84` sill (`6.0` blocks away > `4.5m` reach) — MUST stand on copper grate!
     rich_2f_half = [
-        (54, Y_CAT + 2, 55, (0, 0, -1), BASALT, BLACKSTONE),
-        (55, Y_CAT + 1, 55, (0, 0, -1), BASALT, COBBLED_DEEP),
-        (56, Y_CAT + 2, 55, (0, 0, -1), BLACKSTONE, BASALT),
+        (37, Y_CAT + 2, 62, (1, 0, 0), BASALT, BLACKSTONE),
+        (37, Y_CAT + 1, 64, (1, 0, 0), BASALT, COBBLED_DEEP),
+        (37, Y_CAT + 2, 66, (1, 0, 0), BLACKSTONE, GILDED_BLACK),
     ]
     for ox, oy, oz, (edx, edy, edz), r1, r2 in rich_2f_half:
         Prefabs.breached_ore_vein(g, ox, oy, oz, (edx, edy, edz), "minecraft:deepslate_emerald_ore", r1, r2, None)
@@ -1016,16 +1044,16 @@ def build_reactor_arena() -> tuple[VoxelGrid, MapSpec]:
         Prefabs.breached_ore_vein(g, sox, oy, soz, (-edx, edy, -edz), "minecraft:deepslate_emerald_ore", r1, r2, None)
         ores.append(OreNodeSpec("rich", (sox, oy, soz)))
 
-    # Re-enforce zero side ledges (`X=52` & `X=58` pure AIR!) & crisp initial grate/air states on `g4` and `g5`!
-    g.fill(52, Y_LOW + 1, 48, 52, 78, 55, AIR)
-    g.fill(58, Y_LOW + 1, 48, 58, 78, 55, AIR)
-    g.fill(53, Y_CAT, 49, 57, Y_CAT, 54, CU_GRATE)
-    g.fill(53, Y_CAT + 1, 49, 57, 78, 54, AIR)
+    # Re-enforce zero side ledges (`Z=61` & `Z=67` on West; `Z=60` & `Z=66` on East pure AIR!) & crisp initial grate/air states!
+    g.fill(38, Y_LOW + 1, 61, 43, 76, 61, AIR)
+    g.fill(38, Y_LOW + 1, 67, 43, 76, 67, AIR)
+    g.fill(38, Y_CAT, 62, 42, Y_CAT, 66, CU_GRATE)
+    g.fill(38, Y_CAT + 1, 62, 42, 76, 66, AIR)
 
-    g.fill(69, Y_LOW + 1, 72, 69, 78, 79, AIR)
-    g.fill(75, Y_LOW + 1, 72, 75, 78, 79, AIR)
-    g.fill(70, Y_CAT, 73, 74, Y_CAT, 78, AIR)
-    g.fill(70, Y_CAT + 1, 73, 74, 78, 78, AIR)
+    g.fill(84, Y_LOW + 1, 60, 89, 76, 60, AIR)
+    g.fill(84, Y_LOW + 1, 66, 89, 76, 66, AIR)
+    g.fill(85, Y_CAT, 61, 89, Y_CAT, 65, AIR)
+    g.fill(85, Y_CAT + 1, 61, 89, 76, 65, AIR)
 
     # A2. 10 Rich Emerald Ores Embedded Inside 5 Distinct, Full-Bodied Asymmetric Volcanic Outcrops (+ 180° Twins)!
     #     Every outcrop has a unique geological silhouette (slumped core buttress, fallen horizontal basalt trunk,
