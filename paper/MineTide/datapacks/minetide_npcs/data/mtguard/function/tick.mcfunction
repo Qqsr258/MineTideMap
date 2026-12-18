@@ -1,5 +1,5 @@
 execute unless score #active mt.maps matches 2 run return 0
-execute if score #build mt.maps matches 1..3 run return 0
+execute if score #build mt.maps matches 1..6 run return 0
 tag @a[tag=mtguard.target] remove mtguard.target
 execute as @a[scores={mtguard.nw=1..}] at @s unless dimension minecraft:overworld run scoreboard players reset @s mtguard.nw
 execute as @a[scores={mtguard.nw=1..}] unless entity @s[tag=mtg.play,tag=mtg.kitted,tag=!mtg.down,gamemode=!spectator] run scoreboard players reset @s mtguard.nw

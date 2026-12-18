@@ -98,7 +98,7 @@ execute if score #wide mt.maps matches 1 unless loaded 144 78 96 run return run 
 execute if score #wide mt.maps matches 1 unless loaded 144 78 112 run return run function mtgame:arena/wait_for_chunks
 execute if score #wide mt.maps matches 1 unless loaded 144 78 128 run return run function mtgame:arena/wait_for_chunks
 execute if score #wide mt.maps matches 1 unless loaded 144 78 144 run return run function mtgame:arena/wait_for_chunks
-execute if score #build mt.maps matches 1..3 run return run function mtengine:build_tick
+execute if score #build mt.maps matches 1..6 run return run function mtengine:build_tick
 execute if score #op mtg.match matches 1 run return run function mtgame:match/begin
 function mtgame:arena/clear_arrows
 function mtgame:arena/step

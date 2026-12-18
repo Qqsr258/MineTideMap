@@ -1,0 +1,8 @@
+﻿__pycache__/
+*.py[cod]
+*.class
+paper/dev_tools/_inspect/
+paper/dev_tools/plugin_src/classes/
+paper/dev_tools/plugin_src/classpath.arg
+paper/dev_tools/plugin_src/*.jar
+

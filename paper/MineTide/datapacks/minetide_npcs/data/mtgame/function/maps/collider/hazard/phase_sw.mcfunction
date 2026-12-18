@@ -1,0 +1,3 @@
+execute positioned 40.5 71.0 95.5 run playsound minecraft:block.amethyst_block.chime master @a[distance=..90] ~ ~ ~ 0.9 1.1
+particle minecraft:end_rod 48.0 71.0 79.0 5 1.2 5 0.03 40 force
+particle minecraft:electric_spark 48.0 70.5 79.0 6 1.2 6 0.04 45 force

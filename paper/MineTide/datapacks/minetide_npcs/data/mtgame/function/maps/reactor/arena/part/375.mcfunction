@@ -1,0 +1,15 @@
+fill 89 83 8 119 84 102 minecraft:polished_tuff
+fill 9 83 9 23 83 13 minecraft:polished_deepslate
+fill 9 83 14 12 83 23 minecraft:polished_deepslate
+fill 13 83 14 19 83 18 minecraft:verdant_froglight
+fill 20 83 14 23 83 23 minecraft:polished_deepslate
+fill 13 83 19 19 83 23 minecraft:polished_deepslate
+fill 8 83 25 24 84 119 minecraft:polished_tuff
+fill 89 83 103 102 84 119 minecraft:polished_tuff
+fill 104 83 104 118 83 108 minecraft:polished_deepslate
+fill 104 83 109 107 83 118 minecraft:polished_deepslate
+fill 108 83 109 114 83 113 minecraft:ochre_froglight
+fill 115 83 109 118 83 118 minecraft:polished_deepslate
+fill 108 83 114 114 83 118 minecraft:polished_deepslate
+fill 8 84 8 24 84 24 minecraft:polished_tuff
+fill 103 84 103 119 84 119 minecraft:polished_tuff

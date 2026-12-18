@@ -30,3 +30,7 @@ execute if score #active mt.maps matches 2 run function mtengine:restore_2
 kill @e[type=minecraft:item,x=0,y=32,z=0,dx=159,dy=95,dz=159]
 kill @e[type=minecraft:experience_orb,x=0,y=32,z=0,dx=159,dy=95,dz=159]
 execute if score #cancel mt.maps matches 1 run function mtengine:finish_cancel
+
+execute if score #active mt.maps matches 4 run function mtengine:restore_3
+execute if score #active mt.maps matches 5 run function mtengine:restore_4
+execute if score #active mt.maps matches 6 run function mtengine:restore_5

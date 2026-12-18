@@ -1,0 +1,6 @@
+execute unless function mtgate:work/eligible run return 0
+execute if score @s mtn.recall matches 1.. run return 0
+execute if score #reactor_g1 mtg.beat = #clock mtg.sys run return 0
+execute unless loaded 27 75 27 run return 0
+execute unless loaded 30 78 27 run return 0
+return run function mtgate:maps/reactor/ctrl/g1/flip

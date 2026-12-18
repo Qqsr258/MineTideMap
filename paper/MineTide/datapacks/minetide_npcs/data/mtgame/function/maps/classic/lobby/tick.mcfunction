@@ -39,7 +39,7 @@ execute as @a[scores={mt.limit=-2147483647..}] run function mtgame:lobby/setting
 execute as @a[scores={mt.growth=-2147483647..}] run function mtgame:lobby/setting/growth
 execute as @a[scores={mt.wavegap=-2147483647..}] run function mtgame:lobby/setting/wavegap
 execute as @a[scores={mt.asym=-2147483647..}] run function mtgame:lobby/setting/asym
-execute if score #phase mtg.match matches 1 as @a[tag=mtg.member,tag=mtg.watch,gamemode=!spectator] run function mtgame:lobby/view
+execute if score #phase mtg.match matches 1 as @a[tag=mtg.member,tag=mtg.watch,tag=!mttut.watching,gamemode=!spectator] run function mtgame:lobby/view
 execute if score #phase mtg.match matches 0 as @a[tag=mtg.member,gamemode=spectator] run function mtgame:lobby/return
 execute unless score #phase mtg.match matches 0 as @a[tag=mtg.member,tag=!mtg.play,tag=!mtg.watch] at @s run function mtgame:lobby/contain
 execute if score #phase mtg.match matches 0 as @a[tag=mtg.member] at @s run function mtgame:lobby/contain

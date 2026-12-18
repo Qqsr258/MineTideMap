@@ -1,6 +1,6 @@
 scoreboard players set #wide mt.maps 0
-execute if score #active mt.maps matches 3 run scoreboard players set #wide mt.maps 1
-execute if score #next mt.maps matches 3 run scoreboard players set #wide mt.maps 1
+execute if score #active mt.maps matches 3..6 run scoreboard players set #wide mt.maps 1
+execute if score #next mt.maps matches 3..6 run scoreboard players set #wide mt.maps 1
 execute store success score #c0_0 mtg.tickets run forceload add 0 0
 execute store success score #c16_0 mtg.tickets run forceload add 16 0
 execute store success score #c32_0 mtg.tickets run forceload add 32 0

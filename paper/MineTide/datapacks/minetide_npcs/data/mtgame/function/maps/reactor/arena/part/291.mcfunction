@@ -1,0 +1,38 @@
+setblock 93 75 80 minecraft:tuff
+setblock 94 75 80 minecraft:cobbled_deepslate
+fill 113 75 80 113 75 82 minecraft:cobbled_deepslate
+fill 50 75 81 50 78 83 minecraft:air
+setblock 51 75 81 minecraft:basalt[axis=y]
+fill 53 75 81 56 78 81 minecraft:air
+fill 58 75 81 58 78 81 minecraft:air
+fill 65 75 81 65 78 83 minecraft:air
+fill 85 75 81 88 82 81 minecraft:tuff_bricks
+setblock 89 75 81 minecraft:smooth_basalt
+fill 90 75 81 92 75 81 minecraft:blackstone
+fill 93 75 81 95 75 81 minecraft:smooth_basalt
+fill 108 75 81 108 77 81 minecraft:cobbled_deepslate
+fill 40 75 82 40 82 82 minecraft:tuff_bricks
+fill 41 75 82 42 75 82 minecraft:blackstone
+fill 43 75 82 46 75 82 minecraft:air
+fill 51 75 82 53 78 83 minecraft:air
+fill 88 75 82 88 76 82 minecraft:tuff
+setblock 89 75 82 minecraft:blackstone
+setblock 90 75 82 minecraft:deepslate_iron_ore
+fill 91 75 82 91 76 82 minecraft:smooth_basalt
+setblock 94 75 82 minecraft:cobbled_deepslate
+setblock 95 75 82 minecraft:blackstone
+fill 40 75 83 41 76 83 minecraft:smooth_basalt
+setblock 42 75 83 minecraft:cobbled_deepslate
+fill 94 75 83 95 76 83 minecraft:smooth_basalt
+fill 113 75 83 113 75 85 minecraft:smooth_basalt
+setblock 40 75 84 minecraft:blackstone
+fill 41 75 84 41 76 84 minecraft:cobbled_deepslate
+setblock 42 75 84 minecraft:deepslate_iron_ore
+fill 50 75 84 50 76 84 minecraft:tuff
+fill 51 75 84 54 82 84 minecraft:tuff_bricks
+fill 74 75 84 74 77 84 minecraft:deepslate_bricks
+fill 75 75 84 75 77 84 minecraft:cobbled_deepslate
+fill 76 75 84 76 77 84 minecraft:smooth_basalt
+setblock 94 75 84 minecraft:blackstone
+fill 108 75 84 108 77 84 minecraft:smooth_basalt
+fill 40 75 85 40 76 85 minecraft:smooth_basalt
