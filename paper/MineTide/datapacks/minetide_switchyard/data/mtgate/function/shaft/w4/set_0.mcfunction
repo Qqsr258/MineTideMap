@@ -7,4 +7,5 @@ execute positioned 44.5 79 72.0 run playsound minecraft:block.iron_trapdoor.clos
 scoreboard players operation #pairw14 mtg.beat = #clock mtg.sys
 scoreboard players add #pairw14 mtg.rev 1
 scoreboard players add #gate_epoch mt.gate 1
+execute if entity @s[type=player] run function mtach:journal/switch
 return 1

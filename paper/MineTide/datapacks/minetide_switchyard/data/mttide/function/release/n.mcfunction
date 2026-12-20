@@ -10,4 +10,5 @@ execute if score #active mt.wave matches 1 run return 0
 execute if score #cool mt.wave matches 1.. run return 0
 scoreboard players set #demo mt.wave 0
 scoreboard players set #source mt.wave 0
+function mtach:journal/early
 return run function mttide:world/start

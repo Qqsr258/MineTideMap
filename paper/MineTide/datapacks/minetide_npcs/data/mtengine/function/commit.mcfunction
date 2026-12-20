@@ -17,7 +17,7 @@ function mtroller:load
 function mtgate:match/reset
 function mtgate:service
 function mtnpc:stations
-execute if loaded 46 140 34 run function mtgame:lobby/place_rulebook
+execute if loaded 11 140 4 run function mtgame:lobby/place_rulebook
 execute unless score #classic mt.edit matches 1 if score #active mt.maps matches 1 run fill 22 112 107 27 112 107 minecraft:air
 execute unless score #shaft mt.edit matches 1 if score #active mt.maps matches 2 run setblock 22 112 107 minecraft:blue_ice
 execute unless score #shaft mt.edit matches 1 if score #active mt.maps matches 2 run setblock 23 112 107 minecraft:packed_ice

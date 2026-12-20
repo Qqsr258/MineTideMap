@@ -6,9 +6,6 @@ scoreboard players set #built mttut.s 0
 scoreboard players set #panels mtg.match 0
 kill 00d4714c-be53-57e3-81ba-26178cc3dc3a
 kill @e[tag=mtwall.v5]
-execute in minecraft:overworld if loaded 46 139 33 run fill 45 139 33 47 139 33 minecraft:spruce_planks
-execute in minecraft:overworld if loaded 46 140 34 run setblock 46 140 34 minecraft:chiseled_tuff_bricks
-execute in minecraft:overworld if loaded 46 141 34 run setblock 46 141 34 minecraft:polished_blackstone_button[face=floor,facing=north]
 forceload add 176 0
 forceload add 176 16
 forceload add 176 32

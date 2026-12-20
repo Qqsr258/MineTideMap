@@ -1,0 +1,16 @@
+name: MineTideShop
+version: '1.1.0'
+main: net.minetide.shop.MineTideShop
+api-version: '1.21.4'
+description: 怪潮矿井团队商店与铁匠菜单
+commands:
+  surrender:
+    description: Start or answer your team's 30-second surrender vote
+    usage: /surrender [yes|no]
+  mtedit:
+    description: Enter creative arena editing or save and return to the lobby
+    usage: /mtedit [done]
+permissions:
+  minetide.edit:
+    description: Enter the arena editor from adventure or survival mode
+    default: op

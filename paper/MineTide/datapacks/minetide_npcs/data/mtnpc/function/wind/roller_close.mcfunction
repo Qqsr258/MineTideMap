@@ -9,4 +9,5 @@ setblock 57 82 71 minecraft:waxed_copper_bulb[lit=false,powered=false]
 setblock 58 82 72 minecraft:waxed_copper_bulb[lit=false,powered=false]
 setblock 59 82 73 minecraft:waxed_copper_bulb[lit=false,powered=false]
 function mtroller:step/6
+execute if entity @s[type=player] run function mtach:journal/switch
 return 1

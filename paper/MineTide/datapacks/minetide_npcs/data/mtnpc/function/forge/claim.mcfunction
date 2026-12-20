@@ -5,11 +5,15 @@ scoreboard players operation #kind mtn.sys = @s mtn.kind
 execute if score @s mtn.time matches -2 run scoreboard players set #kind mtn.sys 0
 scoreboard players set #modified mtn.sys 0
 scoreboard players set #given mtn.sys 0
+scoreboard players set #rework mtn.sys 0
 execute as @e[type=minecraft:armor_stand,tag=mtn.stage,distance=..0.05] run function mtnpc:forge/clear_stage
 execute summon minecraft:armor_stand run function mtnpc:forge/stage
 execute if score #modified mtn.sys matches 1 store result score #given mtn.sys run function mtnpc:forge/return_slot
 execute as @e[type=minecraft:armor_stand,tag=mtn.stage,distance=..0.05] run function mtnpc:forge/clear_stage
 execute unless score #given mtn.sys matches 1 run return run tellraw @s {"translate":"minetide.text.db9977020de8","fallback":"订单仍在，稍后可再来领取。","color":"gold","italic":false}
+execute if score #rework mtn.sys matches 1 run function mtach:journal/rework
+execute if score #kind mtn.sys matches 9..18 if data storage mtnpc:work item{id:"minecraft:diamond_pickaxe"} if data storage mtnpc:work item.components."minecraft:enchantments".levels."minecraft:fortune" if data storage mtnpc:work item.components."minecraft:enchantments".levels."minecraft:efficiency" run function mtach:journal/tools
+execute if score #kind mtn.sys matches 11 if data storage mtnpc:work item.components."minecraft:enchantments".levels{"minecraft:protection":4} run function mtach:journal/perfectionist
 function mtnpc:forge/finish with storage mtnpc:work args
 execute if score @s mtn.id = #north_owner mtn.sys run function mtnpc:forge/release_north
 execute if score @s mtn.id = #east_owner mtn.sys run function mtnpc:forge/release_east

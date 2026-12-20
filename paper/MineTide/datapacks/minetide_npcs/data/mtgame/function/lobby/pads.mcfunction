@@ -1,7 +1,4 @@
-effect give @s minecraft:resistance 2 4 true
-execute if block ~ ~-1 ~ minecraft:cyan_concrete run return run function mtgame:lobby/pad/3
-execute if block ~ ~-1 ~ minecraft:orange_concrete run return run function mtgame:lobby/pad/4
-execute if block ~ ~-1 ~ minecraft:lime_concrete run return run function mtgame:lobby/pad/5
-execute if block ~ ~-1 ~ minecraft:light_blue_concrete run return run function mtgame:lobby/pad/6
-execute if block ~ ~-1 ~ minecraft:white_concrete run return run function mtgame:lobby/pad/7
+execute if entity @s[x=34,y=140,z=11,dx=4,dy=0,dz=4] run return run function mtgame:lobby/pad/3
+execute if entity @s[x=62,y=140,z=11,dx=4,dy=0,dz=4] run return run function mtgame:lobby/pad/4
+execute if entity @s[x=48,y=140,z=11,dx=4,dy=0,dz=4] run return run function mtgame:lobby/pad/5
 scoreboard players set @s mtg.pad 0

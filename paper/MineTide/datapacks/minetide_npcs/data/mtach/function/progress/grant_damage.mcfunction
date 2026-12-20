@@ -1,1 +1,1 @@
-$advancement grant @s only mtach:battle_hardened p$(n)
+tag @s add mtach.ui_dmg

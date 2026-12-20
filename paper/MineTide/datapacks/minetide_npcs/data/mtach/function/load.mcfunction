@@ -16,3 +16,7 @@ scoreboard players set #1000 mtach.prog 1000
 function mtach:damage/load
 scoreboard objectives add mtach.swept dummy
 scoreboard objectives add mtach.haul_total dummy
+scoreboard objectives add mt.best_away dummy
+scoreboard objectives add mt.best_death dummy
+scoreboard objectives add mt.best_kill dummy
+scoreboard objectives add mt.best_ore dummy

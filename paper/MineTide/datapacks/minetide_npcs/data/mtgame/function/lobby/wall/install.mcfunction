@@ -1,2 +1,2 @@
-execute if score #active mt.maps matches 2 run return run function mtgame:maps/shaft/lobby/wall/install
-return run function mtgame:maps/classic/lobby/wall/install
+# The station is installed once, outside the round reset.
+return 0

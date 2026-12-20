@@ -1,3 +1,4 @@
+function mtach:journal/mark_repair with storage mtgame:gear_risk risk
 data modify entity @e[type=minecraft:armor_stand,tag=mtg.risk_stage,distance=..0.1,limit=1] HandItems set value [{},{}]
 data modify entity @e[type=minecraft:armor_stand,tag=mtg.risk_stage,distance=..0.1,limit=1] HandItems[0] set from storage mtgame:gear_risk risk.item
 execute unless items entity @e[type=minecraft:armor_stand,tag=mtg.risk_stage,distance=..0.1,limit=1] weapon.mainhand * run return 0

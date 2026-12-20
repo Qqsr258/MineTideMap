@@ -1,0 +1,402 @@
+{
+  "shop": [
+    {
+      "id": "steak",
+      "slot": 0,
+      "icon": "cooked_beef",
+      "name": "牛排 ×3",
+      "lore": [
+        "恢复饥饿值。"
+      ],
+      "cost": {
+        "iron": 1
+      },
+      "amount": 3,
+      "page": "items"
+    },
+    {
+      "id": "arrow",
+      "slot": 14,
+      "icon": "arrow",
+      "name": "箭 ×12",
+      "lore": [
+        "供弩装填。"
+      ],
+      "cost": {
+        "gold": 1
+      },
+      "amount": 12,
+      "page": "weapons"
+    },
+    {
+      "id": "lever",
+      "slot": 2,
+      "icon": "tripwire_hook",
+      "name": "矿闸拉杆 ×2",
+      "lore": [
+        "主手持杆右键磁石面板。切闸、升闸或放潮成功时消耗 1 个。"
+      ],
+      "cost": {
+        "gold": 1
+      },
+      "amount": 2,
+      "page": "items"
+    },
+    {
+      "id": "apple",
+      "slot": 1,
+      "icon": "golden_apple",
+      "name": "金苹果",
+      "lore": [
+        "食用后获得生命恢复和伤害吸收。"
+      ],
+      "cost": {
+        "gold": 1
+      },
+      "amount": 1,
+      "page": "items"
+    },
+    {
+      "id": "stick",
+      "slot": 11,
+      "icon": "stick",
+      "name": "速度击退棒",
+      "lore": [
+        "击退 II。主手近战时，移动速度越高，伤害越高。",
+        "击退棒无法附加锋利。"
+      ],
+      "cost": {
+        "gold": 3
+      },
+      "amount": 1,
+      "page": "weapons"
+    },
+    {
+      "id": "mace",
+      "slot": 12,
+      "icon": "mace",
+      "name": "重锤",
+      "lore": [
+        "下落猛击可触发风爆。手持重锤潜行右键己方铁匠附风爆 I，每次 2 钻石。"
+      ],
+      "cost": {
+        "gold": 3
+      },
+      "amount": 1,
+      "page": "weapons"
+    },
+    {
+      "id": "crossbow",
+      "slot": 13,
+      "icon": "crossbow",
+      "name": "弩",
+      "lore": [
+        "自带快速装填 I。花 1 钻石可在铁匠处升级为力量 I、快速装填 II。"
+      ],
+      "cost": {
+        "iron": 5
+      },
+      "amount": 1,
+      "page": "weapons"
+    },
+    {
+      "id": "speed",
+      "slot": 10,
+      "icon": "sugar",
+      "name": "速度 I",
+      "lore": [
+        "本队全员生效至本局结束，包含重生或中途加入的队员。"
+      ],
+      "cost": {
+        "diamond": 3
+      },
+      "buff": true,
+      "page": "upgrades"
+    },
+    {
+      "id": "haste",
+      "slot": 11,
+      "icon": "golden_pickaxe",
+      "name": "急迫 I",
+      "lore": [
+        "本队全员生效至本局结束，包含重生或中途加入的队员。"
+      ],
+      "cost": {
+        "diamond": 2
+      },
+      "buff": true,
+      "page": "upgrades"
+    },
+    {
+      "id": "strength",
+      "slot": 12,
+      "icon": "blaze_powder",
+      "name": "力量 I",
+      "lore": [
+        "本队全员生效至本局结束，包含重生或中途加入的队员。"
+      ],
+      "cost": {
+        "diamond": 3
+      },
+      "buff": true,
+      "page": "upgrades"
+    },
+    {
+      "id": "resistance",
+      "slot": 13,
+      "icon": "shield",
+      "name": "抗性提升 I",
+      "lore": [
+        "本队全员生效至本局结束，包含重生或中途加入的队员。"
+      ],
+      "cost": {
+        "diamond": 2
+      },
+      "buff": true,
+      "page": "upgrades"
+    },
+    {
+      "id": "smith_boost",
+      "slot": 16,
+      "icon": "smithing_table",
+      "name": "铁匠升级",
+      "lore": [
+        "本局己方铁匠始终以双倍速度锻造，离开铁砧也不会摸鱼。"
+      ],
+      "cost": {
+        "diamond": 5
+      },
+      "buff": true,
+      "page": "upgrades"
+    },
+    {
+      "id": "backpack",
+      "slot": 15,
+      "icon": "bundle",
+      "name": "背包升级",
+      "lore": [
+        "本局全队负重阈值翻倍至 80、160、300 kg，死亡保留。"
+      ],
+      "cost": {
+        "diamond": 4
+      },
+      "buff": true,
+      "page": "upgrades"
+    },
+    {
+      "id": "vitality",
+      "slot": 14,
+      "icon": "glistering_melon_slice",
+      "name": "生命上限升级",
+      "lore": [
+        "本局全队生命上限增加 5 颗心，复活和中途加入均生效。"
+      ],
+      "cost": {
+        "diamond": 5
+      },
+      "buff": true,
+      "page": "upgrades"
+    },
+    {
+      "id": "stone_axe",
+      "slot": 10,
+      "icon": "stone_axe",
+      "name": "石斧",
+      "lore": [
+        "近战武器，可交给铁匠升级。"
+      ],
+      "cost": {
+        "gold": 2
+      },
+      "amount": 1,
+      "page": "weapons"
+    },
+    {
+      "id": "recall",
+      "slot": 4,
+      "icon": "paper",
+      "name": "回城卷轴",
+      "lore": [
+        "右键后原地停留 8 秒返回己方基地。期间发光，无法拉闸。"
+      ],
+      "cost": {
+        "diamond": 2
+      },
+      "amount": 1,
+      "page": "items"
+    },
+    {
+      "id": "wind_charge",
+      "slot": 3,
+      "icon": "wind_charge",
+      "name": "风弹",
+      "lore": [
+        "使用方式与原版相同。击中矿闸时立即切换闸门。"
+      ],
+      "cost": {
+        "iron": 3
+      },
+      "amount": 1,
+      "page": "items"
+    },
+    {
+      "id": "slow_arrow",
+      "slot": 15,
+      "icon": "tipped_arrow",
+      "name": "迟缓之箭 ×10",
+      "lore": [
+        "命中后施加 4 秒缓慢 II。"
+      ],
+      "cost": {
+        "gold": 2
+      },
+      "amount": 10,
+      "icon_color": 9154528,
+      "page": "weapons"
+    },
+    {
+      "id": "harm_arrow",
+      "slot": 16,
+      "icon": "tipped_arrow",
+      "name": "瞬间伤害之箭 ×6",
+      "lore": [
+        "原版瞬间伤害 II 药箭。"
+      ],
+      "cost": {
+        "gold": 4
+      },
+      "amount": 6,
+      "icon_color": 11101546,
+      "page": "weapons"
+    },
+    {
+      "id": "blink",
+      "slot": 5,
+      "icon": "ender_eye",
+      "name": "瞬移",
+      "lore": [
+        "右键后经过 0.2 秒，沿视线水平方向瞬移 3 格。目的地受阻时保留道具。"
+      ],
+      "cost": {
+        "diamond": 1
+      },
+      "amount": 1,
+      "page": "items"
+    },
+    {
+      "id": "fishing_rod",
+      "icon": "fishing_rod",
+      "name": "钓鱼竿",
+      "lore": [
+        "不可破坏。"
+      ],
+      "cost": {
+        "iron": 3
+      },
+      "amount": 1,
+      "page": "items",
+      "slot": 6
+    },
+    {
+      "id": "escape_potion",
+      "icon": "splash_potion",
+      "name": "逃脱药剂",
+      "lore": [
+        "投掷后，在溅射范围内的敌方玩家失明 3 秒。"
+      ],
+      "cost": {
+        "gold": 3
+      },
+      "amount": 1,
+      "page": "items",
+      "slot": 7
+    }
+  ],
+  "forge": [
+    {
+      "id": "basic",
+      "slot": 12,
+      "icon": "anvil",
+      "name": "铁金锻造",
+      "lore": [
+        "主手持剑、镐或护甲。",
+        "剑升至击退 II，镐的效率或护甲的保护升一级。",
+        "在铁匠六格内约需 12 秒。"
+      ],
+      "cost": {
+        "iron": 2,
+        "gold": 1
+      }
+    },
+    {
+      "id": "diamond",
+      "slot": 14,
+      "icon": "diamond",
+      "name": "钻石附魔",
+      "lore": [
+        "主手持装备，根据物品选择附魔。",
+        "剑和斧可附锋利 I。重锤风爆 I 每次 2 钻石。",
+        "普通装备从 1 钻起，每保留一次铁匠附魔，下次加 1 钻。",
+        "钻石镐和弩每次附魔 1 钻。阵亡后按掉级后的装备报价。",
+        "镐同时获得效率 II 和时运 I。",
+        "弩升级为力量 I、快速装填 II。",
+        "保留已有的更高等级。在场约需 12 秒。",
+        "击退棒无法附加锋利。"
+      ],
+      "cost": {
+        "diamond": 1
+      }
+    },
+    {
+      "id": "collect",
+      "slot": 31,
+      "icon": "smithing_table",
+      "name": "领取成品",
+      "lore": [
+        "空出主手，在接单铁匠处领取原装备。"
+      ],
+      "cost": {}
+    }
+  ],
+  "resources": [
+    {
+      "id": "iron",
+      "icon": "iron_ingot",
+      "name": "铁锭",
+      "lore": [
+        "踏上己方交矿地砖，自动存入随身矿物。"
+      ],
+      "forge_slot": 46,
+      "slot": 48
+    },
+    {
+      "id": "gold",
+      "icon": "gold_ingot",
+      "name": "金锭",
+      "lore": [
+        "踏上己方交矿地砖，自动存入随身矿物。"
+      ],
+      "forge_slot": 48,
+      "slot": 49
+    },
+    {
+      "id": "diamond",
+      "icon": "diamond",
+      "name": "钻石",
+      "lore": [
+        "踏上己方交矿地砖，自动存入随身矿物。"
+      ],
+      "forge_slot": 50,
+      "slot": 50
+    },
+    {
+      "id": "emerald",
+      "icon": "emerald",
+      "name": "绿宝石",
+      "lore": [
+        "踏上己方交矿地砖，自动存入随身矿物。"
+      ],
+      "forge_slot": 52
+    }
+  ]
+}

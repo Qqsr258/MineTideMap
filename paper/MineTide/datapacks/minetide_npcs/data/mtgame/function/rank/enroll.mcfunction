@@ -7,3 +7,4 @@ data modify storage mtgame:rank_work entry.name set from entity @e[type=minecraf
 item replace entity @e[type=minecraft:armor_stand,tag=mtg.rank_capture,distance=..0.1,limit=1] armor.head with air
 kill @e[type=minecraft:armor_stand,tag=mtg.rank_capture,distance=..0.1,limit=1]
 data modify storage mtgame:rank journal.roster append from storage mtgame:rank_work entry
+function mtach:journal/enter

@@ -1,0 +1,1 @@
+{"criteria":{"select":{"trigger":"minecraft:player_interacted_with_entity","conditions":{"entity":{"type":"minecraft:interaction","nbt":"{Tags:[\"mt.pick0\"]}"}}}},"rewards":{"function":"mtstation:select/0"}}

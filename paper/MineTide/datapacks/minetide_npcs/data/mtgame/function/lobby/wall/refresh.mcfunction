@@ -1,9 +1,1 @@
-execute unless score #goal mtg.match = #wall_goal mtg.match if entity 1dde3173-0847-5af5-ac34-6a0f433097ff store result storage mtgame:lobby wall.goal.value int 1 run scoreboard players get #goal mtg.match
-execute unless score #goal mtg.match = #wall_goal mtg.match if entity 1dde3173-0847-5af5-ac34-6a0f433097ff run function mtgame:lobby/wall/goal with storage mtgame:lobby wall.goal
-execute unless score #limit mtg.match = #wall_limit mtg.match if entity cb96de6f-adb9-5bfc-a23e-b1e062f8f67f store result storage mtgame:lobby wall.limit.value int 1 run scoreboard players get #limit mtg.match
-execute unless score #limit mtg.match = #wall_limit mtg.match if entity cb96de6f-adb9-5bfc-a23e-b1e062f8f67f run function mtgame:lobby/wall/limit with storage mtgame:lobby wall.limit
-execute unless score #growth mtg.match = #wall_growth mtg.match if entity 7a28969f-ee26-5492-b39a-a86cc636211c store result storage mtgame:lobby wall.growth.value int 1 run scoreboard players get #growth mtg.match
-execute unless score #growth mtg.match = #wall_growth mtg.match if entity 7a28969f-ee26-5492-b39a-a86cc636211c run function mtgame:lobby/wall/growth with storage mtgame:lobby wall.growth
-execute unless score #wavegap mtg.match = #wall_wavegap mtg.match if entity 869244b5-c9c6-5f02-b476-62c7a0fa7639 store result storage mtgame:lobby wall.wavegap.value int 1 run scoreboard players get #wavegap mtg.match
-execute unless score #wavegap mtg.match = #wall_wavegap mtg.match if entity 869244b5-c9c6-5f02-b476-62c7a0fa7639 run function mtgame:lobby/wall/wavegap with storage mtgame:lobby wall.wavegap
-execute unless score #asym mtg.match = #wall_asym mtg.match if entity 74e4c775-2e0c-509a-96d7-e245f9bbbaf0 run function mtgame:lobby/wall/asym
+execute unless score #wavegap mtg.match = #book_gap mtg.match if loaded 11 140 4 run function mtgame:lobby/book_interval

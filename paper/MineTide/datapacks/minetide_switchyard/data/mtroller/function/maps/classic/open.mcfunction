@@ -10,4 +10,6 @@ data remove storage mtach:gate roller
 scoreboard players set #left mt.roll 112
 function mtroller:row/open_78
 execute positioned 57.5 80 71.5 run playsound minecraft:block.piston.contract block @a[distance=..16] ~ ~ ~ 0.75 0.8
+execute if entity @s[type=minecraft:player] run function mtach:journal/position {x:115,y:160,z:143}
+execute if entity @s[type=player] run function mtach:journal/open
 return 1

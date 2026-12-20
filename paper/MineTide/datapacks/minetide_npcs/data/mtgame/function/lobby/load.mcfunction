@@ -17,4 +17,8 @@ execute unless score #limit mtg.match matches 0..60 run scoreboard players set #
 execute unless score #growth mtg.match matches 1..10 run scoreboard players set #growth mtg.match 3
 execute unless score #wavegap mtg.match matches 1..300 run scoreboard players set #wavegap mtg.match 90
 execute unless score #asym mtg.match matches 0..2 run scoreboard players set #asym mtg.match 0
-execute unless score #pvp mtg.match matches 1 run schedule function mtgame:lobby/pvp/install 3t replace
+scoreboard players set #pvp mtg.match 1
+scoreboard players set #room mtg.match 2
+scoreboard objectives add mt.hwins dummy
+scoreboard objectives add mt.hgames dummy
+scoreboard objectives add mt.hkills dummy

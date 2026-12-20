@@ -1,4 +1,5 @@
 function mtach:gate/clear_counts
+execute if data storage mtach:gate roller.owner run function mtach:journal/roller_start with storage mtach:gate roller
 scoreboard players operation #gate_side mtg.sys = #roller_side mtg.sys
 execute if block 55 81 69 #mtgate:air positioned 55.0 81.0 69.0 run function mtroller:crush
 execute if block 56 81 70 #mtgate:air positioned 56.0 81.0 70.0 run function mtroller:crush
@@ -13,3 +14,5 @@ execute if block 58 81 73 #mtgate:air positioned 58.0 81.0 73.0 run function mtr
 execute if block 59 81 74 #mtgate:air positioned 59.0 81.0 74.0 run function mtroller:crush
 function mtroller:row/restore_81
 execute if data storage mtach:gate roller.owner run function mtach:gate/roller_row
+execute as @a[tag=mtj.operator] run function mtach:journal/closed
+tag @a[tag=mtj.operator] remove mtj.operator

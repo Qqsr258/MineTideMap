@@ -1,1 +1,1 @@
-$advancement grant @s only mtach:smiths_regular p$(n)
+tag @s add mtach.ui_smith
