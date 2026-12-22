@@ -19,5 +19,5 @@ team add mt_sentinels
 team modify mt_sentinels collisionRule never
 team modify mt_sentinels nametagVisibility never
 function mtguard:nav/load
-execute in minecraft:overworld run function mtguard:reset
-execute in minecraft:overworld run function mtguard:ensure
+execute in mtarena:shaft run function mtguard:reset
+execute in mtarena:shaft run function mtguard:ensure

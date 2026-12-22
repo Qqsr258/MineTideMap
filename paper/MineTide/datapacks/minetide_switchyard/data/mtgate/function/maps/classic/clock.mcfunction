@@ -1,4 +1,4 @@
-execute unless dimension minecraft:overworld run return 0
+execute unless dimension mtarena:classic run return 0
 execute as @a[scores={mtg.work=1..}] at @s run function mtgate:work/tick
 execute if score #phase mtg.match = #phase mtg.match unless score #phase mtg.match matches 1 run return 0
 scoreboard players remove @a[x=0,y=64,z=0,dx=127,dy=47,dz=127,scores={mtg.cool=1..}] mtg.cool 1

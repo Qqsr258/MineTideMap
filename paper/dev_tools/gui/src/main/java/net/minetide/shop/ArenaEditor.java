@@ -18,13 +18,14 @@ import org.bukkit.scoreboard.*;
 final class ArenaEditor implements Listener, CommandExecutor, TabCompleter {
     private final JavaPlugin plugin;
     private final World world;
-    private final ServerLevel level;
+    private ServerLevel level;
+    private final ArenaDistricts districts;
     private final Scoreboard board;
     private final Path folder, journal;
-    private final ArenaBlocks[] templates = new ArenaBlocks[5];
+
     private Objective edit;
     private UUID owner;
-    private int map, captured, lastMap, lastTile = -1, offset;
+    private int map, captured;
     private ArenaBlocks staging;
     private CompletableFuture<Path> writing;
     private boolean retryRequired;
@@ -37,20 +38,17 @@ final class ArenaEditor implements Listener, CommandExecutor, TabCompleter {
         folder = world.getWorldFolder().toPath().resolve("minetide-templates");
         journal = folder.resolve("editing.txt");
         Files.createDirectories(folder);
-        for (int id = 1; id <= 3; id++)
-            if (Files.exists(file(id))) templates[id] = ArenaBlocks.read(file(id),level);
         if (Files.exists(journal)) {
             var lines = Files.readAllLines(journal);
             owner = UUID.fromString(lines.get(0));
             map = Integer.parseInt(lines.get(1));
-            if (map < 1 || map > 3) throw new IOException("Invalid editor journal");
+            if (map < 1 || map > 6) throw new IOException("Invalid editor journal");
+            level=((CraftWorld)ArenaDistricts.world(map)).getHandle();
         }
         edit = board.getObjective("mt.edit");
         if (edit == null) edit = board.registerNewObjective("mt.edit", Criteria.DUMMY, "MineTide editor");
-        templates[4]=ArenaBlocks.blankRim();
-        set("#fungus",templates[3]==null?0:1);
-        set("#classic", templates[1] == null ? 0 : 1);
-        set("#shaft", templates[2] == null ? 0 : 1);
+        districts=new ArenaDistricts(plugin,board,folder);
+        set("#fungus",1);set("#classic",1);set("#shaft",1);
         set("#lock", owner == null ? 0 : 1);
         set("#restore",0);
         PluginCommand cmd = Objects.requireNonNull(plugin.getCommand("mtedit"));
@@ -58,15 +56,8 @@ final class ArenaEditor implements Listener, CommandExecutor, TabCompleter {
         cmd.setTabCompleter(this);
         Bukkit.getPluginManager().registerEvents(this,plugin);
         Bukkit.getScheduler().runTaskTimer(plugin,this::tick,1,1);
-        // Start read-only chunk requests before the first lobby can choose a map.
-        // No generation or persistent tickets. Normal arena/claim still owns the round.
-        Bukkit.getScheduler().runTask(plugin, () -> {
-            if (owner != null || score("mtg.match","#phase") != 0) return;
-            for (int z=0; z<10; z++) for (int x=0; x<10; x++)
-                if (!world.isChunkLoaded(x,z)) world.getChunkAtAsync(x,z,false);
-        });
     }
-    private Path file(int id) { return folder.resolve(id == 1 ? "classic.nbt" : id == 2 ? "frozen.nbt" : "fungus.nbt"); }
+    private Path file(int id) { return folder.resolve((id==2?"frozen":ArenaDistricts.NAMES[id])+".nbt"); }
     private int score(String objective,String who) {
         Objective o = board.getObjective(objective);
         return o == null ? 0 : o.getScore(who).getScore();
@@ -97,21 +88,26 @@ final class ArenaEditor implements Listener, CommandExecutor, TabCompleter {
         if(!(p.hasPermission("minetide.edit") || p.getGameMode()==GameMode.CREATIVE || p.getScoreboardTags().contains("mtg.was_creative"))) {
             say(p,"需要创造编辑权限。","Creative editor access is required.");return;
         }
-        int active=score("mt.maps","#active");
-        if(p.getWorld()!=world || (active<1 || active>3) || score("mtg.match","#phase")!=0 || score("mt.maps","#build")!=0) {
+        int active=score("mt.maps","#choice");
+        if(active==3)active=score("mt.maps","#active");
+        else if(active>3)active--;
+        if(p.getWorld()!=world || (active<1 || active>6) || score("mtg.match","#phase")!=0 || score("mt.maps","#build")!=0) {
             say(p,"请在主世界等待对局和地图加载结束后再编辑。","Edit in the overworld while the arena is idle.");return;
         }
         try {
+            if(!districts.ready(active)){
+                say(p,"矿井加载中，请稍后再试。","Loading mine. Please retry shortly.");return;
+            }
+            level=((CraftWorld)ArenaDistricts.world(active)).getHandle();
             Path tmp=folder.resolve("editing.tmp");
             Files.writeString(tmp,p.getUniqueId()+"\n"+active+"\n");
             Files.move(tmp,journal,StandardCopyOption.ATOMIC_MOVE,StandardCopyOption.REPLACE_EXISTING);
         } catch(IOException ex) { error(p,ex);return; }
-        owner=p.getUniqueId();map=active;retryRequired=false;set("#lock",1);
+        owner=p.getUniqueId();map=active;board.getObjective("mt.maps").getScore("#active").setScore(map);retryRequired=false;set("#lock",1);
         p.addScoreboardTag("mtg.member");p.addScoreboardTag("mtg.was_creative");
-        run(p,"mtgame:maps/"+(map==1?"classic":map==2?"shaft":"fungus")+"/lobby/editor_exit");
+        run(p,"mtgame:maps/"+ArenaDistricts.NAMES[map]+"/lobby/editor_exit");
         p.addScoreboardTag("mtedit.editor");
-        say(p,"已进入"+(map==1?"经典矿井":map==2?"冰冻矿井":"巨蕈深窟")+"编辑。用 /mtedit done 保存并回大厅。",
-            "Editing "+(map==1?"Classic Mine":map==2?"Frozen Mine":"Giant Fungal Cavern")+". Use /mtedit done to save and return.");
+        say(p,"已进入矿井编辑。用 /mtedit done 保存并回大厅。","Editing "+ArenaDistricts.NAMES[map]+". Use /mtedit done to finish.");
     }
     private void finish(Player p) {
         if(owner==null || (p!=null && !owner.equals(p.getUniqueId()))) {
@@ -152,13 +148,8 @@ final class ArenaEditor implements Listener, CommandExecutor, TabCompleter {
         if(owner!=null) {
             Player p=Bukkit.getPlayer(owner);
             if(staging==null && p==null && !retryRequired) finish(null);
-            if(staging!=null) advanceSave(p);
+            if(staging!=null && districts.ready(map)) advanceSave(p);
         }
-        int target=edit.getScore("#restore").getScore();
-        if(target!=0) {
-            set("#restore",0);
-            advanceRestore(target);
-        } else {lastTile=-1;offset=0;}
     }
     private void advanceSave(Player p) {
         try {
@@ -178,7 +169,6 @@ final class ArenaEditor implements Listener, CommandExecutor, TabCompleter {
             if(!writing.isDone()) return;
             Path tmp=writing.join();
             Files.move(tmp,file(map),StandardCopyOption.ATOMIC_MOVE,StandardCopyOption.REPLACE_EXISTING);
-            templates[map]=staging;set(map==1?"#classic":map==2?"#shaft":"#fungus",1);
             Files.deleteIfExists(journal);
             plugin.getLogger().info("Saved "+file(map).getFileName()+" for editor "+owner);
             owner=null;staging=null;writing=null;set("#lock",0);
@@ -190,53 +180,6 @@ final class ArenaEditor implements Listener, CommandExecutor, TabCompleter {
             error(p,ex);staging=null;writing=null;retryRequired=true;
             if(p!=null) p.setGameMode(GameMode.CREATIVE);
         }
-    }
-    private CompletableFuture<Integer> lighting;
-    private void lightArena() {
-        // The old map is still active while its fringe is being erased. Relight
-        // those chunks too. Paper owns the lighting thread and the light packets.
-        int side=score("mt.maps","#wide")==1 ? 10 : 8;
-        var chunks=new ArrayList<net.minecraft.world.level.ChunkPos>(side*side);
-        for(int z=0;z<side;z++) for(int x=0;x<side;x++)
-            chunks.add(new net.minecraft.world.level.ChunkPos(x,z));
-        var done=new CompletableFuture<Integer>();
-        level.getChunkSource().getLightEngine().starlight$serverRelightChunks(chunks, ignored->{}, done::complete);
-        lighting=done;
-    }
-
-    private void advanceRestore(int target) {
-        int i=score("mtg.match","#part");
-        if(target<1 || target>4 || templates[target]==null || i<0 || i>=templates[target].count()) return;
-        if(lighting!=null) {
-            if(!lighting.isDone()) return;
-            lighting=null;
-            board.getObjective("mtg.match").getScore("#part").setScore(templates[target].count());
-            return;
-        }
-        if(lastMap!=target || lastTile!=i) offset=0;
-        // Switches rewrite most blocks while players are still in the lobby.
-        // Leave room for movement, lighting and packet delivery during the descent.
-        boolean switching=score("mt.maps","#build")!=0;
-        boolean descending=switching && score("mtg.match","#phase")==3
-                && score("mtg.match","#op")==1 && score("mtg.match","#countdown")>0;
-        long until=System.nanoTime()+(descending ? 18_000_000L : switching ? 35_000_000L : 12_000_000L);
-        do {
-            if(target==4 && templates[target].shared(i)){i++;offset=0;continue;}
-            ArenaBlocks template=templates[target];
-            offset=template.restore(level,i,offset,until,switching);
-            if(offset==template.size(i)) {
-                if(switching && template.endsChunk(i)) template.finishChunk(level,i);
-                i++;
-                offset=0;
-            }
-        } while(i<templates[target].count() && System.nanoTime()<until);
-        lastTile=i;lastMap=target;
-        // Keep the commit marker below completion until all light work has finished.
-        if(switching && target!=4 && i==templates[target].count()) {
-            lightArena();
-            i--;
-        }
-        board.getObjective("mtg.match").getScore("#part").setScore(i);
     }
     void close() {
         if(writing!=null) {

@@ -1,4 +1,4 @@
-execute unless dimension minecraft:overworld run return 0
+execute unless dimension mtarena:collider run return 0
 execute positioned 43.5 70.5 31.5 unless entity @s[distance=..5.5] run return run function mtgate:work/cancel
 execute unless block 43 70 31 minecraft:lodestone run return run function mtgate:work/cancel
 execute unless score @s mtg.rev = #collider_g0 mtg.rev run return run function mtgate:work/cancel

@@ -39,4 +39,4 @@ scoreboard players set #two mt.vec 2
 scoreboard players set #three mt.vec 3
 scoreboard players set #minute mt.vec 1200
 scoreboard players set #tier mt.wave 0
-execute if score #active mt.wave matches 1 in minecraft:overworld positioned 0 64 0 run function mttide:world/resume
+execute if score #active mt.wave matches 1 in mtarena:reactor positioned 0 64 0 run function mttide:world/resume

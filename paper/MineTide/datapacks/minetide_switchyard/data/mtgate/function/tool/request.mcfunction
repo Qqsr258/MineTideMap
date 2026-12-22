@@ -1,4 +1,4 @@
-execute unless dimension minecraft:overworld run return 0
+execute unless predicate mtgame:arena run return 0
 scoreboard players set @s mt.tool 0
 execute if score #phase mtg.match = #phase mtg.match run return run tellraw @s {"translate":"minetide.text.4ecf307411e6","fallback":"矿闸拉杆可在商店购买。","color":"gold","italic":false}
 execute store result score @s mtg.sys run clear @s minecraft:echo_shard[minecraft:custom_data~{mtgate:"switchyard_pull"}] 0

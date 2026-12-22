@@ -19,7 +19,6 @@ import org.bukkit.event.player.PlayerTeleportEvent;
 import org.bukkit.scoreboard.Scoreboard;
 
 final class HiddenPassage implements Listener {
-    private static final NamespacedKey OVERWORLD = NamespacedKey.minecraft("overworld");
     // The classic arena template has one hatch at (54,77,76), flush with the upper floor.
     private static final int X = 54, Z = 76, UPPER = 78, LOWER = 76;
 
@@ -33,7 +32,7 @@ final class HiddenPassage implements Listener {
         var id = player.getUniqueId();
         Location from = event.getFrom(), to = event.getTo();
         double start = from.getY(), end = to.getY();
-        if (from.getWorld() != to.getWorld() || !OVERWORLD.equals(to.getWorld().getKey())
+        if (from.getWorld() != to.getWorld() || !ArenaDistricts.arena(to.getWorld())
                 || Math.max(start, end) < LOWER || Math.min(start, end) > UPPER
                 || !insideShaft(from, to)) {
             crossings.remove(id);

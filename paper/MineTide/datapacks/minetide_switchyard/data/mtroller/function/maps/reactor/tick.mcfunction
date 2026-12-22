@@ -20,3 +20,4 @@ execute if score #cycle mt.reactor matches 224 run function mtgame:maps/reactor/
 execute if score #cycle mt.reactor matches 236 run function mtgame:maps/reactor/hazard/warn_bottom
 execute if score #cycle mt.reactor matches 250 run function mtgame:maps/reactor/hazard/surge_start
 execute if score #cycle mt.reactor matches 250..339 if score #mod10 mt.reactor matches 0 run function mtgame:maps/reactor/hazard/surge_pulse
+execute if score #mod10 mt.reactor matches 0 run execute in mtarena:reactor positioned 63.5 69.0 63.5 as @a[tag=mtg.play,gamemode=!spectator,distance=..22.8] at @s if block ~ ~-0.35 ~ minecraft:magma_block run function mtgame:maps/reactor/hazard/melt_hit

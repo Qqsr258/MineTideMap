@@ -26,13 +26,7 @@ kill @e[tag=mtguard.shot,x=0,y=32,z=0,dx=159,dy=95,dz=159]
 kill @e[tag=mtn.visual.north,x=0,y=32,z=0,dx=159,dy=95,dz=159]
 kill @e[tag=mtn.visual.east,x=0,y=32,z=0,dx=159,dy=95,dz=159]
 kill @e[tag=mtn.forge_fx,x=0,y=32,z=0,dx=159,dy=95,dz=159]
-execute if score #active mt.maps matches 1 run function mtengine:remove_1
-execute if score #active mt.maps matches 2 run function mtengine:remove_2
 scoreboard players set #rim mt.maps 0
 execute if score #active mt.maps matches 3 run scoreboard players set #rim mt.maps 1
 kill @e[tag=mtf.cart]
 kill @e[tag=mtf.display]
-
-execute if score #active mt.maps matches 4 run function mtengine:remove_3
-execute if score #active mt.maps matches 5 run function mtengine:remove_4
-execute if score #active mt.maps matches 6 run function mtengine:remove_5

@@ -1,4 +1,4 @@
-execute as @a[tag=mtg.kitted,tag=mtg.play,tag=!mtg.down,gamemode=!creative,gamemode=!spectator] at @s if dimension minecraft:overworld if predicate mtnpc:mine_height positioned ~ 78 ~ if entity @e[type=minecraft:warden,tag=mtn.watch,distance=..22,limit=1] unless entity @s[nbt={Health:0.0f}] run tag @s add mtn.in
+execute as @a[tag=mtg.kitted,tag=mtg.play,tag=!mtg.down,gamemode=!creative,gamemode=!spectator] at @s if predicate mtgame:arena if predicate mtnpc:mine_height positioned ~ 78 ~ if entity @e[type=minecraft:warden,tag=mtn.watch,distance=..22,limit=1] unless entity @s[nbt={Health:0.0f}] run tag @s add mtn.in
 execute store result score #occupants mtn.sys if entity @a[tag=mtn.in]
 execute if score #sonic_cd mtn.sys matches 1.. run scoreboard players remove #sonic_cd mtn.sys 1
 execute if score #occupants mtn.sys matches 1.. run scoreboard players operation #anger mtn.sys += #occupants mtn.sys

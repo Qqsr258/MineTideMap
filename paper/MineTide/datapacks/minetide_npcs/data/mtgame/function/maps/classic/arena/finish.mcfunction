@@ -8,6 +8,7 @@ kill @e[type=minecraft:trident,x=0,y=32,z=0,dx=127,dy=79,dz=127]
 kill @e[type=minecraft:potion,x=0,y=32,z=0,dx=127,dy=79,dz=127]
 kill @e[type=minecraft:area_effect_cloud,x=0,y=32,z=0,dx=127,dy=79,dz=127]
 kill @e[type=minecraft:firework_rocket,x=0,y=32,z=0,dx=127,dy=79,dz=127]
+function mtengine:clear
 function mtgame:match/return_pending
 scoreboard players add #round mtg.match 1
 scoreboard players set #north mtn.iron 0

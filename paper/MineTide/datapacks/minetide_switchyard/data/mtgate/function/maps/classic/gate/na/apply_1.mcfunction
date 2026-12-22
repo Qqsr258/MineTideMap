@@ -1,4 +1,4 @@
-execute unless dimension minecraft:overworld run return 0
+execute unless dimension mtarena:classic run return 0
 fill 28 78 46 28 80 48 minecraft:waxed_copper_grate replace #mtgate:air
 fill 37 78 34 43 82 34 minecraft:waxed_copper_grate replace #mtgate:air
 fill 20 78 52 22 80 52 minecraft:air replace minecraft:waxed_copper_grate

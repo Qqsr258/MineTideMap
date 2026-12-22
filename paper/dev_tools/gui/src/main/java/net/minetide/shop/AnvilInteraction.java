@@ -14,7 +14,6 @@ import org.bukkit.inventory.EquipmentSlot;
 
 /** Handles clients that target the station block directly, including at block reach. */
 final class AnvilInteraction implements Listener {
-    private static final NamespacedKey OVERWORLD = NamespacedKey.minecraft("overworld");
     private final MineTideShop plugin;
 
     AnvilInteraction(MineTideShop plugin) {
@@ -22,7 +21,7 @@ final class AnvilInteraction implements Listener {
     }
 
     private static String wing(Block block) {
-        if (block == null || (block.getY() != 78 && block.getY() != 77) || !OVERWORLD.equals(block.getWorld().getKey())) return null;
+        if (block == null || (block.getY() != 78 && block.getY() != 77) || !ArenaDistricts.arena(block.getWorld())) return null;
         return switch (block.getType()) {
             case ANVIL, CHIPPED_ANVIL, DAMAGED_ANVIL -> {
                 if (block.getY()==77 && block.getZ()==141) {

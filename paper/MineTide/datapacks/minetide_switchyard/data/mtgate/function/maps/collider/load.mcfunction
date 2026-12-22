@@ -9,7 +9,7 @@ scoreboard objectives add mtg.panel dummy
 scoreboard objectives add mtg.rev dummy
 scoreboard objectives add mtg.beat dummy
 scoreboard objectives add mtg.last dummy
-execute in minecraft:overworld run function mtgate:maps/collider/initial
+execute in mtarena:collider run function mtgate:maps/collider/initial
 function mtgate:maps/collider/mask
 execute as @a[scores={mtg.work=1..}] run function mtgate:work/cancel
 scoreboard players add #clock mtg.sys 2

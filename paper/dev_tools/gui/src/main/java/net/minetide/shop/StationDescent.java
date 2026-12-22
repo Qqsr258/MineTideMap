@@ -103,7 +103,7 @@ final class StationDescent implements Listener {
             for(Tile tile:tiles){
                 world.getBlockAt(tile.x,TOP-1,tile.z).setType(Material.AIR,false);
                 tile.model.setBlock(tile.deck);
-                pose(tile.model,BOTTOM,left);
+                pose(tile.model,(float)(TOP-STEP*4),4);
             }
         }
         void land(){
@@ -125,7 +125,7 @@ final class StationDescent implements Listener {
         }
         Location exit(){return new Location(world,x+.5,TOP,9.5,0,0);}
     }
-    private static void pose(BlockDisplay d,int floor,int duration){
+    private static void pose(BlockDisplay d,float floor,int duration){
         var tr=d.getTransformation();
         tr.getTranslation().set(0,floor-TOP+1,0);
         d.setInterpolationDuration(duration);
@@ -134,7 +134,7 @@ final class StationDescent implements Listener {
     }
 
     private void tick(){
-        if(hub.setting("phase")!=3||hub.setting("op")!=1){
+        if(hub.setting("departed")!=1||hub.setting("phase")!=3||hub.setting("op")!=1){
             if(active)reset();
             return;
         }
@@ -143,6 +143,11 @@ final class StationDescent implements Listener {
         active=true;
         height=TOP-(TRAVEL-Math.min(TRAVEL,left))*STEP;
         for(Hoist h:hoists){
+            // Four-tick keyframes keep the client on the same clock as the riders.
+            if(h.open && left>0 && left<=TRAVEL && left%4==0){
+                float next=(float)(height-STEP*4);
+                for(Tile tile:h.tiles)pose(tile.model,next,4);
+            }
             if(left==0&&h.open&&!h.landed)h.land();
         }
         for(Player p:world.getPlayers()){
@@ -196,7 +201,7 @@ final class StationDescent implements Listener {
             for(Hoist other:hoists)if(other.open&&other.inside(to))event.setCancelled(true);
             return;
         }
-        if(hub.setting("phase")!=3||hub.setting("op")!=1)return;
+        if(hub.setting("departed")!=1||hub.setting("phase")!=3||hub.setting("op")!=1)return;
         double x=Math.clamp(to.getX(),h.x-2.65,h.x+3.65);
         double z=Math.clamp(to.getZ(),2.35,7.65);
         if(x!=to.getX()||z!=to.getZ()||Math.abs(to.getY()-height)>.65){

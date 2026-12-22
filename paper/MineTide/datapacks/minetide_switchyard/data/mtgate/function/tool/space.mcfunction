@@ -1,4 +1,4 @@
-execute unless dimension minecraft:overworld run return 0
+execute unless predicate mtgame:arena run return 0
 execute unless items entity @s hotbar.0 * run return 1
 execute unless items entity @s hotbar.1 * run return 1
 execute unless items entity @s hotbar.2 * run return 1

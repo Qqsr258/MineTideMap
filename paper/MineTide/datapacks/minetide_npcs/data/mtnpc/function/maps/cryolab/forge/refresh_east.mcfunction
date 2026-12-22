@@ -1,4 +1,4 @@
-execute if score @s mtn.time matches ..0 unless dimension minecraft:overworld run return 0
+execute if score @s mtn.time matches ..0 unless dimension mtarena:cryolab run return 0
 execute if score @s mtn.time matches ..0 positioned 114.5 76 59.5 unless entity @s[distance=..6.5] run return 0
 scoreboard players set #present mtn.sys 1
 scoreboard players operation #east_left mtn.sys = @s mtn.time

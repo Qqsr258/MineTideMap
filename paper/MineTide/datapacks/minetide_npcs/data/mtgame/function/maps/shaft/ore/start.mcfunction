@@ -31,4 +31,4 @@ execute store result score #side20 mt.ore run function mtgame:ore/choose/side
 execute store result score #side21 mt.ore run function mtgame:ore/choose/side
 execute store result score #side22 mt.ore run function mtgame:ore/choose/side
 function mtgame:ore/tick
-execute in minecraft:overworld run function mtguard:reset
+execute in mtarena:shaft run function mtguard:reset

@@ -7,7 +7,7 @@
           {
             "condition": "minecraft:location_check",
             "predicate": {
-              "dimension": "minecraft:overworld",
+              "dimension": "mtarena:shaft",
               "position": {
                 "x": 48.5,
                 "y": 84.5,

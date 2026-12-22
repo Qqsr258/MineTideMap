@@ -2,7 +2,7 @@ scoreboard objectives add mtg.match dummy
 scoreboard objectives add mtg.round dummy
 scoreboard objectives add mtg.tickets dummy
 function mtgame:sidebar/load
-execute in minecraft:overworld run function mtgame:containers/load
+
 scoreboard objectives add mtg.deaths deathCount
 scoreboard objectives add mtg.guard dummy
 scoreboard objectives add mtg.revive dummy
@@ -22,3 +22,4 @@ function mtgame:burden/load
 function mtgame:recovery/load
 function mtgame:rank/load
 function mtgame:lobby/load
+execute if score #phase mtg.match matches 1..3 run function mtengine:recover

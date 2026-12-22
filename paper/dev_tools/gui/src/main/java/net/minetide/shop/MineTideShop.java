@@ -48,7 +48,6 @@ import org.bukkit.scoreboard.Scoreboard;
 import org.bukkit.scoreboard.Team;
 
 public final class MineTideShop extends JavaPlugin implements Listener {
-    private static final NamespacedKey OVERWORLD = NamespacedKey.minecraft("overworld");
     private final Map<UUID,Menu> menus = new HashMap<>();
     private final Map<String,Material> materials = new HashMap<>();
     private Scoreboard board;
@@ -102,6 +101,7 @@ public final class MineTideShop extends JavaPlugin implements Listener {
         }
         board = getServer().getScoreboardManager().getMainScoreboard();
         var fungus=new FungusGame(this,board);
+        getServer().getPluginManager().registerEvents(new ReactorGame(board,fungus),this);
         new BurdenRules(this,board);
         lobbyArena = new LobbyArena(this, board);
         achievementTiers = new AchievementTiers(this, board);
@@ -185,7 +185,7 @@ public final class MineTideShop extends JavaPlugin implements Listener {
         if (!player.isOnline() || player.isDead() || player.getGameMode() == GameMode.SPECTATOR) return false;
         Location location = player.getLocation();
         Team team = board.getEntryTeam(player.getName());
-        if (team == null || !OVERWORLD.equals(player.getWorld().getKey())) return false;
+        if (team == null || !ArenaDistricts.arena(player.getWorld())) return false;
         return !player.getWorld().getNearbyEntities(location, 6, 6, 6, entity ->
             entity instanceof Villager && entity.getScoreboardTags().contains(station.npcTag)
             && station.allows(true, team.getName(), entity.getLocation().distanceSquared(location))).isEmpty();
@@ -265,11 +265,11 @@ public final class MineTideShop extends JavaPlugin implements Listener {
                                                               event.getRawSlot(), menu.inventory.getSize())) return;
         if (!validSession(player, menu)) return;
         ShopPage destination = menu.page.destination(event.getRawSlot());
-        if (destination==ShopPage.SPECIAL && !FungusGame.enabled(board)) return;
+        if (destination==ShopPage.SPECIAL && !specialAvailable()) return;
         if (menu.page==ShopPage.SPECIAL && event.getRawSlot()==13) {
             getServer().getScheduler().runTask(this, () -> {
-                if (!empty(player.getItemOnCursor()) || !validSession(player,menu) || !FungusGame.enabled(board)) return;
-                journal.purchase(player,()->getServer().dispatchCommand(getServer().getConsoleSender(),"minecraft:execute as "+menu.owner+" at @s run function mtnpc:ui/act/fungus_cart"));
+                if (!empty(player.getItemOnCursor()) || !validSession(player,menu) || !specialAvailable()) return;
+                journal.purchase(player,()->getServer().dispatchCommand(getServer().getConsoleSender(),"minecraft:execute as "+menu.owner+" at @s run function mtnpc:ui/act/"+(ReactorGame.enabled(board)?"ice_shield":"fungus_cart")));
                 if(validSession(player,menu))render(player,menu);
             });
             return;
@@ -364,13 +364,18 @@ public final class MineTideShop extends JavaPlugin implements Listener {
         menu.display = current;
         if (menu.page == ShopPage.HOME) {
             for (ShopPage category : ShopPage.CATEGORIES) {
-                if(category==ShopPage.SPECIAL && !FungusGame.enabled(board))continue;
-                menu.inventory.setItem(category.slot, label(category.icon, category.title, NamedTextColor.GOLD, "左键打开"));
+                if(category==ShopPage.SPECIAL && !specialAvailable())continue;
+                menu.inventory.setItem(category.slot, label(category==ShopPage.SPECIAL && ReactorGame.enabled(board) ? Material.ICE : category.icon, category.title, NamedTextColor.GOLD, "左键打开"));
             }
         } else if (!menu.station.forge) {
             menu.inventory.setItem(ShopPage.BACK_SLOT, label(Material.ARROW, "返回商店首页", NamedTextColor.YELLOW, null));
         }
-        if(menu.page==ShopPage.SPECIAL){
+        if(menu.page==ShopPage.SPECIAL && ReactorGame.enabled(board)){
+            menu.inventory.setItem(13,label(Material.ICE,"寒冰护盾",NamedTextColor.AQUA,"右键消耗，4 秒内免疫岩浆块伤害"));
+            var gold=label(Material.GOLD_INGOT,"2 金锭",NamedTextColor.GOLD,null);
+            gold.setAmount(2);
+            menu.inventory.setItem(22,gold);
+        } else if(menu.page==ShopPage.SPECIAL){
             menu.inventory.setItem(13,label(Material.MINECART,"一次性矿车",NamedTextColor.GOLD,"右键铁轨乘车，下车即消失"));
             ItemStack cost=label(Material.IRON_INGOT,"3 铁锭",NamedTextColor.GRAY,null);
             cost.setAmount(3);menu.inventory.setItem(22,cost);
@@ -400,9 +405,18 @@ public final class MineTideShop extends JavaPlugin implements Listener {
         return stack;
     }
 
+    private boolean specialAvailable() {
+        return FungusGame.enabled(board) || ReactorGame.enabled(board);
+    }
+
+    private Integer price(Catalog.Entry row,String currency) {
+        if ("wind_charge".equals(row.id()) && "iron".equals(currency) && ReactorGame.enabled(board)) return 1;
+        return row.cost().get(currency);
+    }
+
     private ItemStack priceStack(Catalog.Entry offer) {
         for (Catalog.Entry currency : catalog.shopResources()) {
-            Integer cost = offer.cost().get(currency.id());
+            Integer cost = price(offer,currency.id());
             if (cost == null) continue;
             ItemStack stack = new ItemStack(materials.get(currency.icon()), cost);
             ItemMeta meta = stack.getItemMeta();
@@ -435,7 +449,7 @@ public final class MineTideShop extends JavaPlugin implements Listener {
             var available = new ArrayList<Component>();
             boolean affordable = true;
             for (Catalog.Entry currency : catalog.resources(station.forge)) {
-                Integer cost = row.cost().get(currency.id());
+                Integer cost = price(row,currency.id());
                 if (cost == null) continue;
                 int balance = state.funds.get(currency.id());
                 var name = ShopText.phrase(currency.name());

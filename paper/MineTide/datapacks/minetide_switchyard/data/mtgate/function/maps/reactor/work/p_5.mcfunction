@@ -1,4 +1,4 @@
-execute unless dimension minecraft:overworld run return 0
+execute unless dimension mtarena:reactor run return 0
 execute positioned 26.5 74.5 36.5 unless entity @s[distance=..5.5] run return run function mtgate:work/cancel
 execute unless block 26 74 36 minecraft:lodestone run return run function mtgate:work/cancel
 execute unless score @s mtg.rev = #reactor_g1 mtg.rev run return run function mtgate:work/cancel

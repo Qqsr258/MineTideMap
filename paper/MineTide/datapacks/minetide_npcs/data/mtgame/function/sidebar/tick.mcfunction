@@ -1,5 +1,6 @@
-execute unless score #show mtg.side matches 1 run function mtgame:sidebar/show
-execute if score #delay mtg.side matches 1.. run return run scoreboard players remove #delay mtg.side 1
-scoreboard players set #delay mtg.side 3
-function mtgame:sidebar/north
-function mtgame:sidebar/east
+execute if score #active mt.maps matches 1 in mtarena:classic run return run function mtgame:sidebar/tick_local
+execute if score #active mt.maps matches 2 in mtarena:shaft run return run function mtgame:sidebar/tick_local
+execute if score #active mt.maps matches 3 in mtarena:fungus run return run function mtgame:sidebar/tick_local
+execute if score #active mt.maps matches 4 in mtarena:reactor run return run function mtgame:sidebar/tick_local
+execute if score #active mt.maps matches 5 in mtarena:cryolab run return run function mtgame:sidebar/tick_local
+execute if score #active mt.maps matches 6 in mtarena:collider run return run function mtgame:sidebar/tick_local

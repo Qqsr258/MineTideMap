@@ -14,7 +14,6 @@ import org.bukkit.event.world.GenericGameEvent;
 final class ButtonActivation implements Listener {
     private record Position(int x, int y, int z) {}
 
-    private static final NamespacedKey OVERWORLD = NamespacedKey.minecraft("overworld");
     private static final List<Position> BUTTONS = List.of(
             new Position(46, 84, 80),
             new Position(89, 79, 48),
@@ -27,7 +26,7 @@ final class ButtonActivation implements Listener {
         // ButtonBlock emits this event after powering on, carrying the pressing player.
         // An explosion has no player source. A second click on a powered button emits no event.
         if (event.getEvent() != GameEvent.BLOCK_ACTIVATE || !(event.getEntity() instanceof Player player)
-                || event.isAsynchronous() || !OVERWORLD.equals(event.getWorld().getKey())) return;
+                || event.isAsynchronous() || !ArenaDistricts.arena(event.getWorld())) return;
         var block = event.getLocation().getBlock();
         if (block.getType() != Material.POLISHED_BLACKSTONE_BUTTON
                 || !(block.getBlockData() instanceof Powerable state) || !state.isPowered()) return;

@@ -1,1 +1,1 @@
-execute in minecraft:overworld run function mtroller:clock
+execute in mtarena:classic run function mtroller:clock

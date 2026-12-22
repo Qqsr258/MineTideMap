@@ -5,7 +5,7 @@ execute if score #phase mtg.match matches 1 unless entity @s[type=minecraft:play
 execute if score #phase mtg.match matches 1 unless entity @s[team=mt_north] unless entity @s[team=mt_east] run return 0
 execute if score #phase mtg.match matches 1 unless score @s mtg.round = #round mtg.match run return 0
 execute if score @s mtn.recall matches 1.. run return 0
-execute at @s unless dimension minecraft:overworld run return 0
+execute at @s unless predicate mtgame:arena run return 0
 execute unless entity @s[type=minecraft:player,gamemode=!spectator,x=-32,y=32,z=-32,dx=191,dy=94,dz=191] run return 0
 execute positioned 105.5 70.5 88.5 unless entity @s[distance=..5.5] run return 0
 execute unless block 105 70 88 minecraft:lodestone run return 0

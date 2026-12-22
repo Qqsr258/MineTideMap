@@ -1,4 +1,4 @@
-function mtgame:ore/collect
+execute if score #phase mtg.match matches 1 run function mtgame:ore/collect
 execute if score #rebuild mtg.rank matches 1 run function mtgame:rank/batch
 execute as @a[tag=mtg.kitted] at @s unless score @s mtg.round = #round mtg.match run function mtgame:kit/leave
 execute if score #phase mtg.match matches 0 as @a[tag=mtg.kitted] at @s run function mtgame:kit/leave
@@ -14,5 +14,5 @@ execute unless score #phase mtg.match matches 1 if score #show mtg.side matches 
 execute if score #phase mtg.match matches 3 if score #op mtg.match matches 2 run function mtgame:match/result_tick
 execute if score #phase mtg.match matches 2 run function mtgame:match/result_tick
 execute if score #phase mtg.match matches 2 run function mtgame:arena/work
-execute if score #phase mtg.match matches 3 if score #op mtg.match matches 1 run function mtgame:match/countdown
+execute if score #phase mtg.match matches 3 if score #op mtg.match matches 1 if score #departed mtg.match matches 1 run function mtgame:match/countdown
 execute if score #phase mtg.match matches 3 run function mtgame:arena/work

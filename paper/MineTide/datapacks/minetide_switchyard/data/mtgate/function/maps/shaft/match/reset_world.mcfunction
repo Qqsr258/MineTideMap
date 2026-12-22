@@ -1,4 +1,4 @@
-execute unless dimension minecraft:overworld run return 0
+execute unless dimension mtarena:shaft run return 0
 function mttide:world/reset
 execute as @a[scores={mtg.work=1..}] run function mtgate:work/cancel
 scoreboard players reset * mtg.work

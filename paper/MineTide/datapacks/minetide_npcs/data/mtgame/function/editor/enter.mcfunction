@@ -8,7 +8,7 @@ tag @s remove mtg.watch
 tag @s add mtg.editor
 team join mt_neutral @s
 execute if score #phase mtg.match matches 3 if score #op mtg.match matches 3 run return run tellraw @s {"text":"正在构建目标地图，完成后将自动把你传入赛场...","color":"aqua"}
-scoreboard players operation #next mt.maps = #choice mt.maps
+function mtmaps:select_round
 execute unless score #next mt.maps matches 1..16 run scoreboard players operation #next mt.maps = #active mt.maps
 execute unless score #next mt.maps matches 1..16 run scoreboard players set #next mt.maps 1
 execute if score #next mt.maps = #active mt.maps run scoreboard players set #apply_edits mtg.match 1

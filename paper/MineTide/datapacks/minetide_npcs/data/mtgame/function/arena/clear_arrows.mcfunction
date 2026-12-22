@@ -1,1 +1,6 @@
-execute in minecraft:overworld run kill @e[type=#minecraft:arrows,x=0,y=32,z=0,dx=159,dy=95,dz=159]
+execute if score #active mt.maps matches 1 in mtarena:classic run return run function mtgame:arena/clear_arrows_local
+execute if score #active mt.maps matches 2 in mtarena:shaft run return run function mtgame:arena/clear_arrows_local
+execute if score #active mt.maps matches 3 in mtarena:fungus run return run function mtgame:arena/clear_arrows_local
+execute if score #active mt.maps matches 4 in mtarena:reactor run return run function mtgame:arena/clear_arrows_local
+execute if score #active mt.maps matches 5 in mtarena:cryolab run return run function mtgame:arena/clear_arrows_local
+execute if score #active mt.maps matches 6 in mtarena:collider run return run function mtgame:arena/clear_arrows_local

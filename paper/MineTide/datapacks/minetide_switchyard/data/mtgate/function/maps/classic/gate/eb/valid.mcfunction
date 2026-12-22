@@ -1,4 +1,4 @@
-execute unless dimension minecraft:overworld run return 0
+execute unless dimension mtarena:classic run return 0
 execute unless loaded 73 80 85 run return 0
 execute unless block 68 81 80 minecraft:waxed_copper_bulb run return 0
 execute unless block 73 81 84 minecraft:waxed_copper_bulb run return 0

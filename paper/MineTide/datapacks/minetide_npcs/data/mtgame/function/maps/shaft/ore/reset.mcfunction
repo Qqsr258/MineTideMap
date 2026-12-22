@@ -31,4 +31,4 @@ scoreboard players set #side20 mt.ore -6
 scoreboard players set #side21 mt.ore -6
 scoreboard players set #side22 mt.ore -6
 function mtgame:ore/restore_pending
-execute in minecraft:overworld run function mtguard:reset
+execute in mtarena:shaft run function mtguard:reset

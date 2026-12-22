@@ -36,7 +36,7 @@ final class FungusGame implements Listener {
     private final org.bukkit.command.CommandSender silent;
     FungusGame(JavaPlugin instance,Scoreboard main){
         suspended=new NamespacedKey(instance,"exposure");
-        plugin=instance;board=main;world=Bukkit.getWorlds().getFirst();
+        plugin=instance;board=main;world=ArenaDistricts.world(3);
         silent=Bukkit.getServer().createCommandSender(m -> {});
         try(InputStream jumps=plugin.getResource("fungus-parkour.bin");InputStream c=plugin.getResource("fungus-rich.bin");InputStream a=plugin.getResource("fungus-safe.bin");InputStream b=plugin.getResource("fungus-floor.bin")){
             safe=a.readAllBytes();rich=c.readAllBytes();parkour=jumps.readAllBytes();
@@ -56,7 +56,7 @@ final class FungusGame implements Listener {
     }
     boolean active(Player p){
         var tags=p.getScoreboardTags();
-        return p.getWorld()==world && !p.isDead() && p.getGameMode()!=GameMode.SPECTATOR && tags.contains("mtg.kitted") && tags.contains("mtg.play") && !tags.contains("mtg.down");
+        return ArenaDistricts.arena(p.getWorld()) && !p.isDead() && p.getGameMode()!=GameMode.SPECTATOR && tags.contains("mtg.kitted") && tags.contains("mtg.play") && !tags.contains("mtg.down");
     }
     boolean rich(Location l){return marked(rich,l);}
     boolean chasing(Entity mob,Player p){
@@ -79,7 +79,7 @@ final class FungusGame implements Listener {
             default -> null;
         };
         if(side==null)return;
-        int amplifier=get(board,"mtn.speed",side)==1 ? 1 : 0;
+        int amplifier=get(board,"mtn.speed",side)==1 ? 2 : 1;
         var speed=p.getPotionEffect(PotionEffectType.SPEED);
         if(speed!=null && (speed.getAmplifier()>amplifier ||
             (speed.getAmplifier()==amplifier && (speed.isInfinite() || speed.getDuration()>2))))return;

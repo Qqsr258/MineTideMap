@@ -1,7 +1,6 @@
 execute if score #countdown mtg.match matches 1.. run return 0
 execute if entity @a[tag=mtg.preparing,tag=mtg.play,nbt=!{foodLevel:20,foodSaturationLevel:0.0f}] run return 0
 execute as @a[tag=mtg.member,tag=mtg.play] run function mtgame:vitals/ready
-function mtgate:match/reset
 function mtgame:ore/start
 function mtnpc:market/start_round
 scoreboard players set #asym_round mtg.match 0

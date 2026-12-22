@@ -1,4 +1,4 @@
-execute unless dimension minecraft:overworld run return 0
+execute unless dimension mtarena:classic run return 0
 function mtgate:gate/eb/crush_1
 execute if entity @s[type=minecraft:player] if block 73 78 83 minecraft:waxed_copper_grate run function mtach:journal/position {x:147,y:159,z:169}
 function mtgate:gate/eb/apply_1

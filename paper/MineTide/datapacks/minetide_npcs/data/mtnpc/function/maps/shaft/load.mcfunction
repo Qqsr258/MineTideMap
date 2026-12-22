@@ -16,6 +16,6 @@ function mtnpc:blink/load
 function mtnpc:wind/load
 scoreboard players reset c0bd9703-4457-5c9e-9f8b-3f40791b10b1 mtn.sys
 scoreboard players reset e11cfcdd-f5f3-57b7-b9ba-94599290e6ef mtn.sys
-execute in minecraft:overworld run function mtnpc:stations/restrict
+execute in mtarena:shaft run function mtnpc:stations/restrict
 function mtnpc:market/load
 function mtnpc:screen/radar/load

@@ -2,7 +2,7 @@
 execute if entity @s[tag=mtach.done.lost] run return 0
 execute unless entity @s[scores={mtg.deaths=0},tag=!mtg.down,gamemode=!spectator] run return run function mtach:explore/death
 execute unless entity @s[team=mt_north] unless entity @s[team=mt_east] run return run function mtach:explore/death
-execute unless dimension minecraft:overworld run return run function mtach:explore/death
+execute unless predicate mtgame:arena run return run function mtach:explore/death
 execute unless score #active mt.maps matches 1..2 run return run function mtach:explore/death
 execute unless entity @s[x=0,y=32,z=0,dx=127,dy=79,dz=127] run return run function mtach:explore/death
 execute if entity @s[team=mt_north] if predicate mtgame:recovery/north run return run function mtach:explore/death

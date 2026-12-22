@@ -5,5 +5,5 @@ effect clear @s minecraft:saturation
 gamemode creative @s
 tag @s remove mtg.member
 tag @s remove mtg.was_creative
-execute in minecraft:overworld run tp @s 55.5 77 140.5 180 0
-execute in minecraft:overworld run spawnpoint @s 55 77 140
+execute in mtarena:fungus run tp @s 55.5 77 140.5 180 0
+execute in mtarena:fungus run spawnpoint @s 55 77 140

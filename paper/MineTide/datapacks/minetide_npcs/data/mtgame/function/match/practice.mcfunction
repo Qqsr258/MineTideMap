@@ -9,5 +9,5 @@ title @a[tag=mtg.member] times 0 25 0
 scoreboard players set #op mtg.match 1
 function mtmaps:select_round
 function mtgame:arena/prepare
-function hub:depart
-execute unless score #next mt.maps = #active mt.maps run function mtengine:request
+function mtengine:request
+title @a[tag=mtg.member] actionbar {"translate":"minetide.text.fa19e85259e3","fallback":"正在准备矿井","color":"aqua"}

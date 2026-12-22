@@ -1,4 +1,4 @@
-execute unless dimension minecraft:overworld run return 0
+execute unless dimension mtarena:classic run return 0
 
 # Count this physical shutter separately from any other shutter on the same circuit.
 function mtach:gate/operator

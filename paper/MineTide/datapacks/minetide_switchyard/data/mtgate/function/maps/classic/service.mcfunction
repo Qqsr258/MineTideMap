@@ -1,4 +1,4 @@
-execute unless dimension minecraft:overworld run return 0
+execute unless dimension mtarena:classic run return 0
 scoreboard players set #pulse mtg.sys 0
 scoreboard players set #site mtg.sys 0
 execute if loaded 11 78 45 if block 11 78 45 minecraft:spruce_sign{front_text:{messages:['"青队传送门"','"每波 24 只"']}} run data modify block 11 78 45 front_text.messages[2] set value '{"translate":"minetide.text.127214022e34","fallback":"每波 12–30 只"}'

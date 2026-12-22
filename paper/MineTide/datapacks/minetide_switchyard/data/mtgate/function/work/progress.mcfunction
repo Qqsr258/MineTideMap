@@ -1,4 +1,4 @@
-execute unless dimension minecraft:overworld run return 0
+execute unless predicate mtgame:arena run return 0
 execute if entity @s[tag=!mtg.asym] if score @s mtg.work matches 50 run title @s actionbar [{"translate":"minetide.text.3a2ddfb53e5e","fallback":"扳闸　","color":"gold","italic":false},{"text":"","color":"green","italic":false},{"text":"▌▌▌▌▌▌▌▌▌▌","color":"dark_gray","italic":false},{"text":"　0%","color":"white","italic":false}]
 execute if entity @s[tag=mtg.asym] if score @s mtg.work matches 25 run title @s actionbar [{"translate":"minetide.text.3a2ddfb53e5e","fallback":"扳闸　","color":"gold","italic":false},{"text":"","color":"green","italic":false},{"text":"▌▌▌▌▌▌▌▌▌▌","color":"dark_gray","italic":false},{"text":"　0%","color":"white","italic":false}]
 execute if entity @s[tag=!mtg.asym] if score @s mtg.work matches 45 run title @s actionbar [{"translate":"minetide.text.3a2ddfb53e5e","fallback":"扳闸　","color":"gold","italic":false},{"text":"▌","color":"green","italic":false},{"text":"▌▌▌▌▌▌▌▌▌","color":"dark_gray","italic":false},{"text":"　10%","color":"white","italic":false}]

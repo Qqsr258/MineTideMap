@@ -1,4 +1,4 @@
-execute unless dimension minecraft:overworld run return 0
+execute unless predicate mtgame:arena run return 0
 execute if score #phase mtg.match matches 1 run return run function mtgate:match/players
 scoreboard players remove @a[x=0,y=64,z=0,dx=127,dy=47,dz=127,scores={mtg.issue=1..}] mtg.issue 1
 execute as @a[x=0,y=64,z=0,dx=127,dy=47,dz=127,gamemode=!spectator,tag=!mtgate.visited] at @s run function mtgate:tool/welcome

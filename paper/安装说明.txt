@@ -4,7 +4,7 @@
 本包按服务器根目录排列。把它用于独立的小游戏实例，MineTide 需要作为主世界运行。游戏会分队、传送玩家，并使用服务器的记分板。若要与生存服共用入口，可把此实例接在现有代理后面。
 
 1. 停止目标 Paper 服务器，备份原世界、plugins 和 server.properties。使用 Java 21、Paper 1.21.4，验证用的构建号为 232。
-2. 将包内的 MineTide 整个文件夹复制到服务器根目录。完成后应能看到 MineTide/level.dat 和 MineTide/datapacks。使用干净的目标目录；若已有 MineTide、MineTide_nether、MineTide_the_end，请先移到备份位置。存档内含 DIM-1 和 DIM1；Paper 首次启动时会将它们迁移到自己的维度目录。若要保留两个维度，请启用 allow-nether 和 bukkit.yml 的 settings.allow-end。
+2. 把 MineTide 和全部六个 MineTide_mtarena_* 文件夹直接复制到服务器根目录，与 Paper JAR 同级。不要将维度目录放进 MineTide 内。请先用干净的独立实例验收。保留原服的世界、战绩、玩家和插件备份。若使用旧版自建地形，请先单独迁移和核对模板，不要直接合并旧区块。
 3. 将 plugins 里的 MineTideShop.jar、MineTideSpeedStick-1.0.2.jar 和 MineTideShop 文件夹复制到服务器的 plugins 中。替换这两个插件的旧版本，同一插件只放一个 JAR。
 4. 编辑服务器自己的 server.properties，将以下项目设为：
    level-name=MineTide
@@ -19,8 +19,8 @@
 plugins/MineTideShop/resources.zip 是给玩家分发的中英文资源包。默认由商店插件提供下载，使用游戏端口加一的 TCP 端口。例如游戏端口为 25565 时，请让玩家能访问同一域名的 25566。也可以把该 ZIP 放在自己的静态文件服务器，在 plugins/MineTideShop/config.yml 的 language-pack.public-url 中填写可直接下载的 HTTP(S) 地址，重启后生效。
 若 server.properties 已配置 resource-pack，商店插件会让该配置接管分发。要同时保留服务器原有资源，请把两者合并后更新下载地址和 SHA-1。玩家进服接受资源包后，界面会跟随客户端语言。
 
-三张地图
-请完整保留 MineTide/minetide-templates/ 下的 classic.nbt、frozen.nbt、fungus.nbt。大厅可选经典矿井、冰冻矿井、巨蕈深窟或随机地图。建议给 Java 堆分配 4 GiB（-Xmx4G），开局倒计时为 5 秒。插件使用 Paper 1.21.4 的区块和光照接口，实测构建为 232。
+六张地图与分区加载
+务必保留 MineTide/minetide-templates/ 中的六张地形快照、五份寻路表，以及 MineTide/datapacks/ 中的维度定义。推荐分配 4 GiB 内存。主世界为大厅，六个维度依次为 classic、shaft、fungus、reactor、cryolab、collider。首次启动 Paper 会初始化各维度。冷切换时先预热当前地图，再播放 5 秒倒计时。
 使用 /mtedit 编辑前备份模板。/mtedit done 会覆盖当前地图的模板。升级旧服时请先另存自定义模板和战绩。
 
 首次验收

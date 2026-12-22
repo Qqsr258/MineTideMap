@@ -1,2 +1,7 @@
-execute if score #build mt.maps matches 1..6 run return 0
-execute in minecraft:overworld run function mtgate:clock
+execute unless score #phase mtg.match matches 1 run return 0
+execute if score #active mt.maps matches 1 in mtarena:classic run return run function mtgate:arena_tick
+execute if score #active mt.maps matches 2 in mtarena:shaft run return run function mtgate:arena_tick
+execute if score #active mt.maps matches 3 in mtarena:fungus run return run function mtgate:arena_tick
+execute if score #active mt.maps matches 4 in mtarena:reactor run return run function mtgate:arena_tick
+execute if score #active mt.maps matches 5 in mtarena:cryolab run return run function mtgate:arena_tick
+execute if score #active mt.maps matches 6 in mtarena:collider run return run function mtgate:arena_tick

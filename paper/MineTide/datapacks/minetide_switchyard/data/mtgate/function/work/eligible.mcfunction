@@ -1,4 +1,4 @@
-execute unless dimension minecraft:overworld run return 0
+execute unless predicate mtgame:arena run return 0
 execute if score #phase mtg.match = #phase mtg.match unless score #phase mtg.match matches 1 run return 0
 execute if score #phase mtg.match matches 1 unless entity @s[type=minecraft:player,tag=mtg.play] run return 0
 execute if score #phase mtg.match matches 1 unless entity @s[team=mt_north] unless entity @s[team=mt_east] run return 0

@@ -1,5 +1,5 @@
-execute in minecraft:overworld positioned 64.0 72 64.0 run playsound minecraft:block.amethyst_cluster.chime ambient @a[distance=..80] ~ ~ ~ 0.9 1.2
-execute in minecraft:overworld run particle minecraft:end_rod 64.0 72.0 64.0 14 1.8 11 0.04 95 force
+execute in mtarena:cryolab positioned 64.0 72 64.0 run playsound minecraft:block.amethyst_cluster.chime ambient @a[distance=..80] ~ ~ ~ 0.9 1.2
+execute in mtarena:cryolab run particle minecraft:end_rod 64.0 72.0 64.0 14 1.8 11 0.04 95 force
 tellraw @a[tag=mtg.play] {"text":"[超导磁浮所] 极地寒雾消散！石英冷凝晶簇富矿脉重新凝结！","color":"aqua"}
 execute if score #rich1 mt.ore matches 0.. store result score #rich1 mt.ore run function mtgame:ore/choose/rich
 execute if score #rich2 mt.ore matches 0.. store result score #rich2 mt.ore run function mtgame:ore/choose/rich

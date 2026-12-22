@@ -1,4 +1,4 @@
-execute unless dimension minecraft:overworld run return 0
+execute unless dimension mtarena:classic run return 0
 execute unless loaded 82 80 100 run return 0
 execute unless loaded 94 82 91 run return 0
 execute unless loaded 76 80 108 run return 0

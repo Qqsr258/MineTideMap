@@ -1,4 +1,4 @@
-execute unless dimension minecraft:overworld run return 0
+execute unless predicate mtgame:arena run return 0
 execute positioned 24.5 79.5 45.5 unless entity @s[distance=..5.5] run return run function mtgate:work/cancel
 execute at @s anchored eyes facing 24.5 79.5 45.5 anchored feet positioned ^ ^ ^1 rotated as @s positioned ^ ^ ^-1 unless entity @s[distance=..1.0002] run return run function mtgate:work/cancel
 execute unless block 24 79 45 minecraft:lodestone run return run function mtgate:work/cancel

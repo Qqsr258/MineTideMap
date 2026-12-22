@@ -1,4 +1,4 @@
-execute unless dimension minecraft:overworld run return 0
+execute unless dimension mtarena:classic run return 0
 execute unless function mtgate:gate/ea/valid run return 0
 execute if score #ea mt.gate matches 0 run function mtgate:gate/ea/apply_0
 execute if score #ea mt.gate matches 1 run function mtgate:gate/ea/apply_1

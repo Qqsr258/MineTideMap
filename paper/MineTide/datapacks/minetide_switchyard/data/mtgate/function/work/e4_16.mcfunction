@@ -1,5 +1,5 @@
 execute if score #active mt.maps matches 3 run return run function mtgate:maps/fungus/work/e4_16
-execute unless dimension minecraft:overworld run return 0
+execute unless predicate mtgame:arena run return 0
 execute positioned 84.5 79.5 69.5 unless entity @s[distance=..5.5] run return run function mtgate:work/cancel
 execute at @s anchored eyes facing 84.5 79.5 69.5 anchored feet positioned ^ ^ ^1 rotated as @s positioned ^ ^ ^-1 unless entity @s[distance=..1.0002] run return run function mtgate:work/cancel
 execute unless block 84 79 69 minecraft:lodestone run return run function mtgate:work/cancel

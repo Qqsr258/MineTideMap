@@ -9,7 +9,7 @@ scoreboard objectives add mtg.panel dummy
 scoreboard objectives add mtg.rev dummy
 scoreboard objectives add mtg.beat dummy
 scoreboard objectives add mtg.last dummy
-execute in minecraft:overworld run function mtgate:maps/cryolab/initial
+execute in mtarena:cryolab run function mtgate:maps/cryolab/initial
 function mtgate:maps/cryolab/mask
 execute as @a[scores={mtg.work=1..}] run function mtgate:work/cancel
 scoreboard players add #clock mtg.sys 2

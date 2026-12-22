@@ -15,7 +15,7 @@ execute if score #countdown mtg.match matches 40 run title @a[tag=mtg.member] su
 execute if score #countdown mtg.match matches 40 run title @a[tag=mtg.member] title {"text": "2", "color": "gold", "bold": true}
 execute if score #countdown mtg.match matches 20 run title @a[tag=mtg.member] subtitle {"translate":"minetide.text.fa19e85259e3","fallback":"正在准备矿井","color":"aqua"}
 execute if score #countdown mtg.match matches 20 run title @a[tag=mtg.member] title {"text": "1", "color": "gold", "bold": true}
-execute if score #countdown mtg.match matches 1 run title @a[tag=mtg.member] times 0 100000 0
-execute if score #countdown mtg.match matches 1 run title @a[tag=mtg.member] subtitle {"text":""}
-execute if score #countdown mtg.match matches 1 run title @a[tag=mtg.member] title {"translate":"minetide.text.fa19e85259e3","fallback":"正在准备矿井","color":"aqua"}
+execute if score #countdown mtg.match matches 0 run title @a[tag=mtg.member] times 0 100000 0
+execute if score #countdown mtg.match matches 0 run title @a[tag=mtg.member] subtitle {"text":""}
+execute if score #countdown mtg.match matches 0 run title @a[tag=mtg.member] title {"translate":"minetide.text.fa19e85259e3","fallback":"正在准备矿井","color":"aqua"}
 execute if score #countdown mtg.match matches 1.. run scoreboard players remove #countdown mtg.match 1

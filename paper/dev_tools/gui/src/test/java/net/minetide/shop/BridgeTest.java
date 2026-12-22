@@ -64,7 +64,7 @@ public final class BridgeTest {
             offer(catalog, ShopPage.ITEMS, 0, "steak", "cooked_beef", 3, "iron", 1);
             offer(catalog, ShopPage.ITEMS, 1, "apple", "golden_apple", 1, "gold", 1);
             offer(catalog, ShopPage.ITEMS, 2, "lever", "tripwire_hook", 2, "gold", 1);
-            offer(catalog, ShopPage.ITEMS, 3, "wind_charge", "wind_charge", 1, "iron", 3);
+            offer(catalog, ShopPage.ITEMS, 3, "wind_charge", "wind_charge", 1, "iron", 2);
             offer(catalog, ShopPage.ITEMS, 4, "recall", "paper", 1, "diamond", 2);
             offer(catalog, ShopPage.ITEMS, 5, "blink", "ender_eye", 1, "diamond", 1);
             offer(catalog, ShopPage.ITEMS, 6, "fishing_rod", "fishing_rod", 1, "iron", 3);

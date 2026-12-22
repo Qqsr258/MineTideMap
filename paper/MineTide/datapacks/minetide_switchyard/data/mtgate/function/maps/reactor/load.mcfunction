@@ -9,7 +9,7 @@ scoreboard objectives add mtg.panel dummy
 scoreboard objectives add mtg.rev dummy
 scoreboard objectives add mtg.beat dummy
 scoreboard objectives add mtg.last dummy
-execute in minecraft:overworld run function mtgate:maps/reactor/initial
+execute in mtarena:reactor run function mtgate:maps/reactor/initial
 function mtgate:maps/reactor/mask
 execute as @a[scores={mtg.work=1..}] run function mtgate:work/cancel
 scoreboard players add #clock mtg.sys 2

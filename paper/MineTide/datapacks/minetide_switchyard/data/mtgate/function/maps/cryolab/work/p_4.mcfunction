@@ -1,4 +1,4 @@
-execute unless dimension minecraft:overworld run return 0
+execute unless dimension mtarena:cryolab run return 0
 execute positioned 29.5 72.5 93.5 unless entity @s[distance=..5.5] run return run function mtgate:work/cancel
 execute unless block 29 72 93 minecraft:lodestone run return run function mtgate:work/cancel
 execute unless score @s mtg.rev = #cryolab_g1 mtg.rev run return run function mtgate:work/cancel

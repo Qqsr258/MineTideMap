@@ -1,4 +1,4 @@
-execute unless dimension minecraft:overworld run return 0
+execute unless dimension mtarena:classic run return 0
 execute unless score #phase mtg.match matches 1 run return 0
 execute unless entity @s[tag=mtg.kitted] run return 0
 execute unless score @s mtg.round = #round mtg.match run return 0
